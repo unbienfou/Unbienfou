@@ -6,8 +6,134 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:38:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:10:06 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Île-de-France : une station-service fait vivre tout un village avec café, PMU et produits locaux</title>
+      <description><![CDATA[En Normandie, une station-service est devenue le cœur battant d’un village. Elle propose café, PMU, poste et produits locaux, soutenant ainsi l’économie locale.]]></description>
+      <link>https://www.franceinfo.fr/france/cafe-pmu-poste-produits-locaux-en-normandie-une-station-service-fait-vivre-tout-un-village_8305107.html#xtor=RSS-3-%5Bfrance%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/france/cafe-pmu-poste-produits-locaux-en-normandie-une-station-service-fait-vivre-tout-un-village_8305107.html#xtor=RSS-3-%5Bfrance%5D</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>France</category>
+      <source url="https://www.franceinfo.fr/france/cafe-pmu-poste-produits-locaux-en-normandie-une-station-service-fait-vivre-tout-un-village_8305107.html#xtor=RSS-3-%5Bfrance%5D">Un bien fou (Franceinfo)</source>
+    </item>
+    <item>
+      <title>Normandie : deux jeunes ophtalmologues s’installent au pôle de santé de Condé</title>
+      <description><![CDATA[Le pôle de santé de Condé en Normandie accueille deux jeunes ophtalmologues. Une bonne nouvelle pour l’accès aux soins dans la région.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUnFsSzRrRUtyMVV6M2ZZWE9zdnQzanFYdldGY1FmYmhmUWc4VTZ6MnM2MXB3RXd2blhpSWpESTNrb0l0bkI0RTlkQV92QUZqWDRneURVRFBINU56Yy02OTd6Sl9vZlFOSEJJS0FTTmx6SGkzaW5jbHZMZnRMNVJFNzd2UHAyNXVtamJKTUszTGxMS09mbnFSa2FfYVEzTU83ZG5QRVJ4cjBkaURZT1VDVnVUX3ZpcFQ3SVlsQjNRSGRKY29vNVpPaHh3V2ZiaW5TVGtnWjlNd2tEd3ZWTW0tRGJ6RDZHRW55RXVGUlFR?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUnFsSzRrRUtyMVV6M2ZZWE9zdnQzanFYdldGY1FmYmhmUWc4VTZ6MnM2MXB3RXd2blhpSWpESTNrb0l0bkI0RTlkQV92QUZqWDRneURVRFBINU56Yy02OTd6Sl9vZlFOSEJJS0FTTmx6SGkzaW5jbHZMZnRMNVJFNzd2UHAyNXVtamJKTUszTGxMS09mbnFSa2FfYVEzTU83ZG5QRVJ4cjBkaURZT1VDVnVUX3ZpcFQ3SVlsQjNRSGRKY29vNVpPaHh3V2ZiaW5TVGtnWjlNd2tEd3ZWTW0tRGJ6RDZHRW55RXVGUlFR?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUnFsSzRrRUtyMVV6M2ZZWE9zdnQzanFYdldGY1FmYmhmUWc4VTZ6MnM2MXB3RXd2blhpSWpESTNrb0l0bkI0RTlkQV92QUZqWDRneURVRFBINU56Yy02OTd6Sl9vZlFOSEJJS0FTTmx6SGkzaW5jbHZMZnRMNVJFNzd2UHAyNXVtamJKTUszTGxMS09mbnFSa2FfYVEzTU83ZG5QRVJ4cjBkaURZT1VDVnVUX3ZpcFQ3SVlsQjNRSGRKY29vNVpPaHh3V2ZiaW5TVGtnWjlNd2tEd3ZWTW0tRGJ6RDZHRW55RXVGUlFR?oc=5">Un bien fou (Actu.fr)</source>
+    </item>
+    <item>
+      <title>Corse : solidarité et bonnes affaires au Marché des jeunes d’Ajaccio</title>
+      <description><![CDATA[À Ajaccio, le Marché des jeunes transforme l’esprit de Noël en une fête de solidarité. Des centaines d’ouvrages et de produits locaux y sont proposés.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWdTakNOM2xHc0VrM2FUTmpqYTItVHc1SFBqMEZXdkI2MS1RZHpYZ2k1OWZPb01NbnlNaVl2OC1PY3p0eUpzQjhfc29NdXZueDZTMWEyUnlGNFNuZlpDdFpJeE5qeHBZVnlUYW9tNGhMS244UnlwQlFITFVaOEdCU215YklLd2loaTYzWDJEMkhKd3Y4TzJlbUFOcmRHbUg2MDZaeGFRbkFGWnNwdG4wSjRZdGQ5YUl6dXQ0RUN5MW1fZHZ5VWRDTFJBcHZBVkpYbWVRSk5odDRkTUUxWUE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWdTakNOM2xHc0VrM2FUTmpqYTItVHc1SFBqMEZXdkI2MS1RZHpYZ2k1OWZPb01NbnlNaVl2OC1PY3p0eUpzQjhfc29NdXZueDZTMWEyUnlGNFNuZlpDdFpJeE5qeHBZVnlUYW9tNGhMS244UnlwQlFITFVaOEdCU215YklLd2loaTYzWDJEMkhKd3Y4TzJlbUFOcmRHbUg2MDZaeGFRbkFGWnNwdG4wSjRZdGQ5YUl6dXQ0RUN5MW1fZHZ5VWRDTFJBcHZBVkpYbWVRSk5odDRkTUUxWUE?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Solidarité</category>
+      <source url="https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWdTakNOM2xHc0VrM2FUTmpqYTItVHc1SFBqMEZXdkI2MS1RZHpYZ2k1OWZPb01NbnlNaVl2OC1PY3p0eUpzQjhfc29NdXZueDZTMWEyUnlGNFNuZlpDdFpJeE5qeHBZVnlUYW9tNGhMS244UnlwQlFITFVaOEdCU215YklLd2loaTYzWDJEMkhKd3Y4TzJlbUFOcmRHbUg2MDZaeGFRbkFGWnNwdG4wSjRZdGQ5YUl6dXQ0RUN5MW1fZHZ5VWRDTFJBcHZBVkpYbWVRSk5odDRkTUUxWUE?oc=5">Un bien fou (Corse Matin)</source>
+    </item>
+    <item>
+      <title>Martinique : deux femmes remportent la 10e édition du Raid des Alizées</title>
+      <description><![CDATA[En Martinique, Elise Delannoy et Lucie Bidaut ont remporté la 10e édition du Raid des Alizées. Une performance sportive et une belle aventure collective.]]></description>
+      <link>https://la1ere.franceinfo.fr/martinique/raid-des-alizees-2026-elise-delannoy-et-lucie-bidaut-remportent-la-10e-edition-1762535.html</link>
+      <guid isPermaLink="true">https://la1ere.franceinfo.fr/martinique/raid-des-alizees-2026-elise-delannoy-et-lucie-bidaut-remportent-la-10e-edition-1762535.html</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://la1ere.franceinfo.fr/martinique/raid-des-alizees-2026-elise-delannoy-et-lucie-bidaut-remportent-la-10e-edition-1762535.html">Un bien fou (la1ere.franceinfo.fr)</source>
+    </item>
+    <item>
+      <title>Innovation : une entreprise française transforme les vieux vélos en vélos électriques</title>
+      <description><![CDATA[Syklo, une entreprise française, propose de transformer les vieux vélos en vélos électriques. Une solution écologique et économique.]]></description>
+      <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxOazFMbWZDbloycnkzNm1zemt0Z2puSVRIeHgxdE8xRFBDWGRkOHNadlB5eVZ2ZWJVY2JWQ3ZoY2FvS3U4Qmw1WGJBTVJ1MTIzdGtmN1lsV2NCbTk3bWJzWDNlZ2JSM2xZVW85ZHExV3VBZzFjR3BqR1R4eGVEUGRoMFVEbmhRZmViVUE1LXUxVHlSak9GWG1sdnJXbk9MLXhUQVlNVF85am5CQnBZV1pXeXFkbWl4MVpZUlNR?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiuwFBVV95cUxOazFMbWZDbloycnkzNm1zemt0Z2puSVRIeHgxdE8xRFBDWGRkOHNadlB5eVZ2ZWJVY2JWQ3ZoY2FvS3U4Qmw1WGJBTVJ1MTIzdGtmN1lsV2NCbTk3bWJzWDNlZ2JSM2xZVW85ZHExV3VBZzFjR3BqR1R4eGVEUGRoMFVEbmhRZmViVUE1LXUxVHlSak9GWG1sdnJXbk9MLXhUQVlNVF85am5CQnBZV1pXeXFkbWl4MVpZUlNR?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <source url="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOazFMbWZDbloycnkzNm1zemt0Z2puSVRIeHgxdE8xRFBDWGRkOHNadlB5eVZ2ZWJVY2JWQ3ZoY2FvS3U4Qmw1WGJBTVJ1MTIzdGtmN1lsV2NCbTk3bWJzWDNlZ2JSM2xZVW85ZHExV3VBZzFjR3BqR1R4eGVEUGRoMFVEbmhRZmViVUE1LXUxVHlSak9GWG1sdnJXbk9MLXhUQVlNVF85am5CQnBZV1pXeXFkbWl4MVpZUlNR?oc=5">Un bien fou (NeozOne)</source>
+    </item>
+    <item>
+      <title>Innovation : la plus grande usine de satellites d’Europe ouvre en Belgique</title>
+      <description><![CDATA[En Belgique, une usine de satellites de 20 000 m² a ouvert ses portes. Elle vise une production de 500 satellites par an.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi1AJBVV95cUxNcmtETmpqQUhpOS1RazRZQmhTLU9EREk4RDl2eVJvUzRqWFB5TEtiOVBqTzVlNENYYWl6ek04NjV3Sk5XRmN2dDR3NXBnR2ZPd01ZLWZxSHhFTk9sYmdFY0dMWFROSmFic3Z2a3lpRnhVbEY3LXlXcmJyMWZnVG9UZ09YZW1DUDQ1VUlQNGQxVjR3TlI3VHZVTE1SNURHY0NoaHMyc0VKWjl1cElxdG9BSDQyVDFGUEJ3LVhCMEQ1blFrV3VSbHd0RjZpb0Q3Y29OVjNXSW1hSndaZWFiOWpOajdfUnFnZk9CcnhBUXFHUV9GQklVdW9aS3BUYWhhbVV5LVh2eHRZZzBHQ1k5Y05jWmYxX25xU0RrdDdZYV9MX0JGQnJDWElPRVhQZG5heVVnSHlKS2lDTi1kSDNTS040Q0NPdmxhaTNvSk0xRzNEa21HNF9U?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi1AJBVV95cUxNcmtETmpqQUhpOS1RazRZQmhTLU9EREk4RDl2eVJvUzRqWFB5TEtiOVBqTzVlNENYYWl6ek04NjV3Sk5XRmN2dDR3NXBnR2ZPd01ZLWZxSHhFTk9sYmdFY0dMWFROSmFic3Z2a3lpRnhVbEY3LXlXcmJyMWZnVG9UZ09YZW1DUDQ1VUlQNGQxVjR3TlI3VHZVTE1SNURHY0NoaHMyc0VKWjl1cElxdG9BSDQyVDFGUEJ3LVhCMEQ1blFrV3VSbHd0RjZpb0Q3Y29OVjNXSW1hSndaZWFiOWpOajdfUnFnZk9CcnhBUXFHUV9GQklVdW9aS3BUYWhhbVV5LVh2eHRZZzBHQ1k5Y05jWmYxX25xU0RrdDdZYV9MX0JGQnJDWElPRVhQZG5heVVnSHlKS2lDTi1kSDNTS040Q0NPdmxhaTNvSk0xRzNEa21HNF9U?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Europe</category>
+      <source url="https://news.google.com/rss/articles/CBMi1AJBVV95cUxNcmtETmpqQUhpOS1RazRZQmhTLU9EREk4RDl2eVJvUzRqWFB5TEtiOVBqTzVlNENYYWl6ek04NjV3Sk5XRmN2dDR3NXBnR2ZPd01ZLWZxSHhFTk9sYmdFY0dMWFROSmFic3Z2a3lpRnhVbEY3LXlXcmJyMWZnVG9UZ09YZW1DUDQ1VUlQNGQxVjR3TlI3VHZVTE1SNURHY0NoaHMyc0VKWjl1cElxdG9BSDQyVDFGUEJ3LVhCMEQ1blFrV3VSbHd0RjZpb0Q3Y29OVjNXSW1hSndaZWFiOWpOajdfUnFnZk9CcnhBUXFHUV9GQklVdW9aS3BUYWhhbVV5LVh2eHRZZzBHQ1k5Y05jWmYxX25xU0RrdDdZYV9MX0JGQnJDWElPRVhQZG5heVVnSHlKS2lDTi1kSDNTS040Q0NPdmxhaTNvSk0xRzNEa21HNF9U?oc=5">Un bien fou (BFM)</source>
+    </item>
+    <item>
+      <title>Écologie : le barrage de la Rance, 60 ans après son inauguration, reste une exception énergétique</title>
+      <description><![CDATA[Le barrage de la Rance, inauguré il y a 60 ans, reste une exception dans le paysage énergétique français. Une prouesse technique toujours d’actualité.]]></description>
+      <link>https://news.google.com/rss/articles/CBMilgJBVV95cUxNSUtwaWRrR2ZOa1lJalJBcjJSMUZQUXVZamYtTG9sLWJ5R1JydUxlNHJkSzBiLVJLV2FPa3J0cDJ1TzdKRTUxMHlIMkR5OUJjaEkxbjZva2lwd0xQbjhjYVkwSGNNeHF0UEFiTnpELTdiMmFuR3g4dFYtZFhpSk9hUWl4S1pFWlFIRjUwalhoUEtwdHNzaU1nS091clhZalAzRGtPTEt5aHBZbnljX3B1dld2MExPYVFsZkFJNUt5TUtqUUxuQTFnN19FRHNOTURvMDFMOUp3am12T0tuTWtjZUNEMjNZd0hIUlh1SDlzWV9vckVjcU1jOTNwS2pxZGY3TFNsSzNSUlgyaElkNk04TzVReXJVdw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMilgJBVV95cUxNSUtwaWRrR2ZOa1lJalJBcjJSMUZQUXVZamYtTG9sLWJ5R1JydUxlNHJkSzBiLVJLV2FPa3J0cDJ1TzdKRTUxMHlIMkR5OUJjaEkxbjZva2lwd0xQbjhjYVkwSGNNeHF0UEFiTnpELTdiMmFuR3g4dFYtZFhpSk9hUWl4S1pFWlFIRjUwalhoUEtwdHNzaU1nS091clhZalAzRGtPTEt5aHBZbnljX3B1dld2MExPYVFsZkFJNUt5TUtqUUxuQTFnN19FRHNOTURvMDFMOUp3am12T0tuTWtjZUNEMjNZd0hIUlh1SDlzWV9vckVjcU1jOTNwS2pxZGY3TFNsSzNSUlgyaElkNk04TzVReXJVdw?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://news.google.com/rss/articles/CBMilgJBVV95cUxNSUtwaWRrR2ZOa1lJalJBcjJSMUZQUXVZamYtTG9sLWJ5R1JydUxlNHJkSzBiLVJLV2FPa3J0cDJ1TzdKRTUxMHlIMkR5OUJjaEkxbjZva2lwd0xQbjhjYVkwSGNNeHF0UEFiTnpELTdiMmFuR3g4dFYtZFhpSk9hUWl4S1pFWlFIRjUwalhoUEtwdHNzaU1nS091clhZalAzRGtPTEt5aHBZbnljX3B1dld2MExPYVFsZkFJNUt5TUtqUUxuQTFnN19FRHNOTURvMDFMOUp3am12T0tuTWtjZUNEMjNZd0hIUlh1SDlzWV9vckVjcU1jOTNwS2pxZGY3TFNsSzNSUlgyaElkNk04TzVReXJVdw?oc=5">Un bien fou (Franceinfo)</source>
+    </item>
+    <item>
+      <title>Santé : un vaccin à ARN messager contre Ebola testé avec succès en Ouganda</title>
+      <description><![CDATA[L’Ouganda a lancé un essai de vaccin à ARN messager contre Ebola. Une avancée majeure pour la lutte contre cette maladie.]]></description>
+      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNSzNIRG5jQlV3TzFPb0RCalVGR1pUT0hOcGc5dXZsQUdVZmhZSC1WVzlkSldaajRvcFFaM3dhWXE4eWNyY0U4TDd4YXZXVWMyYnJXeTl3VFBmVElPaW9ySW0zaHNWeXV2SWFWZ1gzZHFmUGRuQ0JKQ0Jld3BlSDFwUVZRQQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMigwFBVV95cUxNSzNIRG5jQlV3TzFPb0RCalVGR1pUT0hOcGc5dXZsQUdVZmhZSC1WVzlkSldaajRvcFFaM3dhWXE4eWNyY0U4TDd4YXZXVWMyYnJXeTl3VFBmVElPaW9ySW0zaHNWeXV2SWFWZ1gzZHFmUGRuQ0JKQ0Jld3BlSDFwUVZRQQ?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://news.google.com/rss/articles/CBMigwFBVV95cUxNSzNIRG5jQlV3TzFPb0RCalVGR1pUT0hOcGc5dXZsQUdVZmhZSC1WVzlkSldaajRvcFFaM3dhWXE4eWNyY0U4TDd4YXZXVWMyYnJXeTl3VFBmVElPaW9ySW0zaHNWeXV2SWFWZ1gzZHFmUGRuQ0JKQ0Jld3BlSDFwUVZRQQ?oc=5">Un bien fou (Libnanews)</source>
+    </item>
+    <item>
+      <title>Solidarité : un concert de Noël solidaire organisé après les inondations dans la Somme</title>
+      <description><![CDATA[Dans la Somme, un concert de Noël solidaire a été organisé pour soutenir les victimes des inondations. Une belle initiative collective.]]></description>
+      <link>https://www.20minutes.fr/arts-stars/insolite/4266241-20261127-somme-concert-noel-solidaire-apres-inondations-arrest-vendredi-27-novembre?at_medium=display&amp;amp;at_campaign=149</link>
+      <guid isPermaLink="true">https://www.20minutes.fr/arts-stars/insolite/4266241-20261127-somme-concert-noel-solidaire-apres-inondations-arrest-vendredi-27-novembre?at_medium=display&amp;amp;at_campaign=149</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.20minutes.fr/arts-stars/insolite/4266241-20261127-somme-concert-noel-solidaire-apres-inondations-arrest-vendredi-27-novembre?at_medium=display&amp;amp;at_campaign=149">Un bien fou (20 Minutes)</source>
+    </item>
+    <item>
+      <title>Culture : un spectacle de théâtre jeunesse implique les enfants dans la lecture</title>
+      <description><![CDATA[Au Salon du livre de Montreuil, le théâtre jeunesse permet aux enfants de s’impliquer dans la lecture. Une approche innovante et ludique.]]></description>
+      <link>https://www.franceinfo.fr/culture/livres/salon-du-livre-et-de-la-presse-jeunesse-de-montreuil/salon-du-livre-de-montreuil-avec-le-theatre-jeunesse-les-enfants-sont-davantage-impliques-dans-la-lecture_8304390.html#xtor=RSS-3-%5Bculture%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/culture/livres/salon-du-livre-et-de-la-presse-jeunesse-de-montreuil/salon-du-livre-de-montreuil-avec-le-theatre-jeunesse-les-enfants-sont-davantage-impliques-dans-la-lecture_8304390.html#xtor=RSS-3-%5Bculture%5D</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.franceinfo.fr/culture/livres/salon-du-livre-et-de-la-presse-jeunesse-de-montreuil/salon-du-livre-de-montreuil-avec-le-theatre-jeunesse-les-enfants-sont-davantage-impliques-dans-la-lecture_8304390.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (Franceinfo)</source>
+    </item>
+    <item>
+      <title>Insolite : une poutine végane envoyée dans l’espace à bord de la Station spatiale internationale</title>
+      <description><![CDATA[La Station spatiale internationale a reçu une poutine végane. Une initiative insolite qui a fait le tour du monde.]]></description>
+      <link>https://www.20minutes.fr/societe/4266459-20261128-station-spatiale-internationale-poutine-vegane-envoyee-espace?at_medium=display&amp;amp;at_campaign=149</link>
+      <guid isPermaLink="true">https://www.20minutes.fr/societe/4266459-20261128-station-spatiale-internationale-poutine-vegane-envoyee-espace?at_medium=display&amp;amp;at_campaign=149</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <source url="https://www.20minutes.fr/societe/4266459-20261128-station-spatiale-internationale-poutine-vegane-envoyee-espace?at_medium=display&amp;amp;at_campaign=149">Un bien fou (20 Minutes)</source>
+    </item>
+    <item>
+      <title>Insolite : un village entier transformé en calendrier de l’Avent géant près de Lyon</title>
+      <description><![CDATA[Près de Lyon, un village entier a été transformé en calendrier de l’Avent géant. Une initiative insolite qui attire des visiteurs.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZFp0TWFSTjJRd3NmcUxxaG9TYmwtUUt6S1NTUlNGUllSOGhCTVp2TmNOUnI2M19qNmZwRkNRb2ZQckJEajBpWGZ0eHdETGhkekhPd1JKSDlhakRmQWNPR1pXQTVTTVJVUWZ0OW9oT0pZREFhN01KLXlydzI2ZGp6T0h6WU1sTWFpU2pkX0M2M213WmFZQkNCd2cwdnUwT2pHV2Q3cUpsOU1sYW0zNzFCTDFBNVZFS3JkXzR6NEt0Y3RzRkU3VTJNZlIwRTYtejNrc195U1BLY0EwMDlkbXQwT3pXQjNCa3M5RzZacA?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZFp0TWFSTjJRd3NmcUxxaG9TYmwtUUt6S1NTUlNGUllSOGhCTVp2TmNOUnI2M19qNmZwRkNRb2ZQckJEajBpWGZ0eHdETGhkekhPd1JKSDlhakRmQWNPR1pXQTVTTVJVUWZ0OW9oT0pZREFhN01KLXlydzI2ZGp6T0h6WU1sTWFpU2pkX0M2M213WmFZQkNCd2cwdnUwT2pHV2Q3cUpsOU1sYW0zNzFCTDFBNVZFS3JkXzR6NEt0Y3RzRkU3VTJNZlIwRTYtejNrc195U1BLY0EwMDlkbXQwT3pXQjNCa3M5RzZacA?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Insolite</category>
+      <source url="https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZFp0TWFSTjJRd3NmcUxxaG9TYmwtUUt6S1NTUlNGUllSOGhCTVp2TmNOUnI2M19qNmZwRkNRb2ZQckJEajBpWGZ0eHdETGhkekhPd1JKSDlhakRmQWNPR1pXQTVTTVJVUWZ0OW9oT0pZREFhN01KLXlydzI2ZGp6T0h6WU1sTWFpU2pkX0M2M213WmFZQkNCd2cwdnUwT2pHV2Q3cUpsOU1sYW0zNzFCTDFBNVZFS3JkXzR6NEt0Y3RzRkU3VTJNZlIwRTYtejNrc195U1BLY0EwMDlkbXQwT3pXQjNCa3M5RzZacA?oc=5">Un bien fou (Ulysse Travel)</source>
+    </item>
+    <item>
+      <title>Basketball féminin : l’USO Mondeville confirme sa solidité</title>
+      <description><![CDATA[L’USO Mondeville enchaîne les victoires en Ligue 2 féminine. Une performance qui témoigne de la régularité et de la force de l’équipe.]]></description>
+      <link>https://www.ouest-france.fr/sport/basket/mondeville/basket-ligue-2-feminine-solide-luso-mondeville-enchaine-et-simpose-sans-trembler-sur-le-parquet-de-nice-ddac4a96-eb74-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&amp;amp;utm_medium=fluxrss&amp;amp;utm_campaign=banquedecontenu</link>
+      <guid isPermaLink="true">https://www.ouest-france.fr/sport/basket/mondeville/basket-ligue-2-feminine-solide-luso-mondeville-enchaine-et-simpose-sans-trembler-sur-le-parquet-de-nice-ddac4a96-eb74-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&amp;amp;utm_medium=fluxrss&amp;amp;utm_campaign=banquedecontenu</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Sport</category>
+      <source url="https://www.ouest-france.fr/sport/basket/mondeville/basket-ligue-2-feminine-solide-luso-mondeville-enchaine-et-simpose-sans-trembler-sur-le-parquet-de-nice-ddac4a96-eb74-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&amp;amp;utm_medium=fluxrss&amp;amp;utm_campaign=banquedecontenu">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Data centers : une opportunité technologique à encadrer pour l'Europe</title>
+      <description><![CDATA[L'Europe s'interroge sur le rôle des data centers dans son paysage numérique. Ces infrastructures, essentielles au développement technologique, soulèvent des questions sur leur impact environnemental et énergétique.]]></description>
+      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3pYSXZNNnFrQmxYLVFMWDlSRW90eTczU2RUSlBDVm9Ua2gzY0lSaXgyUjlLS3UyZjFVUzdUSE1ObFV5a0Fza2lkX3hKYUhJWVRvUEgtSWdTd2p5RlUtSTVVdy1CczZNdXdSSHYyZGJ1a0Z2aTd1ckdFY3J3MFVtRWI5d19yWmdBT3htNVlMYjg4X2c4LU5xZXg3dno3dWstR0hPN0ZxNTZZWkU?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3pYSXZNNnFrQmxYLVFMWDlSRW90eTczU2RUSlBDVm9Ua2gzY0lSaXgyUjlLS3UyZjFVUzdUSE1ObFV5a0Fza2lkX3hKYUhJWVRvUEgtSWdTd2p5RlUtSTVVdy1CczZNdXdSSHYyZGJ1a0Z2aTd1ckdFY3J3MFVtRWI5d19yWmdBT3htNVlMYjg4X2c4LU5xZXg3dno3dWstR0hPN0ZxNTZZWkU?oc=5</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Europe</category>
+      <source url="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3pYSXZNNnFrQmxYLVFMWDlSRW90eTczU2RUSlBDVm9Ua2gzY0lSaXgyUjlLS3UyZjFVUzdUSE1ObFV5a0Fza2lkX3hKYUhJWVRvUEgtSWdTd2p5RlUtSTVVdy1CczZNdXdSSHYyZGJ1a0Z2aTd1ckdFY3J3MFVtRWI5d19yWmdBT3htNVlMYjg4X2c4LU5xZXg3dno3dWstR0hPN0ZxNTZZWkU?oc=5">Un bien fou (Presse francaise)</source>
+    </item>
     <item>
       <title>Val-d’Oise : un cours d’eau retrouve sa vitalité après des années de pollution</title>
       <description><![CDATA[Le ru de Liesse, asséché depuis les années 1980, coule à nouveau grâce à un projet de restauration écologique. Une victoire pour la biodiversité locale.]]></description>
@@ -59,7 +185,7 @@
       <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX1VVTTBBT08wNmhXaXF1c01jbWZfMFRPLTFOamFaeEE0eE9BV1NpMXNkeER4dU5XOE00eXQtRmdwUC0yUXFCbjBEZ0hINm1LNlpMQ0NnQjlldFJRVS00R1BzQUE2T1V0ZFQzYUZPaU11c3JGZFZ3N2VnVExfVVJ5amFmYW5UZnJZOWZpWWlWb0ZxSmUyLUxEc3ZrU3RBSVh0elhaZjRXdzRvVXAwMVUyLVFuOUNvSEFnNk5PSWd5bnk4YkxSVHJTLQ?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX1VVTTBBT08wNmhXaXF1c01jbWZfMFRPLTFOamFaeEE0eE9BV1NpMXNkeER4dU5XOE00eXQtRmdwUC0yUXFCbjBEZ0hINm1LNlpMQ0NnQjlldFJRVS00R1BzQUE2T1V0ZFQzYUZPaU11c3JGZFZ3N2VnVExfVVJ5amFmYW5UZnJZOWZpWWlWb0ZxSmUyLUxEc3ZrU3RBSVh0elhaZjRXdzRvVXAwMVUyLVFuOUNvSEFnNk5PSWd5bnk4YkxSVHJTLQ?oc=5</guid>
       <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Europe</category>
+      <category>France</category>
       <source url="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX1VVTTBBT08wNmhXaXF1c01jbWZfMFRPLTFOamFaeEE0eE9BV1NpMXNkeER4dU5XOE00eXQtRmdwUC0yUXFCbjBEZ0hINm1LNlpMQ0NnQjlldFJRVS00R1BzQUE2T1V0ZFQzYUZPaU11c3JGZFZ3N2VnVExfVVJ5amFmYW5UZnJZOWZpWWlWb0ZxSmUyLUxEc3ZrU3RBSVh0elhaZjRXdzRvVXAwMVUyLVFuOUNvSEFnNk5PSWd5bnk4YkxSVHJTLQ?oc=5">Un bien fou (Presse francaise)</source>
     </item>
     <item>
@@ -151,132 +277,6 @@
       <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
       <category>Écologie</category>
       <source url="https://vert.eco/biodiversite/la-religieuse-le-gland-et-loiseau-en-ardeche-labbaye-qui-plantait-des-arbres-face-au-changement-climatique/">Un bien fou (Vert.eco)</source>
-    </item>
-    <item>
-      <title>Châteauneuf-du-Faou : le Téléthon récolte déjà 300 € grâce à la solidarité locale</title>
-      <description><![CDATA[Le Téléthon de Châteauneuf-du-Faou a déjà récolté 300 € grâce à la mobilisation des habitants. Une première étape encourageante pour l'édition 2026.]]></description>
-      <link>https://news.google.com/rss/articles/CBMiigJBVV95cUxNOVZ6ZzA3THNmMHNYcmptdWxtbTlNYjRlQVpsVWo0S0JkWFlVYnppcEFhRzNneHFBTEw4eENYd3h1MEs1eXk4YWh3WVAtckFWM0xlb0tpdHlSY2dvd2NwVFZSMElWTFRIUjVLamNjR3hnZ0dpeFlDTmdoTXladTFFUXpRR3dhc19zVGQtUUFvVThZMUl4eHhqTlVPdERqWExoSFhmM0NManB0VjdQRS04TU9ERW5CdXk1RWNFWWhlSVBhUDVyazFsWHBjb2tHdjRLUU1kbXNmNFFxcmVRWWJVbDk1ak4wT1VPSktVVFR4ZGphM3NfQXdSWVNMTnZ1cFh2dU5RNjFwQldxUQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiigJBVV95cUxNOVZ6ZzA3THNmMHNYcmptdWxtbTlNYjRlQVpsVWo0S0JkWFlVYnppcEFhRzNneHFBTEw4eENYd3h1MEs1eXk4YWh3WVAtckFWM0xlb0tpdHlSY2dvd2NwVFZSMElWTFRIUjVLamNjR3hnZ0dpeFlDTmdoTXladTFFUXpRR3dhc19zVGQtUUFvVThZMUl4eHhqTlVPdERqWExoSFhmM0NManB0VjdQRS04TU9ERW5CdXk1RWNFWWhlSVBhUDVyazFsWHBjb2tHdjRLUU1kbXNmNFFxcmVRWWJVbDk1ak4wT1VPSktVVFR4ZGphM3NfQXdSWVNMTnZ1cFh2dU5RNjFwQldxUQ?oc=5</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://news.google.com/rss/articles/CBMiigJBVV95cUxNOVZ6ZzA3THNmMHNYcmptdWxtbTlNYjRlQVpsVWo0S0JkWFlVYnppcEFhRzNneHFBTEw4eENYd3h1MEs1eXk4YWh3WVAtckFWM0xlb0tpdHlSY2dvd2NwVFZSMElWTFRIUjVLamNjR3hnZ0dpeFlDTmdoTXladTFFUXpRR3dhc19zVGQtUUFvVThZMUl4eHhqTlVPdERqWExoSFhmM0NManB0VjdQRS04TU9ERW5CdXk1RWNFWWhlSVBhUDVyazFsWHBjb2tHdjRLUU1kbXNmNFFxcmVRWWJVbDk1ak4wT1VPSktVVFR4ZGphM3NfQXdSWVNMTnZ1cFh2dU5RNjFwQldxUQ?oc=5">Un bien fou (Ouest-France)</source>
-    </item>
-    <item>
-      <title>Bonchamp-lès-Laval : les bénévoles s'activent pour organiser le marché de Noël</title>
-      <description><![CDATA[Les bénévoles de Bonchamp-lès-Laval se mobilisent pour préparer le marché de Noël. Une occasion de renforcer les liens sociaux et de célébrer les traditions locales.]]></description>
-      <link>https://news.google.com/rss/articles/CBMiggJBVV95cUxPdW94aFBQNFYxOFh1LVBXYTNaMm8wTk5FNUdTTGxad0gzMXFpMzhxRnNCdVlvSF9LUkdVSVRHMHBNRm83T0pRbVhoQlJoRVVZZ0NnajlmcWVlTXA4MDFxd3JoMnZBWGNUYUROOTdzcXA3OVo4T0pwQk9lNVZ2VkJjWFloenlzd2cwdjk5M2VSUm8xV2lENHVkMGpuQmkyUlFfamN6di1FblRockNmZTZWY3lCUjdCazR3R1JtYWswMFdGV2tXLUxXbXlYZU1IdllWZTJ3RzE0aWFCbV9PdFU4V0JzNk9IQUdObWE4M3BzTUVjbDVZalVkNGZVR2xIeEtUWFE?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiggJBVV95cUxPdW94aFBQNFYxOFh1LVBXYTNaMm8wTk5FNUdTTGxad0gzMXFpMzhxRnNCdVlvSF9LUkdVSVRHMHBNRm83T0pRbVhoQlJoRVVZZ0NnajlmcWVlTXA4MDFxd3JoMnZBWGNUYUROOTdzcXA3OVo4T0pwQk9lNVZ2VkJjWFloenlzd2cwdjk5M2VSUm8xV2lENHVkMGpuQmkyUlFfamN6di1FblRockNmZTZWY3lCUjdCazR3R1JtYWswMFdGV2tXLUxXbXlYZU1IdllWZTJ3RzE0aWFCbV9PdFU4V0JzNk9IQUdObWE4M3BzTUVjbDVZalVkNGZVR2xIeEtUWFE?oc=5</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://news.google.com/rss/articles/CBMiggJBVV95cUxPdW94aFBQNFYxOFh1LVBXYTNaMm8wTk5FNUdTTGxad0gzMXFpMzhxRnNCdVlvSF9LUkdVSVRHMHBNRm83T0pRbVhoQlJoRVVZZ0NnajlmcWVlTXA4MDFxd3JoMnZBWGNUYUROOTdzcXA3OVo4T0pwQk9lNVZ2VkJjWFloenlzd2cwdjk5M2VSUm8xV2lENHVkMGpuQmkyUlFfamN6di1FblRockNmZTZWY3lCUjdCazR3R1JtYWswMFdGV2tXLUxXbXlYZU1IdllWZTJ3RzE0aWFCbV9PdFU4V0JzNk9IQUdObWE4M3BzTUVjbDVZalVkNGZVR2xIeEtUWFE?oc=5">Un bien fou (Ouest-France)</source>
-    </item>
-    <item>
-      <title>Cinéma : Jodie Foster se confie sur son envie de jouer des rôles de méchante</title>
-      <description><![CDATA[Jodie Foster a révélé son envie de jouer des rôles de méchante au cinéma. Une déclaration qui surprend et intrigue les fans de l'actrice.]]></description>
-      <link>https://www.franceinfo.fr/culture/cinema/jodie-foster-j-ai-toujours-voulu-jouer-une-mechante_8303235.html</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/culture/cinema/jodie-foster-j-ai-toujours-voulu-jouer-une-mechante_8303235.html</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.franceinfo.fr/culture/cinema/jodie-foster-j-ai-toujours-voulu-jouer-une-mechante_8303235.html">Un bien fou (France Info)</source>
-    </item>
-    <item>
-      <title>Musique : Peter Gabriel sort son album &quot;O/I&quot;, la dernière touche d'un diptyque foisonnant</title>
-      <description><![CDATA[Peter Gabriel a sorti son album "O/I", marquant la dernière touche d'un diptyque foisonnant entamé en 2023. Une œuvre qui confirme son statut d'artiste visionnaire.]]></description>
-      <link>https://www.franceinfo.fr/culture/musique/rock/avec-son-album-o-i-peter-gabriel-met-la-derniere-touche-a-un-diptyque-foisonnant-entame-en-2023_8279285.html</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/culture/musique/rock/avec-son-album-o-i-peter-gabriel-met-la-derniere-touche-a-un-diptyque-foisonnant-entame-en-2023_8279285.html</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.franceinfo.fr/culture/musique/rock/avec-son-album-o-i-peter-gabriel-met-la-derniere-touche-a-un-diptyque-foisonnant-entame-en-2023_8279285.html">Un bien fou (France Info)</source>
-    </item>
-    <item>
-      <title>Un espoir concret pour sauver le cheptel allaitant français</title>
-      <description><![CDATA[Les éleveurs voient enfin poindre une lueur d’espoir pour préserver leurs troupeaux. La situation, longtemps préoccupante, pourrait connaître un tournant décisif.]]></description>
-      <link>https://www.lafranceagricole.fr/vache-allaitante/article/906721/vers-la-fin-de-la-decapitalisation-du-cheptel-allaitant-francais</link>
-      <guid isPermaLink="true">https://www.lafranceagricole.fr/vache-allaitante/article/906721/vers-la-fin-de-la-decapitalisation-du-cheptel-allaitant-francais</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-      <category>France</category>
-      <source url="https://www.lafranceagricole.fr/vache-allaitante/article/906721/vers-la-fin-de-la-decapitalisation-du-cheptel-allaitant-francais">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>La cueillette de plantes sauvages séduit une nouvelle génération en Europe</title>
-      <description><![CDATA[Une tendance apaisante et écologique gagne du terrain chez les jeunes Européens. Cette activité, à la fois ludique et responsable, redonne du sens à leur rapport à la nature.]]></description>
-      <link>https://www.france24.com/fr/europe/20261127-cueillir-des-plantes-sauvages-le-nouveau-passe-temps-des-jeunes</link>
-      <guid isPermaLink="true">https://www.france24.com/fr/europe/20261127-cueillir-des-plantes-sauvages-le-nouveau-passe-temps-des-jeunes</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-      <category>France</category>
-      <source url="https://www.france24.com/fr/europe/20261127-cueillir-des-plantes-sauvages-le-nouveau-passe-temps-des-jeunes">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Une année record pour les dons de sang à Sennecey-le-Grand</title>
-      <description><![CDATA[Le centre de don de sang de Sennecey-le-Grand, en Saône-et-Loire, a enregistré une collecte exceptionnelle cette année. Plus de 1 200 poches de sang ont été prélevées, un record pour l’établissement.]]></description>
-      <link>https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWViVzJTejZGdk1sZlAxTUVEWlBmZFVzSVAtQ1JyQ2dFaHNTa25mOTRndmZISFBoOXZtTDhfSjBfSEhhdE5TU1A0M1YzSm5SSHlWcXJBX2pnQW9HZWR4VVlvYnBJel9fcUZqZGRhVUxtYWJVSE55OFpHWDZMaEVWSw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWViVzJTejZGdk1sZlAxTUVEWlBmZFVzSVAtQ1JyQ2dFaHNTa25mOTRndmZISFBoOXZtTDhfSjBfSEhhdE5TU1A0M1YzSm5SSHlWcXJBX2pnQW9HZWR4VVlvYnBJel9fcUZqZGRhVUxtYWJVSE55OFpHWDZMaEVWSw?oc=5</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWViVzJTejZGdk1sZlAxTUVEWlBmZFVzSVAtQ1JyQ2dFaHNTa25mOTRndmZISFBoOXZtTDhfSjBfSEhhdE5TU1A0M1YzSm5SSHlWcXJBX2pnQW9HZWR4VVlvYnBJel9fcUZqZGRhVUxtYWJVSE55OFpHWDZMaEVWSw?oc=5">Un bien fou (Le JSL)</source>
-    </item>
-    <item>
-      <title>Noël solidaire à Saint-Génis-des-Fontaines avec des animations pour tous</title>
-      <description><![CDATA[La commune de Saint-Génis-des-Fontaines organise un Noël solidaire avec des animations pour les enfants et les familles. Plusieurs associations locales participent à l’événement.]]></description>
-      <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxOb21wRXpmNHZXbUF5MnRCWTRnU0pPcGdENVE4QWs5Nl83STZld05SMjk2VlBmbnh2MFhqOG9TNWJ2alc4OFR6OWlkR0EzMjltektrY2t6cEtfZnh3MEpDcFpzQzEzdk56emJ1OWQ4TnIyVEdGVFRsd25pVUZBdzcwRXN4U2s4bW55T2oxR1JRRWkxZlJXa3Q3NXpR?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMimgFBVV95cUxOb21wRXpmNHZXbUF5MnRCWTRnU0pPcGdENVE4QWs5Nl83STZld05SMjk2VlBmbnh2MFhqOG9TNWJ2alc4OFR6OWlkR0EzMjltektrY2t6cEtfZnh3MEpDcFpzQzEzdk56emJ1OWQ4TnIyVEdGVFRsd25pVUZBdzcwRXN4U2s4bW55T2oxR1JRRWkxZlJXa3Q3NXpR?oc=5</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://news.google.com/rss/articles/CBMimgFBVV95cUxOb21wRXpmNHZXbUF5MnRCWTRnU0pPcGdENVE4QWs5Nl83STZld05SMjk2VlBmbnh2MFhqOG9TNWJ2alc4OFR6OWlkR0EzMjltektrY2t6cEtfZnh3MEpDcFpzQzEzdk56emJ1OWQ4TnIyVEdGVFRsd25pVUZBdzcwRXN4U2s4bW55T2oxR1JRRWkxZlJXa3Q3NXpR?oc=5">Un bien fou (L'Indépendant)</source>
-    </item>
-    <item>
-      <title>Pays de la Loire : 50 collectionneurs de capsules se retrouvent pour partager leur passion</title>
-      <description><![CDATA[À Angers, en Maine-et-Loire, une cinquantaine de passionnés de capsules ont échangé leurs collections lors d’un événement dédié. Une initiative qui met en lumière un hobby méconnu.]]></description>
-      <link>https://www.20minutes.fr/societe/4266288-20261127-maine-loire-50-collectionneurs-capsules-retrouves-partager-passion?at_medium=display&amp;at_campaign=149</link>
-      <guid isPermaLink="true">https://www.20minutes.fr/societe/4266288-20261127-maine-loire-50-collectionneurs-capsules-retrouves-partager-passion?at_medium=display&amp;at_campaign=149</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://www.20minutes.fr/societe/4266288-20261127-maine-loire-50-collectionneurs-capsules-retrouves-partager-passion?at_medium=display&amp;at_campaign=149">Un bien fou (20 Minutes)</source>
-    </item>
-    <item>
-      <title>Santé : un centre propose un bilan de santé gratuit en Dordogne</title>
-      <description><![CDATA[Un nouveau centre médical en Dordogne offre des bilans de santé gratuits à la population locale. Une initiative pour améliorer l’accès aux soins.]]></description>
-      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxNS3RiREpUZ3pOckZBbkVDU0RZelBkU2sxdXRhUXBHM2M4Uzh3ak1Wb3ZCTnJqeXZhclhSOU9GMm9MZHdaaFA2a2ZGS19aMVZMaWlVeGl5LUF0VUtTTElrZHRteDVXQ0FYNW90WVI0NDF3Wm1IUHBfX3dkMmk2WkxXR09vbmtaRFdqYmlYeVhTUEFBT2pyLS1nUWtyY21GNHRuM3B3Z3ZhckpQeVZwdDhBMQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMisAFBVV95cUxNS3RiREpUZ3pOckZBbkVDU0RZelBkU2sxdXRhUXBHM2M4Uzh3ak1Wb3ZCTnJqeXZhclhSOU9GMm9MZHdaaFA2a2ZGS19aMVZMaWlVeGl5LUF0VUtTTElrZHRteDVXQ0FYNW90WVI0NDF3Wm1IUHBfX3dkMmk2WkxXR09vbmtaRFdqYmlYeVhTUEFBT2pyLS1nUWtyY21GNHRuM3B3Z3ZhckpQeVZwdDhBMQ?oc=5</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://news.google.com/rss/articles/CBMisAFBVV95cUxNS3RiREpUZ3pOckZBbkVDU0RZelBkU2sxdXRhUXBHM2M4Uzh3ak1Wb3ZCTnJqeXZhclhSOU9GMm9MZHdaaFA2a2ZGS19aMVZMaWlVeGl5LUF0VUtTTElrZHRteDVXQ0FYNW90WVI0NDF3Wm1IUHBfX3dkMmk2WkxXR09vbmtaRFdqYmlYeVhTUEFBT2pyLS1nUWtyY21GNHRuM3B3Z3ZhckpQeVZwdDhBMQ?oc=5">Un bien fou (20 Minutes)</source>
-    </item>
-    <item>
-      <title>Écologie : Enercoop développe un projet photovoltaïque citoyen dans le Loiret</title>
-      <description><![CDATA[Enercoop, fournisseur d’électricité verte, lance un projet photovoltaïque citoyen dans le Loiret. Une initiative pour accélérer la transition énergétique locale.]]></description>
-      <link>https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWG93V0c1cjVEQlJzcnBkTG1lQy1oWlVUM3p4MUE5cFF4OEM4eUtRem83N3dqRE94NFFRZEFROTNaQXEyZUd1WU1wa0JJelFSekhCck9oMFhJXzQ3QVllZVg2RURUeWtzaWg2LXFfTTF2eEZiUFdqdDVBSkJNaF90MTRqX2lDNllDYXJXX3ptenpfUHhUc2lhUDFHc2k3MjBkdmVXbFhMM0lwbm95S21uaEsya0pWQXhVT0JFY2dzUTFPbUdxUTFZaVgyTGhsVVF6TnJnRm1qeXdqQ0hlYUpVRnlLa2pDSExWWmpjazZvVDY1TWl6VjRNeG8xdXo4VFFfRVdURG8ta0dxMjg?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWG93V0c1cjVEQlJzcnBkTG1lQy1oWlVUM3p4MUE5cFF4OEM4eUtRem83N3dqRE94NFFRZEFROTNaQXEyZUd1WU1wa0JJelFSekhCck9oMFhJXzQ3QVllZVg2RURUeWtzaWg2LXFfTTF2eEZiUFdqdDVBSkJNaF90MTRqX2lDNllDYXJXX3ptenpfUHhUc2lhUDFHc2k3MjBkdmVXbFhMM0lwbm95S21uaEsya0pWQXhVT0JFY2dzUTFPbUdxUTFZaVgyTGhsVVF6TnJnRm1qeXdqQ0hlYUpVRnlLa2pDSExWWmpjazZvVDY1TWl6VjRNeG8xdXo4VFFfRVdURG8ta0dxMjg?oc=5</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWG93V0c1cjVEQlJzcnBkTG1lQy1oWlVUM3p4MUE5cFF4OEM4eUtRem83N3dqRE94NFFRZEFROTNaQXEyZUd1WU1wa0JJelFSekhCck9oMFhJXzQ3QVllZVg2RURUeWtzaWg2LXFfTTF2eEZiUFdqdDVBSkJNaF90MTRqX2lDNllDYXJXX3ptenpfUHhUc2lhUDFHc2k3MjBkdmVXbFhMM0lwbm95S21uaEsya0pWQXhVT0JFY2dzUTFPbUdxUTFZaVgyTGhsVVF6TnJnRm1qeXdqQ0hlYUpVRnlLa2pDSExWWmpjazZvVDY1TWl6VjRNeG8xdXo4VFFfRVdURG8ta0dxMjg?oc=5">Un bien fou (Le Berry Républicain)</source>
-    </item>
-    <item>
-      <title>Solidarité : la Croix-Rouge lance un appel aux dons de couvertures en Haute-Vienne</title>
-      <description><![CDATA[La Croix-Rouge de Haute-Vienne lance un appel aux dons de couvertures pour aider les personnes vulnérables à affronter l’hiver.]]></description>
-      <link>https://www.20minutes.fr/societe/4266252-20261127-haute-vienne-approche-hiver-croix-rouge-manque-couvertures-lance-appel-dons?at_medium=display&amp;at_campaign=149</link>
-      <guid isPermaLink="true">https://www.20minutes.fr/societe/4266252-20261127-haute-vienne-approche-hiver-croix-rouge-manque-couvertures-lance-appel-dons?at_medium=display&amp;at_campaign=149</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://www.20minutes.fr/societe/4266252-20261127-haute-vienne-approche-hiver-croix-rouge-manque-couvertures-lance-appel-dons?at_medium=display&amp;at_campaign=149">Un bien fou (20 Minutes)</source>
-    </item>
-    <item>
-      <title>Culture : une jatte-téton commandée pour Marie-Antoinette vendue 3 millions d’euros aux enchères</title>
-      <description><![CDATA[Une jatte-téton, objet commandé pour Marie-Antoinette, a été vendue pour près de 3 millions d’euros lors d’une vente aux enchères à Paris.]]></description>
-      <link>https://www.franceinfo.fr/culture/patrimoine/une-jatte-teton-commandee-pour-marie-antoinette-vendue-pres-de-3-millions-d-euros-aux-encheres-a-paris_8302878.html#xtor=RSS-3-%5Bculture%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/culture/patrimoine/une-jatte-teton-commandee-pour-marie-antoinette-vendue-pres-de-3-millions-d-euros-aux-encheres-a-paris_8302878.html#xtor=RSS-3-%5Bculture%5D</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.franceinfo.fr/culture/patrimoine/une-jatte-teton-commandee-pour-marie-antoinette-vendue-pres-de-3-millions-d-euros-aux-encheres-a-paris_8302878.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (France Info)</source>
-    </item>
-    <item>
-      <title>Culture : Mc Solaar et Youssoupha célèbrent la culture française à travers la langue</title>
-      <description><![CDATA[Les rappeurs Mc Solaar et Youssoupha évoquent leur attachement à la culture française dans un entretien exclusif. Une fierté partagée pour leur héritage.]]></description>
-      <link>https://www.lefigaro.fr/musique/mc-solaar-et-youssoupha-nous-avons-epouse-la-culture-francaise-a-travers-la-langue-20261127</link>
-      <guid isPermaLink="true">https://www.lefigaro.fr/musique/mc-solaar-et-youssoupha-nous-avons-epouse-la-culture-francaise-a-travers-la-langue-20261127</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.lefigaro.fr/musique/mc-solaar-et-youssoupha-nous-avons-epouse-la-culture-francaise-a-travers-la-langue-20261127">Un bien fou (Le Figaro)</source>
     </item>
   </channel>
 </rss>
