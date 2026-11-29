@@ -1,15 +1,16 @@
 {
-  "date": "2026-11-29T14:06:49.020Z",
+  "date": "2026-11-29T15:38:35.628Z",
   "edition": "17 h",
-  "fluxTotal": 114,
+  "fluxTotal": 115,
   "fluxActifs": 111,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
+    "https://www.directvelo.com/feed",
     "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 8,
-  "articlesTotal": 39,
+  "nouveauxArticles": 9,
+  "articlesTotal": 37,
   "gatesNiveau1": [],
   "rubriquesVides": []
 }
