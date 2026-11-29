@@ -1,37 +1,15 @@
 {
-  "date": "2026-11-29T06:33:27.973Z",
-  "edition": "7 h",
-  "fluxTotal": 111,
-  "fluxActifs": 108,
+  "date": "2026-11-29T14:06:49.020Z",
+  "edition": "17 h",
+  "fluxTotal": 114,
+  "fluxActifs": 111,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://www.pourquoidocteur.fr/feed",
+    "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 6,
-  "articlesTotal": 37,
+  "nouveauxArticles": 8,
+  "articlesTotal": 39,
   "gatesNiveau1": [],
-  "rubriquesVides": [],
-  "newsletter": {
-    "envoisOk": 31,
-    "envoisTentes": 31,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "culture : Marie-Antoinette, de la reine controversée à l’icône pop",
-        "commons": "File:Portrait de Marie-Antoinette - Ruotte 1791.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File%3APortrait_de_Marie-Antoinette_-_Ruotte_1791.jpg"
-      },
-      {
-        "article": "Un python royal retrouvé après trois mois de disparition dans une salle de bain",
-        "commons": "File:Python Royal.JPG",
-        "page": "https://commons.wikimedia.org/wiki/File%3APython_Royal.JPG"
-      },
-      {
-        "article": "Grand Est : la cristallerie Baccarat mise sur les femmes pour façonner son aveni",
-        "commons": "",
-        "page": ""
-      }
-    ]
-  }
+  "rubriquesVides": []
 }
