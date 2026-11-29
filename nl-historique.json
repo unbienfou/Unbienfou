@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1795242863626,
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOY1NmTkJ1QVY2bHBkMEU4VGtEVFdRc2dfVDFWTmY4QmlEd202M2ZpVUFzWjFsY3oxU2lmaEhZNWNxM01TeS1lUUFIbHVzSG1zdVFNNHlYemM1alYtYngtZXIyV20zTnZlRkpRcF9Bc3F4VXFCUy1pbC1tdHp0QzZqTDI4NHdWYVBaWllZRERQQ2c0V1NrbEpOaGl5d2h5LW5XMUFLb3dTYUFBTHp6T3hsQmd2SUFNajRsNWlqWjFxQTg1ejhyS0NSR0pmVVd0dTRJZkdhak1ZdGRTbG4wblBGUnVlNTczRlQ3LVhHbExuN0kzcVFZZG8tLW4tZjkzR1htVUpvRE5STFY1bHlx?oc=5",
-    "texte": "Bretagne : une association locale lance une grande collecte solidaire de jeux et jouets L'association des Côtes-d'Armor organise une opération pour offrir des jouets en bon état aux enfants défavorisés de la région."
-  },
-  {
-    "ts": 1795242863626,
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGczNUlKY3NyM0dLUmoxTzVPbThpWGdZV0o2YU5uemlIVU9MMl8zeFAtR0tDbnV3WjJTNU1oclFyX0RFNEJweHBGbmNnYzlFZkJqWVpqUUJxd19XUzQteG1pUkUxY1Q1OE8zN1VuZ183aW9zTjl4MzhPeVVpVkE4VGp3bjFBN2hOWlc1VDJfTXMyVHFsRk9EYXZJSWxHUElnUVFUR2t0MEljTlJHRThjNXVKdXRjeGs?oc=5",
-    "texte": "Normandie : un train direct reliera Marseille à Disneyland Paris dès 2027 La ligne directe entre Marseille et Disneyland Paris sera opérationnelle en 2027, réduisant le temps de trajet à 4h30. Une aubaine pour les familles et les touristes."
-  },
-  {
-    "ts": 1795242863626,
-    "url": "https://la1ere.franceinfo.fr/martinique/de-la-martinique-au-qatar-le-jockey-arnaud-de-lepine-enchaine-a-doha-1759938.html",
-    "texte": "Martinique : un jockey local enchaîne les victoires en course hipique à Doha Arnaud de Lépine, jockey martiniquais, brille sur les hippodromes internationaux. Il enchaîne les podiums à Doha, au Qatar."
-  },
-  {
     "ts": 1795329338133,
     "url": "https://www.franceinfo.fr/environnement/meteo/neige/c-est-completement-une-autre-saison-en-savoie-des-villages-deja-a-l-heure-des-premieres-neiges_8294165.html",
     "texte": "Savoie : les premières neiges tombent déjà, un spectacle magique pour les villages Les habitants de plusieurs communes savoyardes ont découvert un paysage hivernal dès le mois de novembre. Les routes de montagne se parent de blanc, offrant un décor féerique."
@@ -133,5 +118,20 @@
     "ts": 1795847627230,
     "url": "https://www.20minutes.fr/societe/4266252-20261127-haute-vienne-approche-hiver-croix-rouge-manque-couvertures-lance-appel-dons?at_medium=display&at_campaign=149",
     "texte": "solidarité : la Croix-Rouge lance un appel aux dons de couvertures en Haute-Vienne La Croix-Rouge de Haute-Vienne lance un appel aux dons de couvertures pour aider les personnes vulnérables à affronter l’hiver."
+  },
+  {
+    "ts": 1795934032289,
+    "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/marie-antoinette-comment-la-reine-la-plus-controversee-de-france-est-devenue-une-icone-pop_8305143.html",
+    "texte": "culture : Marie-Antoinette, de la reine controversée à l’icône pop Marie-Antoinette, reine de France, est devenue une icône pop grâce à des films, des séries et des produits dérivés. Une réhabilitation inattendue de son image."
+  },
+  {
+    "ts": 1795934032289,
+    "url": "https://www.20minutes.fr/faits_divers/4266468-20261128-cherbourg-python-royal-porte-disparu-depuis-trois-mois-retrouve-salle-bain?at_medium=display&amp;at_campaign=149",
+    "texte": "Un python royal retrouvé après trois mois de disparition dans une salle de bain Un serpent de grande taille, échappé depuis plusieurs semaines, a été localisé dans un lieu inattendu. Les propriétaires ont été soulagés par cette découverte."
+  },
+  {
+    "ts": 1795934032289,
+    "url": "https://www.estrepublicain.fr/economie/2026/11/29/les-mentalites-evoluent-comment-les-femmes-faconnent-l-avenir-de-la-cristallerie-baccarat",
+    "texte": "Grand Est : la cristallerie Baccarat mise sur les femmes pour façonner son avenir À Baccarat, en Lorraine, la cristallerie historique intègre davantage de femmes dans ses ateliers. Une révolution culturelle qui redonne un souffle nouveau à ce savoir-faire ancestral."
   }
 ]
