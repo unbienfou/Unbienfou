@@ -1,16 +1,16 @@
 {
-  "date": "2026-11-30T16:49:50.320Z",
+  "date": "2026-11-30T19:19:57.025Z",
   "edition": "17 h",
-  "fluxTotal": 112,
-  "fluxActifs": 109,
+  "fluxTotal": 114,
+  "fluxActifs": 110,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
+    "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
     "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 0,
-  "articlesTotal": 40,
-  "rubriquesVides": [],
+  "nouveauxArticles": 13,
+  "articlesTotal": 35,
   "gatesNiveau1": [],
-  "raison": "IA sans article exploitable (270 titres collectes)"
+  "rubriquesVides": []
 }
