@@ -588,6 +588,52 @@ jobs:
           const maintenantNL = new Date();
           const jourAnneeNL = Math.floor((maintenantNL - new Date(maintenantNL.getFullYear(), 0, 0)) / 86400000);
           const phraseJour = PHRASES[jourAnneeNL % PHRASES.length];
+          // === AVENT NEWSLETTER (30/11/2026, GO Tony) : la fenetre du jour est INTEGRALEMENT lisible dans le mail ===
+          // Donnees identiques au bloc Avent du site (av.js, commit 15c821ad). Hors 1er-24/12/2026 : bloc absent, mail inchange.
+          const AVENT_NL = [
+          { p:"\u{1F4E9}", ti:"Une peau artificielle prête à être greffée", s:"Pour sa première fenêtre, l'Avent offre une nouvelle qui répare. ☀️", src:"AFP/CNews, 20/11/2026 · ✓ Vérifié · Sourcé" },
+          { p:"☀️", ti:"Phrase de l'Avent n°1", s:"« Décembre, c'est le seul mois de l'année où l'attente elle-même est un cadeau. »", src:"" },
+          { p:"\u{1F335}\uFE0F", ti:"Mini-BD cactus — fenêtre n°3", s:"Case 1 : le cactus attend devant la fenêtre n°3 encore scellée, panneau « Encore 2 heures… » — Case 2 : la fenêtre ouverte, une petite phrase lumineuse s'en échappe, le cactus sourit : « Trop tard pour l'attendre : elle était déjà à toi. »", src:"" },
+          { p:"\u{1F0CF}", ti:"Carte collector n°1 : « Le soleil de décembre »", s:"Un soleil qui ne se couche jamais complètement.", src:"" },
+          { p:"\u{1F4E9}", ti:"Les Bleus de basket qualifiés pour la Coupe du monde 2027", s:"Victoire 81-73 en Estonie.", src:"Franceinfo/AFP, 27/11/2026 · ✓ Vérifié · Sourcé" },
+          { p:"\u{1F5BC}\uFE0F", ti:"Fond d'écran du dimanche n°1", s:"Le fond d'écran du dimanche, offert dans la newsletter. Il est gratuit, comme toujours. ☀️", src:"" },
+          { p:"☀️", ti:"Phrase de l'Avent n°2", s:"« Une surprise par jour, ça ne se mérite pas. Ça vous est offert. Comme ça. »", src:"" },
+          { p:"\u{1F4E9}", ti:"Le train des huîtres reprend du service", s:"La Tremblade → Paris-Austerlitz, 150 ans de la ligne.", src:"Franceinfo, 25/11/2026 · ✓ Vérifié · Sourcé" },
+          { p:"\u{1F335}\uFE0F", ti:"Mini-BD cactus — fenêtre n°9", s:"Case 1 : le cactus compte les fenêtres restantes, panneau « 9 ouvertes, 15 à venir » — Case 2 : « Non, on ne se répète pas. On insiste. C'est le principe d'un calendrier. »", src:"" },
+          { p:"\u{1F0CF}", ti:"Carte collector n°2 : « Le sapin sauge »", s:"Certains sapins restent verts toute l'année. Comme les bonnes nouvelles.", src:"" },
+          { p:"\u{1F4E9}", ti:"L'usine marémotrice de la Rance fête ses 60 ans", s:"Inaugurée par de Gaulle le 26/11/1966, elle produit toujours à la seule force des marées.", src:"Franceinfo, 26/11/2026 · ✓ Vérifié · Sourcé" },
+          { p:"\u{1F381}", ti:"Offre un matin positif à quelqu'un que tu aimes.", s:"La fenêtre du jour n'est pas pour vous aujourd'hui. Elle est pour la personne à qui vous pensiez en lisant cette phrase. Envoyez-lui unbienfou.fr — c'est gratuit, évidemment. ☀️", src:"" },
+          { p:"☀️", ti:"Phrase de l'Avent n°3", s:"« À mi-parcours, le sapin garde encore plein de secrets sous ses branches. »", src:"" },
+          { p:"\u{1F4E9}", ti:"Une injection de cellules souches réduit de 94 % les fractures liées à l'ostéoporose", s:"Dix patientes traitées.", src:"SciencePost, 30/11/2026 · ✓ Vérifié · Sourcé" },
+          { p:"\u{1F5BC}\uFE0F", ti:"Fond d'écran du dimanche n°2 + bonus audio", s:"Ce dimanche, la bonne nouvelle se lit avec les yeux… et s'écoute au petit-déjeuner. ☀️", src:"" },
+          { p:"\u{1F0CF}", ti:"Carte collector n°3 : « Le train des bonnes nouvelles »", s:"Chaque matin à 7h30, il part à l'heure.", src:"" },
+          { p:"\u{1F4E9}", ti:"À Bouin (Vendée), des bâtiments publics sont chauffés à l'eau de mer", s:"Une première en France.", src:"Article vérifié du site · ✓ Vérifié · Sourcé" },
+          { p:"\u{1F335}\uFE0F", ti:"Mini-BD cactus — fenêtre n°18", s:"Case 1 : le cactus, un bonbon chaud à la main, panneau « 18e fenêtre » — Case 2 : « Une bonne nouvelle, c'est comme un bonbon chaud : ça se partage, mais on n'est pas obligé. »", src:"" },
+          { p:"☀️", ti:"Phrase de l'Avent n°4", s:"« Les meilleures nouvelles n'ont pas besoin d'être neuves. Juste vraies. »", src:"" },
+          { p:"\u{1F4E9}", ti:"Badminton : la France en tête du classement mondial par équipes", s:"Après sa victoire.", src:"RMC Sport BFMTV, 25/11/2026 · ✓ Vérifié · Sourcé" },
+          { p:"\u{1F0CF}", ti:"Carte collector n°4 : « Le matin parfait »", s:"7h30. Une bonne nouvelle. Rien d'autre à ajouter.", src:"" },
+          { p:"☀️", ti:"Phrase de l'Avent n°5", s:"« Plus que deux fenêtres. Et après le 25 ? Promis, les bonnes nouvelles ne prennent pas de vacances. »", src:"" },
+          { p:"\u{1F4E9}", ti:"Le Parc national de Forêts met en lumière ses arbres centenaires", s:"En Bourgogne-Franche-Comté.", src:"Article vérifié du site, 29/11/2026 · ✓ Vérifié · Sourcé" },
+          { p:"\u{1F384}", ti:"Cadeau de fin d'année", s:"24 fenêtres, 24 bonnes surprises. Merci de les avoir ouvertes avec nous. Rendez-vous demain matin, 7h30. ☀️", src:"" }
+          ];
+          const blocAventMail = () => {
+          try {
+          const pA = new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date());
+          const vA = {}; for (const pa of pA) vA[pa.type] = pa.value;
+          if (vA.year !== '2026' || vA.month !== '12' || +vA.day < 1 || +vA.day > 24) return '';
+          const fA = AVENT_NL[+vA.day - 1]; if (!fA) return '';
+          return '<tr><td style="padding:22px 28px 0;">'
+          + '<div style="background:#fff6e8;border:2px dashed #e88a6a;border-radius:10px;padding:16px 20px;">'
+          + '<p style="margin:0 0 8px;font-size:11px;letter-spacing:3px;color:#e88a6a;font-family:Arial,sans-serif;">🎄 LE CALENDRIER DE L\'AVENT · FENÊTRE N°' + vA.day + ' / 24</p>'
+          + '<p style="margin:0 0 6px;font-size:17px;font-weight:700;color:#1c1917;font-family:Georgia,serif;line-height:1.35;">' + fA.p + ' ' + fA.ti + '</p>'
+          + '<p style="margin:0 0 8px;font-size:15px;color:#6b4a35;font-family:Georgia,serif;line-height:1.45;">' + fA.s + '</p>'
+          + (fA.src ? '<p style="margin:0 0 10px;font-size:11px;color:#059669;font-family:Arial,sans-serif;">✓ ' + fA.src + '</p>' : '')
+          + '<p style="margin:0 0 10px;font-size:13px;font-weight:700;color:#e88a6a;font-family:Arial,sans-serif;">Votre fenêtre s\'ouvre ici dès 7h30. Sur le site, elle attend tout le monde à midi. ☀️</p>'
+          + '<a href="https://www.unbienfou.fr/?utm_source=avent&utm_medium=newsletter" style="background:#e88a6a;color:#ffffff;text-decoration:none;border-radius:20px;padding:8px 18px;font-size:13px;font-weight:600;font-family:Arial,sans-serif;display:inline-block;">Ouvrir le calendrier de l\'Avent →</a>'
+          + '<p style="margin:10px 0 0;font-size:12px;color:#a08b78;font-family:Georgia,serif;font-style:italic;">psst… il y a aussi une petite case surprise, quelque part sur le site. 🤫</p>'
+          + '</div></td></tr>';
+          } catch (eA){ console.log('Bloc Avent newsletter ignore : ' + eA.message); return ''; }
+          };
           const objet = '☀️ Votre dose de bonnes nouvelles du ' + dateMail;
           // Vignettes : photo Commons ou cactus officiel en fallback (décision Tony 15/11)
           const CACTUS_URL = 'https://www.unbienfou.fr/static/newsletter/cactus.png';
@@ -623,6 +669,8 @@ jobs:
           + '<div style="background:#fff6e8;border-left:4px solid #e88a6a;border-radius:10px;padding:16px 20px;">'
           + '<p style="margin:0 0 6px;font-size:11px;letter-spacing:3px;color:#e88a6a;font-family:Arial,sans-serif;">☀️ LA PHRASE DU JOUR</p>'
           + '<p style="margin:0;font-size:17px;font-style:italic;color:#1c1917;font-family:Georgia,serif;line-height:1.45;">' + phraseJour + '</p></div></td></tr>'
+          // Fenêtre de l'Avent (1er-24 déc. 2026)
+          + blocAventMail()
           // Articles
           + '<tr><td style="padding:8px 28px 0;">'
           + '<p style="margin:16px 0 10px;font-size:11px;letter-spacing:3px;color:#e88a6a;font-family:Arial,sans-serif;">LES BONNES NOUVELLES DU JOUR</p>'
