@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1795329338133,
-    "url": "https://www.franceinfo.fr/environnement/meteo/neige/c-est-completement-une-autre-saison-en-savoie-des-villages-deja-a-l-heure-des-premieres-neiges_8294165.html",
-    "texte": "Savoie : les premières neiges tombent déjà, un spectacle magique pour les villages Les habitants de plusieurs communes savoyardes ont découvert un paysage hivernal dès le mois de novembre. Les routes de montagne se parent de blanc, offrant un décor féerique."
-  },
-  {
-    "ts": 1795329338133,
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUnVlVUMzcnVadHg4MWRiZGVleUd1X0hYRndoYnEzd01YM1ZPeF8xSlplR0tEOEE0TU55X1hUX1VDXzlZZUVycnV6bnVBSVZJd3BZZlQ2VHdxZDFGaGtjVDQ4QnpiWFdlVXowdjQ3dzFiZ1pGMlRCTlhjeXNuVFlIV1JJeVY2c1FHbWVkbHZTLVJQLUUzQjZaenZPMDFjR3pwa2hhQ1VGWmM4QUtFbGt4WW45WGxqS3ZlMXE0?oc=5",
-    "texte": "Alsace : deux étangs supprimés pour redonner vie au ruisseau du Soultzbach La suppression de deux étangs en Haut-Soultzbach permet de restaurer l’écosystème du ruisseau local. Une opération écologique qui améliore la biodiversité et la qualité de l’eau."
-  },
-  {
-    "ts": 1795329338133,
-    "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/loire/saint-etienne/ca-va-nous-permettre-de-rebondir-a-saint-etienne-des-cheques-cadeaux-pour-relancer-le-commerce-avant-noel_8294129.html",
-    "texte": "solidarité : des chèques-cadeaux pour relancer le commerce à Saint-Étienne La ville de Saint-Étienne distribue des chèques-cadeaux aux commerçants pour soutenir l’activité économique avant les fêtes de fin d’année."
-  },
-  {
     "ts": 1795417003968,
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZ05wSVkwMEhuNTBWRWRJYTlFaUJmeG1zbDdIcU9yWmd6M090TnVaSGhuRGNHeGNGamQzMHlDaFg4ZEtnclR5M0I4QVVLTVBzNGJRYlJoNkRVbzJiQzBOZE9vYnBZSmUyblBKSDdEUWhzUVhkbFFQQk5tTVdaVVNuSGtLVThFQ2dKbnlJU3NuNjRWZ3F2ak81RUFrU0xLMVlpOW5CU2lYcmZPekFuZ0pZRkNuNTMwRVF3QVZvR3lOenlaal9KaUVVUnJLNTAzV081Ui1sclJMQlUzZHZrUWxxQ3JEeVlJblRUUDF0WkhIcXE2YTJNWjd0WGFPOA?oc=5",
     "texte": "Badminton : un tournoi solidaire dans l'obscurité pour le Téléthon Les joueurs de badminton de Mauges-sur-Loire ont relevé un défi original pour soutenir le Téléthon. Dans une salle plongée dans le noir, ils ont disputé un tournoi hors du commun."
@@ -133,5 +118,20 @@
     "ts": 1795934032289,
     "url": "https://www.estrepublicain.fr/economie/2026/11/29/les-mentalites-evoluent-comment-les-femmes-faconnent-l-avenir-de-la-cristallerie-baccarat",
     "texte": "Grand Est : la cristallerie Baccarat mise sur les femmes pour façonner son avenir À Baccarat, en Lorraine, la cristallerie historique intègre davantage de femmes dans ses ateliers. Une révolution culturelle qui redonne un souffle nouveau à ce savoir-faire ancestral."
+  },
+  {
+    "ts": 1796020459929,
+    "url": "https://la1ere.franceinfo.fr/martinique/video-champignons-une-richesse-naturelle-encore-largement-meconnue-en-martinique-1761125.html",
+    "texte": "Martinique : une richesse naturelle méconnue révélée par des champignons Des chercheurs et passionnés explorent la biodiversité fongique de l’île. Une initiative qui pourrait ouvrir de nouvelles perspectives scientifiques."
+  },
+  {
+    "ts": 1796020459929,
+    "url": "https://www.20minutes.fr/arts-stars/insolite/4266249-20261127-amiens-spectacle-chroma-illumine-nouveau-cathedrale-jusqu-27-decembre?at_medium=display&at_campaign=149",
+    "texte": "Amiens : le spectacle Chroma illumine la cathédrale jusqu’au 27 décembre Une installation artistique transforme la cathédrale d’Amiens en œuvre lumineuse. Une expérience immersive pour les visiteurs."
+  },
+  {
+    "ts": 1796020459929,
+    "url": "https://www.lesinrocks.com/arts-et-scenes/ultrasensibles-un-spectacle-aussi-drole-que-delicat-705847-28-11-2026/",
+    "texte": "théâtre : un spectacle drôle et délicat à Paris pour sensibiliser au handicap La pièce *Ultrasensibles* aborde avec humour et sensibilité les défis du quotidien des personnes en situation de handicap. Une initiative qui marque les esprits."
   }
 ]
