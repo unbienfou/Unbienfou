@@ -1,37 +1,16 @@
 {
-  "date": "2026-11-30T06:33:50.142Z",
-  "edition": "7 h",
-  "fluxTotal": 109,
-  "fluxActifs": 106,
+  "date": "2026-11-30T16:49:50.320Z",
+  "edition": "17 h",
+  "fluxTotal": 112,
+  "fluxActifs": 109,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 12,
+  "nouveauxArticles": 0,
   "articlesTotal": 40,
-  "gatesNiveau1": [],
   "rubriquesVides": [],
-  "newsletter": {
-    "envoisOk": 31,
-    "envoisTentes": 31,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Martinique : une richesse naturelle méconnue révélée par des champignons",
-        "commons": "File:Écomusée de Martinique 001.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File%3A%C3%89comus%C3%A9e_de_Martinique_001.jpg"
-      },
-      {
-        "article": "Amiens : le spectacle Chroma illumine la cathédrale jusqu’au 27 décembre",
-        "commons": "File:Notre-Dame Amiens Chroma Light show.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File%3ANotre-Dame_Amiens_Chroma_Light_show.jpg"
-      },
-      {
-        "article": "théâtre : un spectacle drôle et délicat à Paris pour sensibiliser au handicap",
-        "commons": "",
-        "page": ""
-      }
-    ]
-  }
+  "gatesNiveau1": [],
+  "raison": "IA sans article exploitable (270 titres collectes)"
 }
