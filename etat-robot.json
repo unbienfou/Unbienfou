@@ -1,16 +1,37 @@
 {
-  "date": "2026-11-30T19:19:57.025Z",
-  "edition": "17 h",
-  "fluxTotal": 114,
-  "fluxActifs": 110,
+  "date": "2026-12-01T06:34:18.523Z",
+  "edition": "7 h",
+  "fluxTotal": 104,
+  "fluxActifs": 102,
   "fluxMorts": [
-    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
     "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 13,
+  "nouveauxArticles": 0,
   "articlesTotal": 35,
+  "rubriquesVides": [],
   "gatesNiveau1": [],
-  "rubriquesVides": []
+  "raison": "IA sans article exploitable (258 titres collectes)",
+  "newsletter": {
+    "envoisOk": 31,
+    "envoisTentes": 31,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "solidarité : des pompiers de Vendée félicités pour le sauvetage d’un homme suspe",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "culture : à Nantes, « The Carmen Case » donne une suite contemporaine au chef-d’",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "insolite : un carrousel installé au milieu d’un restaurant à Blois",
+        "commons": "",
+        "page": ""
+      }
+    ]
+  }
 }
