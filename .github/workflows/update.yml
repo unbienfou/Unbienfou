@@ -1309,6 +1309,46 @@ jobs:
             console.log("rss.xml regenere : " + Math.min(arts.length, 30) + " items sur " + arts.length + " articles");
           '
 
+      - name: SEO - Regenerer le bloc JSON-LD NewsArticle (schema + dates machine, Ahrefs 02/12)
+        run: |
+          node -e '
+            const fs = require("fs");
+            const html = fs.readFileSync("index.html", "utf8");
+            const m = html.match(/const ARTICLES = \[([\s\S]*?)\];\s*\n\/\/ AUTO-ARTICLES:END/);
+            if (!m) { console.log("JSONLD : bloc AUTO-ARTICLES introuvable, json-ld inchange"); process.exit(0); }
+            const arts = JSON.parse("[" + m[1].replace(/,\s*$/, "") + "]");
+            const parseFr = t => {
+              const s = String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/(\d{1,2})\s?er\b/g, "$1 ").replace(/[^a-z0-9]+/g, " ").trim();
+              const mm = s.match(/(\d{1,2}) ([a-z]+) (\d{4})/);
+              if (!mm) return new Date().toISOString();
+              let mo;
+              if (mm[2].startsWith("juil")) mo = 6; else if (mm[2].startsWith("juin")) mo = 5;
+              else { const PRE = { jan: 0, fev: 1, mar: 2, avr: 3, mai: 4, aou: 7, sep: 8, oct: 9, nov: 10, dec: 11 }; mo = PRE[mm[2].slice(0, 3)]; }
+              if (mo === undefined) return new Date().toISOString();
+              return new Date(Date.UTC(+mm[3], mo, +mm[1], 6, 0, 0)).toISOString();
+            };
+            const now = new Date().toISOString();
+            const dateArticle = a => { const d = new Date(parseFr(a.date)); return isNaN(d.getTime()) ? now : d.toISOString(); };
+            const ORG = { "@id": "https://www.unbienfou.fr/#org" };
+            const graph = [
+              { "@type": "NewsMediaOrganization", "@id": "https://www.unbienfou.fr/#org", name: "Un bien fou", url: "https://www.unbienfou.fr/", slogan: "Le journal des nouvelles qui font du bien", logo: { "@type": "ImageObject", url: "https://www.unbienfou.fr/static/newsletter/logo.png" }, sameAs: ["https://www.instagram.com/unbienfou_media/", "https://www.tiktok.com/@un.bien.fou.mediapositif", "https://x.com/Unbienfou_media", "https://www.facebook.com/profile.php?id=61550368209802"] },
+              { "@type": "WebSite", "@id": "https://www.unbienfou.fr/#site", url: "https://www.unbienfou.fr/", name: "Un bien fou — Le journal des nouvelles qui font du bien", description: "Le média de journalisme de solutions. Des nouvelles qui font du bien, vérifiées, 100 % gratuites.", inLanguage: "fr-FR", publisher: ORG, dateModified: now }
+            ];
+            const CAT_LABEL = { sport: "Sport", sante: "Santé", ecologie: "Écologie", solidarite: "Solidarité", innovation: "Innovation", culture: "Culture", insolite: "Insolite", france: "France", regions: "Régions", europe: "Europe" };
+            for (const a of arts.slice(0, 30)) {
+              const titre = String(a.title || "").charAt(0).toUpperCase() + String(a.title || "").slice(1);
+              const dp = dateArticle(a);
+              graph.push({ "@type": "NewsArticle", headline: titre.slice(0, 110), description: String(a.excerpt || "").slice(0, 300), articleSection: CAT_LABEL[a.cat] || "Actu", datePublished: dp, dateModified: dp, inLanguage: "fr-FR", isAccessibleForFree: true, url: "https://www.unbienfou.fr/", mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.unbienfou.fr/" }, image: "https://www.unbienfou.fr/static/newsletter/logo.png", publisher: ORG, isBasedOn: String(a.sourceUrl || "") });
+            }
+            const bloc = "<!-- SEO-JSONLD:START --><script type=\"application/ld+json\">\n" + JSON.stringify({ "@context": "https://schema.org", "@graph": graph }, null, 2) + "\n</script><!-- SEO-JSONLD:END -->";
+            const START = "<!-- SEO-JSONLD:START -->";
+            const END = "<!-- SEO-JSONLD:END -->";
+            const sIx = html.indexOf(START), eIx = html.indexOf(END);
+            if (sIx < 0 || eIx <= sIx) { console.log("JSONLD : marqueurs introuvables, bloc non insere"); process.exit(0); }
+            fs.writeFileSync("index.html", html.slice(0, sIx) + bloc + html.slice(eIx + END.length));
+            console.log("json-ld regenere : " + Math.min(arts.length, 30) + " NewsArticle sur " + arts.length + " articles");
+          '
+
       - name: Publier sur GitHub
         run: |
           git config user.name "robot-unbienfou"
@@ -1335,6 +1375,18 @@ jobs:
             git commit -m "Edition $(date +%H)h du $(date +%d/%m/%Y)"
             git push
           fi
+      - name: SEO - Ping IndexNow (Bing + moteurs partenaires, Ahrefs 02/12)
+        if: env.MODE_EDITION != 'edition'
+        run: |
+          if [ ! -f 330f0f1c64c63b63aba98b5b692146e8.txt ]; then echo "IndexNow : fichier cle absent, ping saute"; exit 0; fi
+          CLE=$(cat 330f0f1c64c63b63aba98b5b692146e8.txt)
+          if [ -z "$CLE" ]; then echo "IndexNow : cle vide, ping saute"; exit 0; fi
+          curl -s --max-time 20 -o /tmp/indexnow-rep.txt -w "IndexNow : HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\": \"www.unbienfou.fr\", \"key\": \"$CLE\", \"keyLocation\": \"https://www.unbienfou.fr/330f0f1c64c63b63aba98b5b692146e8.txt\", \"urlList\": [\"https://www.unbienfou.fr/\", \"https://www.unbienfou.fr/sitemap.xml\", \"https://www.unbienfou.fr/rss.xml\"]}" \
+            || echo "IndexNow : ping en echec (non bloquant)"
+          head -c 200 /tmp/indexnow-rep.txt 2>/dev/null || true
+
       - name: Veille robot et site - alerte automatique si probleme
         if: always()
         env:
