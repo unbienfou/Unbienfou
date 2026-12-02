@@ -976,7 +976,7 @@
       <strong>Trois bonnes nouvelles et la phrase du jour, chaque matin à 7h30 dans votre boîte mail.</strong>
       <em>100 % gratuit · sans spam · l&rsquo;abonnement prend 30 secondes</em>
     </div>
-    <button class="nlb-btn" onclick="try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'/cta_bandeau_home/',title:'Clic bandeau newsletter',event:true});}}catch(e){}go('newsletter')">☀️ S&rsquo;abonner gratuitement</button>
+    <button class="nlb-btn" onclick="try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'/cta_bandeau_home/',title:'Clic bandeau newsletter',event:true});}}catch(e){}(window.__ubfNlModal?__ubfNlModal():go('newsletter'))">☀️ S&rsquo;abonner gratuitement</button>
   </div>
 </div>
 
@@ -1618,8 +1618,13 @@ try {
     if (!a) return;
     e.preventDefault();
     try{ gc('/avent_s_abonner_popup', 'Popup inscription ouverte depuis le calendrier'); }catch(err){}
-    modal('<div class="av-type">NEWSLETTER · 100 % GRATUIT</div><h3>S\u2019abonner à la newsletter</h3><p>Trois bonnes nouvelles et la phrase du jour, chaque matin à 7h30.</p><iframe class="nlform-frame" src="' + BREVO_URL + '" title="Formulaire d\u2019inscription à la newsletter Un bien fou" loading="lazy" style="height:560px"></iframe><p class="av-bonus">Le bonus du jour est réservé aux abonnés. Il est gratuit, comme toujours. ☀️</p>');
+    avNlModal();
   });
+
+  function avNlModal(){
+    modal('<div class="av-type">NEWSLETTER · 100 % GRATUIT</div><h3>S\u2019abonner à la newsletter</h3><p>Trois bonnes nouvelles et la phrase du jour, chaque matin à 7h30.</p><iframe class="nlform-frame" src="' + BREVO_URL + '" title="Formulaire d\u2019inscription à la newsletter Un bien fou" loading="lazy" style="height:560px"></iframe><p class="av-bonus">Le bonus du jour est réservé aux abonnés. Il est gratuit, comme toujours. ☀️</p>');
+  }
+  window.__ubfNlModal = avNlModal; // bandeau du haut (GO Tony 02/12 soir) : repli go('newsletter') si absent
 
   document.getElementById('avArchBtn').onclick = function(){
     var n = Math.max(0, dayNum-1);
