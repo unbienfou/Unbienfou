@@ -17,19 +17,22 @@ jobs:
           GH_REPO: unbienfou/Unbienfou
         run: |
           set -e
-          # === FILET ULTIME (05/11/2026, GO Tony) — v3 du 06/11 ===
+          # === FILET ULTIME (05/11/2026, GO Tony) — v3 du 06/11, v4 du 02/12 ===
           # v2 : GH_REPO ajoute (sans lui, gh ne sait pas dans quel depot travailler :
           # cause de l echec du repli du 05/11) + garde-fou horaire avant 12h UTC.
           # v3 : correction coquille jq de la v2 (== et non =).
-          HEURE=$(date -u +%-H)
-          echo "Heure UTC : ${HEURE}h"
-          if [ "$HEURE" -ge 11 ]; then
-            echo "Trop tard pour une edition du matin utile : le repli ne fait rien."
+          # v4 (02/12/2026, GO Tony) : garde-fou desormais en heure de PARIS, fenetre 7h-10h59 —
+          # un repli execute hors creneau par le planificateur GitHub (incident 02/12 : run a 4h du
+          # matin -> edition directe -> newsletter partiee a 4h24) ne declenchera plus l edition.
+          HEURE=$((10#$(TZ=Europe/Paris date +%H)))
+          echo "Heure Paris : ${HEURE}h"
+          if [ "${HEURE}" -lt 7 ] || [ "${HEURE}" -ge 11 ]; then
+            echo "Hors fenetre utile du matin (7h-10h59 Paris) : le repli ne fait rien (garde anti-cron hors creneau)."
             exit 0
           fi
           ACTIFS=$(gh run list --workflow update.yml --json status --limit 8 --jq '[.[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting")] | length')
-          echo "Runs actifs de update.yml : $ACTIFS"
-          if [ "$ACTIFS" != "0" ]; then
+          echo "Runs actifs de update.yml : ${ACTIFS}"
+          if [ "${ACTIFS}" != "0" ]; then
             echo "Un run de update.yml est deja en cours ou en attente : le repli ne fait rien (anti double envoi)."
             exit 0
           fi
