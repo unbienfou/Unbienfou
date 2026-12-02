@@ -1612,6 +1612,15 @@ try {
     modal('<div class="av-type">'+c.t+' · FENÊTRE '+d+'</div><h3>'+c.ti+'</h3><p>'+c.s+'</p>'+(c.src?'<span class="av-src">'+c.src+'</span>':'')+(c.cta?'<p style="margin-top:14px"><a class="av-cta" href="/?utm_source=avent&amp;utm_medium=site_bloc#nlBanner">'+c.cta+'</a></p>':'')+'<p class="av-bonus">Le bonus du jour est réservé aux abonnés. Il est gratuit, comme toujours. ☀️</p>');
   }
 
+  // —— Popup d'inscription (GO Tony 02/12) : les av-cta ouvrent le formulaire Brevo en pop-up au lieu du scroll bas de page (href conserve = repli si JS indisponible) ——
+  document.addEventListener('click', function(e){
+    var a = (e.target && e.target.closest) ? e.target.closest('a.av-cta') : null;
+    if (!a) return;
+    e.preventDefault();
+    try{ gc('/avent_s_abonner_popup', 'Popup inscription ouverte depuis le calendrier'); }catch(err){}
+    modal('<div class="av-type">NEWSLETTER · 100 % GRATUIT</div><h3>S\u2019abonner à la newsletter</h3><p>Trois bonnes nouvelles et la phrase du jour, chaque matin à 7h30.</p><iframe class="nlform-frame" src="' + BREVO_URL + '" title="Formulaire d\u2019inscription à la newsletter Un bien fou" loading="lazy" style="height:560px"></iframe><p class="av-bonus">Le bonus du jour est réservé aux abonnés. Il est gratuit, comme toujours. ☀️</p>');
+  });
+
   document.getElementById('avArchBtn').onclick = function(){
     var n = Math.max(0, dayNum-1);
     modal('<div class="av-type">ARCHIVE</div><h3>Les fenêtres déjà ouvertes</h3><p>'+ n +' fenêtre'+(n>1?'s':'')+' ouverte'+(n>1?'s':'')+' : elles restent consultables, aucune surprise de perdue.</p>');
