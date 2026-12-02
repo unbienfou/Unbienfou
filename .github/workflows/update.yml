@@ -391,6 +391,12 @@ jobs:
                     return s + (match ? (forts.includes(m) ? 2 : 1) : 0);
                   }, 0);
                   if (score < 2) continue;
+                  // v12.36 (02/12/2026, GO Tony) : ANTI-GENERICITE — si TOUS les mots apparies entre article et titre
+                  // de fichier sont contenus dans le seul lieu/region detecte (ex. « Historial de la Vendee » pour le carillon
+                  // d UNE autre commune vendeenne, incident 02/12), la photo est approximative par construction : candidat
+                  // suivant, sans meme consulter l IA.
+                  const matchesV12_36 = motsBruts.filter(m => titreFichier.includes(m.toLowerCase().replace(/s$/, '')) || titreFichier.includes(m.toLowerCase()));
+                  if (lieuDetect && matchesV12_36.length > 0 && matchesV12_36.every(m => String(lieuDetect).toLowerCase().includes(m.toLowerCase().replace(/s$/, '')))) continue;
                   if (nlExclues.some(x => String(x || '') === p.title)) continue;
                   // === v12.27 : CONTROLE IA AUTOMATIQUE (creditibilite, decision Tony 16/11 : "tout automatique") ===
                   // JAMAIS de photo non verifiee : budget IA = 3 candidats max par article, ensuite cactus.
@@ -398,11 +404,11 @@ jobs:
                     if (iaVerifs >= 3){ console.log('Vignette : budget IA epuise pour cet article, cactus.'); return null; }
                     iaVerifs++;
                     try {
-                      const verdict = await mistral('Tu es le controle qualite photo d un media de bonnes nouvelles. Article : « ' + titreOrigine.slice(0, 200) + ' » (rubrique ' + String(a.cat || '') + ', lieu detecte : ' + (lieuDetect || 'non identifie') + '). Photo candidate de Wikimedia Commons : « ' + String(p.title || '') + ' ». (1) VRAIE photographie (pas un schema, un gabarit de maillot, un logo ni une carte) ? (2) Correspond-elle EXACTEMENT au sujet de l article — la personne, le lieu ou l objet precis du texte, jamais une photo approximative ni un autre lieu ? (3) Presentable a des lecteurs au petit matin (pas d image crue) ? Attribue un score strict de correspondance. Reponds en JSON : {"ok": true|false, "score": entier de 0 a 10, "raison": "..."');
+                      const verdict = await mistral('Tu es le controle qualite photo d un media de bonnes nouvelles. Article : « ' + titreOrigine.slice(0, 200) + ' » (rubrique ' + String(a.cat || '') + ', lieu detecte : ' + (lieuDetect || 'non identifie') + '). Photo candidate de Wikimedia Commons : « ' + String(p.title || '') + ' ». (1) VRAIE photographie (pas un schema, un gabarit de maillot, un logo ni une carte) ? (2) Correspond-elle EXACTEMENT au sujet de l article — la personne, le lieu ou l objet precis du texte, jamais une photo approximative ni un autre lieu ? Une photo prise dans le meme departement ou la meme region mais montrant un AUTRE lieu que celui nomme precisement dans l article (ex. un monument d une autre commune) est APPROXIMATIVE : ok false. (3) Presentable a des lecteurs au petit matin (pas d image crue) ? Attribue un score strict de correspondance. Reponds en JSON : {"ok": true|false, "score": entier de 0 a 10, "raison": "..."');
                       const scoreIA = Number(verdict && verdict.score);
-                      if (verdict && (verdict.ok === false || !(scoreIA >= 7))){
+                      if (verdict && (verdict.ok === false || !(scoreIA >= 8))){
                         exclurePhoto(p.title);
-                        console.log('VIGNETTE IA : ' + p.title.slice(0, 60) + ' refusee (score ' + (isNaN(scoreIA) ? '?' : scoreIA) + '/10, ' + String(verdict.raison || '?').slice(0, 60) + ') — sous le seuil 7/10 : candidat suivant ou cactus.');
+                        console.log('VIGNETTE IA : ' + p.title.slice(0, 60) + ' refusee (score ' + (isNaN(scoreIA) ? '?' : scoreIA) + '/10, ' + String(verdict.raison || '?').slice(0, 60) + ') — sous le seuil 8/10 (v12.36) : candidat suivant ou cactus.');
                         continue;
                       }
                     } catch (eIA) {
