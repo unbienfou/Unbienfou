@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1795588521257,
-    "url": "https://www.nicematin.com/societe/histoire/restaure-cet-ete-a-toulon-un-garage-a-bateau-du-cap-brun-a-ete-recompense-par-la-fondation-du-patrimoine-10768097",
-    "texte": "Toulon : un garage à bateau historique récompensé pour sa restauration Le garage à bateau du Cap Brun, restauré cet été, reçoit le prix de la Fondation du patrimoine. Un projet mené par des bénévoles passionnés."
-  },
-  {
-    "ts": 1795588521257,
-    "url": "https://www.pourlascience.fr/sd/mathematiques/un-mathematicien-d-anthropic-demontre-l-hypothese-de-riemann-l-une-des-conjectures-les-plus-celebres-de-toutes-les-mathematiques-29801.php",
-    "texte": "IA : une version faible de l’hypothèse de Riemann démontrée par un mathématicien Un mathématicien d’Anthropic a réussi à prouver une version faible de l’hypothèse de Riemann. Une avancée majeure pour les mathématiques."
-  },
-  {
-    "ts": 1795588521257,
-    "url": "https://www.franceinfo.fr/france/nouvelle-aquitaine/landes/cargo-echoue-dans-les-landes-le-remorquage-spectaculaire-a-eu-lieu-dans-l-apres-midi-aucune-pollution-selon-le-prefet-des-landes_8298306.html",
-    "texte": "Landes : le remorquage spectaculaire d’un cargo échoué sans pollution Un cargo échoué dans les Landes a été remorqué avec succès sans qu’aucune pollution ne soit détectée. Une opération menée dans des conditions difficiles."
-  },
-  {
     "ts": 1795674930827,
     "url": "https://www.ouest-france.fr/tourisme/en-loire-atlantique-le-lac-de-grand-lieu-devoile-ses-legendes-cest-pas-lane-trotro-ou-tchoupi-44ec1ee2-d6c7-11f1-84f3-5611f158a658?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
     "texte": "Loire-Atlantique : le lac de Grand-Lieu dévoile ses légendes locales Le lac de Grand-Lieu en Loire-Atlantique propose désormais un parcours dédié à ses légendes. Une initiative culturelle pour valoriser le patrimoine local."
@@ -118,5 +103,20 @@
     "ts": 1796181856473,
     "url": "https://www.futura-sciences.com/sciences/actualites/exploration-robotique-2024-nasa-lance-sonde-vers-ocean-extraterrestre-deux-ans-plus-tard-elle-revient-vers-terre-poursuivre-son-voyage-139778/",
     "texte": "espace : la Nasa lance une sonde vers un océan extraterrestre et la ramène vers la Terre pour poursuivre son voyage En 2024, la Nasa a lancé une sonde vers un océan extraterrestre. Deux ans plus tard, elle revient vers la Terre pour poursuivre sa mission."
+  },
+  {
+    "ts": 1796279627252,
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNnZ5TkdfZnVvNEN2QVhmTzBWd1g0bV9JQ2pLRUpwc3dCZ29TVl80bkhyVmdXbWhoTE9VN0poOHlKRFlwMUJLejBxX1JFYWE1NG52eG9wYXpkNmhNbWtSem0xVVhqRDY2WEJKYXRHeGw3RVRVazJmLWZpQ1hkMnlLZnFtZGp0VUtLSlFHTlE2V0J4OGgwRGlSU3UwNXVwMlpwU2lTN3NQLXZBYXdwME13cmpMSl91eDd3SkQ1Rm5DaGoxMFRwYjhCcF9PQi1SZw?oc=5",
+    "texte": "la région se classe 3e en production de richesse La Nouvelle-Aquitaine confirme sa place parmi les régions les plus dynamiques de France. Avec une croissance soutenue, elle devance plusieurs autres territoires."
+  },
+  {
+    "ts": 1796279627252,
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQclNVYy1UYzhoeUZVMjJiZWd5VGpIa1JVZVlUS0UwZF9YM0VHanZUbHJEUnhHR2NEMXdYck9zT3M4Ul9zTnJBU0ZBNWdGcVl1UVZwdG02M3k2dlI1djVaaGFDQVFIcS1sYk1OMDZ0RGhId2lyQ0lncFRIcWt6OVF5S3BuYmNkdnJ5MktQMGlEeUJaWGVEc0hYRm01RU4teU12anc?oc=5",
+    "texte": "Provence-Alpes-Côte d'Azur : les vélos en libre-service de retour à Marseille Après une longue interruption, le service de vélos en libre-service a été relancé dans la ville de Marseille. Une solution écologique pour les déplacements urbains."
+  },
+  {
+    "ts": 1796279627252,
+    "url": "https://sante.lefigaro.fr/medecine/des-mini-cerveaux-sur-puce-pour-predire-l-efficacite-des-medicaments-en-psychiatrie-20261201",
+    "texte": "santé : des mini-cerveaux sur puce pour prédire l’efficacité des médicaments Des chercheurs utilisent des mini-cerveaux sur puce pour tester l’efficacité des médicaments en psychiatrie. Une avancée prometteuse pour la médecine."
   }
 ]

@@ -1,15 +1,13 @@
 {
-  "date": "2026-12-02T03:23:50.391Z",
+  "date": "2026-12-03T06:33:04.400Z",
   "edition": "7 h",
-  "fluxTotal": 112,
-  "fluxActifs": 109,
+  "fluxTotal": 105,
+  "fluxActifs": 104,
   "fluxMorts": [
-    "https://www.bonpote.com/feed/",
-    "https://www.bonpote.com/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 15,
-  "articlesTotal": 38,
+  "nouveauxArticles": 20,
+  "articlesTotal": 36,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "newsletter": {
@@ -18,17 +16,17 @@
     "erreurs": [],
     "vignettes": [
       {
-        "article": "Vendée : après un référendum, le carillon d’une commune continue de sonner la nu",
-        "commons": "File:Historial de la Vendée, extérieur-03.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File%3AHistorial_de_la_Vend%C3%A9e%2C_ext%C3%A9rieur-03.jpg"
+        "article": "la région se classe 3e en production de richesse",
+        "commons": "",
+        "page": ""
       },
       {
-        "article": "salon du livre jeunesse de Montreuil : un rendez-vous international pour les ouv",
-        "commons": "File:Montreuil - Salon du livre jeunesse 2011 - Anne Roumanoff - 001.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File%3AMontreuil_-_Salon_du_livre_jeunesse_2011_-_Anne_Roumanoff_-_001.jpg"
+        "article": "Provence-Alpes-Côte d'Azur : les vélos en libre-service de retour à Marseille",
+        "commons": "",
+        "page": ""
       },
       {
-        "article": "espace : la Nasa lance une sonde vers un océan extraterrestre et la ramène vers ",
+        "article": "santé : des mini-cerveaux sur puce pour prédire l’efficacité des médicaments",
         "commons": "",
         "page": ""
       }
