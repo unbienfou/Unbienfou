@@ -1,35 +1,15 @@
 {
-  "date": "2026-12-04T06:33:41.221Z",
-  "edition": "7 h",
-  "fluxTotal": 105,
-  "fluxActifs": 104,
+  "date": "2026-12-04T14:57:06.204Z",
+  "edition": "17 h",
+  "fluxTotal": 110,
+  "fluxActifs": 107,
   "fluxMorts": [
+    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
+    "https://www.republicain-lorrain.fr/rss",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
   "nouveauxArticles": 11,
-  "articlesTotal": 35,
+  "articlesTotal": 38,
   "gatesNiveau1": [],
-  "rubriquesVides": [],
-  "newsletter": {
-    "envoisOk": 31,
-    "envoisTentes": 31,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Île-de-France : Paris restitue six dépouilles d’Amérindiens conservées au Musée ",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "Bourgogne-Franche-Comté : des marchés de Noël en fête pour célébrer l’hiver",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "cinéma : Alice Guy, première réalisatrice de l’histoire, enfin mise à l’honneur",
-        "commons": "",
-        "page": ""
-      }
-    ]
-  }
+  "rubriquesVides": []
 }
