@@ -1,15 +1,19 @@
 {
-  "date": "2026-12-04T14:57:06.204Z",
+  "date": "2026-12-04T22:28:58.195Z",
   "edition": "17 h",
-  "fluxTotal": 110,
-  "fluxActifs": 107,
+  "fluxTotal": 113,
+  "fluxActifs": 111,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://www.republicain-lorrain.fr/rss",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 11,
-  "articlesTotal": 38,
-  "gatesNiveau1": [],
+  "nouveauxArticles": 13,
+  "articlesTotal": 37,
+  "gatesNiveau1": [
+    {
+      "titre": "Japon : un robot bat le record du monde en résolvant un Rubik’s Cube en 0,081 seconde",
+      "raisons": "titre sportif sans discipline nommee"
+    }
+  ],
   "rubriquesVides": []
 }
