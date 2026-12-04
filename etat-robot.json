@@ -1,35 +1,13 @@
 {
-  "date": "2026-12-03T06:33:04.400Z",
+  "date": "2026-12-04T05:53:18.984Z",
   "edition": "7 h",
-  "fluxTotal": 105,
-  "fluxActifs": 104,
+  "fluxTotal": 113,
+  "fluxActifs": 112,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 20,
-  "articlesTotal": 36,
+  "nouveauxArticles": 13,
+  "articlesTotal": 34,
   "gatesNiveau1": [],
-  "rubriquesVides": [],
-  "newsletter": {
-    "envoisOk": 31,
-    "envoisTentes": 31,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "la région se classe 3e en production de richesse",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "Provence-Alpes-Côte d'Azur : les vélos en libre-service de retour à Marseille",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "santé : des mini-cerveaux sur puce pour prédire l’efficacité des médicaments",
-        "commons": "",
-        "page": ""
-      }
-    ]
-  }
+  "rubriquesVides": []
 }
