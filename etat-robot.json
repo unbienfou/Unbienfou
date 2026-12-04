@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-03T06:33:04.400Z",
+  "date": "2026-12-04T06:33:41.221Z",
   "edition": "7 h",
   "fluxTotal": 105,
   "fluxActifs": 104,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 20,
-  "articlesTotal": 36,
+  "nouveauxArticles": 11,
+  "articlesTotal": 35,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "newsletter": {
@@ -16,17 +16,17 @@
     "erreurs": [],
     "vignettes": [
       {
-        "article": "la région se classe 3e en production de richesse",
+        "article": "Île-de-France : Paris restitue six dépouilles d’Amérindiens conservées au Musée ",
         "commons": "",
         "page": ""
       },
       {
-        "article": "Provence-Alpes-Côte d'Azur : les vélos en libre-service de retour à Marseille",
+        "article": "Bourgogne-Franche-Comté : des marchés de Noël en fête pour célébrer l’hiver",
         "commons": "",
         "page": ""
       },
       {
-        "article": "santé : des mini-cerveaux sur puce pour prédire l’efficacité des médicaments",
+        "article": "cinéma : Alice Guy, première réalisatrice de l’histoire, enfin mise à l’honneur",
         "commons": "",
         "page": ""
       }

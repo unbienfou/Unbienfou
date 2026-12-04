@@ -6,8 +6,89 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:02:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:34:20 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Île-de-France : Paris restitue six dépouilles d’Amérindiens conservées au Musée de l’Homme</title>
+      <description><![CDATA[Une cérémonie symbolique a permis le retour de six dépouilles vers la Guyane, mettant fin à un siècle de conservation controversée. Ces restes humains, issus de communautés kali’na et arawak, sont désormais entre les mains de leurs descendants.]]></description>
+      <link>https://www.rfi.fr/fr/france/20261204-paris-restitue-%C3%A0-la-guyane-six-d%C3%A9pouilles-d-am%C3%A9rindiens-gard%C3%A9es-au-mus%C3%A9e-de-l-homme</link>
+      <guid isPermaLink="true">https://www.rfi.fr/fr/france/20261204-paris-restitue-%C3%A0-la-guyane-six-d%C3%A9pouilles-d-am%C3%A9rindiens-gard%C3%A9es-au-mus%C3%A9e-de-l-homme</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.rfi.fr/fr/france/20261204-paris-restitue-%C3%A0-la-guyane-six-d%C3%A9pouilles-d-am%C3%A9rindiens-gard%C3%A9es-au-mus%C3%A9e-de-l-homme">Un bien fou (RFI)</source>
+    </item>
+    <item>
+      <title>Bourgogne-Franche-Comté : des marchés de Noël en fête pour célébrer l’hiver</title>
+      <description><![CDATA[Une quinzaine de marchés de Noël animent les villes et villages du Jura ce week-end, offrant une palette de produits locaux et d’animations festives. Une occasion de soutenir l’économie locale avant les fêtes.]]></description>
+      <link>https://actu.fr/loisirs-culture/une-quinzaine-de-marches-de-noel-dans-le-jura-ce-week-end-des-5-et-6-decembre-voici-ou-profiter-des-festivites_65133587.html</link>
+      <guid isPermaLink="true">https://actu.fr/loisirs-culture/une-quinzaine-de-marches-de-noel-dans-le-jura-ce-week-end-des-5-et-6-decembre-voici-ou-profiter-des-festivites_65133587.html</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://actu.fr/loisirs-culture/une-quinzaine-de-marches-de-noel-dans-le-jura-ce-week-end-des-5-et-6-decembre-voici-ou-profiter-des-festivites_65133587.html">Un bien fou (Actu.fr)</source>
+    </item>
+    <item>
+      <title>OpenAI : son modèle d’IA résout un mystère historique vieux de 200 ans en 20 minutes</title>
+      <description><![CDATA[Un nouveau modèle d’intelligence artificielle développé par OpenAI a permis de résoudre une énigme historique qui résistait depuis deux siècles. Une avancée majeure pour l’IA et la recherche.]]></description>
+      <link>https://trustmyscience.com/openai-son-nouveau-modele-dia-resout-en-20-minutes-un-mystere-historique-vieux-de-200-ans/</link>
+      <guid isPermaLink="true">https://trustmyscience.com/openai-son-nouveau-modele-dia-resout-en-20-minutes-un-mystere-historique-vieux-de-200-ans/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <source url="https://trustmyscience.com/openai-son-nouveau-modele-dia-resout-en-20-minutes-un-mystere-historique-vieux-de-200-ans/">Un bien fou (Trust My Science)</source>
+    </item>
+    <item>
+      <title>Aisne : des forêts gérées sans coupes rases pour préserver la biodiversité</title>
+      <description><![CDATA[Dans l’Aisne, des forestiers expérimentent une méthode de gestion durable des forêts, évitant les coupes rases pour protéger les écosystèmes. Une initiative saluée par les écologistes.]]></description>
+      <link>https://vert.eco/biodiversite/jai-vu-les-degats-que-les-coupes-rases-peuvent-provoquer-dans-laisne-le-pari-des-forets-irregulieres/</link>
+      <guid isPermaLink="true">https://vert.eco/biodiversite/jai-vu-les-degats-que-les-coupes-rases-peuvent-provoquer-dans-laisne-le-pari-des-forets-irregulieres/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://vert.eco/biodiversite/jai-vu-les-degats-que-les-coupes-rases-peuvent-provoquer-dans-laisne-le-pari-des-forets-irregulieres/">Un bien fou (Vert.eco)</source>
+    </item>
+    <item>
+      <title>Brest : une Brestoise guérie d’une maladie génétique rare grâce à un essai clinique</title>
+      <description><![CDATA[Une habitante de Brest, atteinte d’une maladie génétique rare, a pu bénéficier d’un essai clinique innovant. Son état s’est amélioré de manière significative, offrant un nouvel espoir aux patients concernés.]]></description>
+      <link>https://news.google.com/rss/articles/CBMikgJBVV95cUxNanJ3TUl6VTEwYTU5dk1OLXlTSklRVFN0UC1xNHBvSENNMjR6SGs5REVmZ0htZVU5ZGdQTU5WVW9HYm5TNk5md2lfc2wycDJtei1rLXF2ak1oaUJxcXNVV3dwdUFrcXpzSF9EQWQ3ek5LWlBFc3VwcWxkaC10ZnkzcWtnM3RFSVkyOVpuUzBSdVBMc3FrQm1lRHU1LWtlUUxGa0VYakJvTXBKMFBMSTBLQ21DMGJQYUhQalFmM1FqQU5OM09xRlc3V1RBcjd3bmIwRlBnRE84VmJZNTMxT2FIc0I4a2prYXhCM0c2WnZGek02SWdjLVNNYld6YVJCVENNVzVaTWVUTDJHa1BIdm9uckRn?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMikgJBVV95cUxNanJ3TUl6VTEwYTU5dk1OLXlTSklRVFN0UC1xNHBvSENNMjR6SGs5REVmZ0htZVU5ZGdQTU5WVW9HYm5TNk5md2lfc2wycDJtei1rLXF2ak1oaUJxcXNVV3dwdUFrcXpzSF9EQWQ3ek5LWlBFc3VwcWxkaC10ZnkzcWtnM3RFSVkyOVpuUzBSdVBMc3FrQm1lRHU1LWtlUUxGa0VYakJvTXBKMFBMSTBLQ21DMGJQYUhQalFmM1FqQU5OM09xRlc3V1RBcjd3bmIwRlBnRE84VmJZNTMxT2FIc0I4a2prYXhCM0c2WnZGek02SWdjLVNNYld6YVJCVENNVzVaTWVUTDJHa1BIdm9uckRn?oc=5</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://news.google.com/rss/articles/CBMikgJBVV95cUxNanJ3TUl6VTEwYTU5dk1OLXlTSklRVFN0UC1xNHBvSENNMjR6SGs5REVmZ0htZVU5ZGdQTU5WVW9HYm5TNk5md2lfc2wycDJtei1rLXF2ak1oaUJxcXNVV3dwdUFrcXpzSF9EQWQ3ek5LWlBFc3VwcWxkaC10ZnkzcWtnM3RFSVkyOVpuUzBSdVBMc3FrQm1lRHU1LWtlUUxGa0VYakJvTXBKMFBMSTBLQ21DMGJQYUhQalFmM1FqQU5OM09xRlc3V1RBcjd3bmIwRlBnRE84VmJZNTMxT2FIc0I4a2prYXhCM0c2WnZGek02SWdjLVNNYld6YVJCVENNVzVaTWVUTDJHa1BIdm9uckRn?oc=5">Un bien fou (Le Télégramme)</source>
+    </item>
+    <item>
+      <title>Cinéma : Alice Guy, première réalisatrice de l’histoire, enfin mise à l’honneur</title>
+      <description><![CDATA[Une fresque cinématographique retrace la vie d’Alice Guy, pionnière du cinéma français et première réalisatrice de l’histoire. Une reconnaissance tardive pour une figure majeure du 7e art.]]></description>
+      <link>https://www.franceinfo.fr/culture/series/alice-la-premiere-realisatrice-de-l-histoire-ressuscitee-dans-une-captivante-fresque-sur-les-debuts-du-7e-art_8311107.html#xtor=RSS-3-%5Bculture%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/culture/series/alice-la-premiere-realisatrice-de-l-histoire-ressuscitee-dans-une-captivante-fresque-sur-les-debuts-du-7e-art_8311107.html#xtor=RSS-3-%5Bculture%5D</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.franceinfo.fr/culture/series/alice-la-premiere-realisatrice-de-l-histoire-ressuscitee-dans-une-captivante-fresque-sur-les-debuts-du-7e-art_8311107.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Patrimoine : un trésor de 200 000 pièces de la Révolution à Mai 68 retrouvé dans un appartement parisien</title>
+      <description><![CDATA[Un collectionneur parisien a découvert un trésor de 200 000 pièces historiques, retraçant deux siècles d’histoire française. Une trouvaille qui fascine les historiens et les amateurs de patrimoine.]]></description>
+      <link>https://www.franceinfo.fr/culture/patrimoine/de-la-revolution-francaise-a-mai-68-un-tresor-de-200-000-pieces-retrouve-dans-l-appartement-d-un-collectionneur_8313336.html#xtor=RSS-3-%5Bculture%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/culture/patrimoine/de-la-revolution-francaise-a-mai-68-un-tresor-de-200-000-pieces-retrouve-dans-l-appartement-d-un-collectionneur_8313336.html#xtor=RSS-3-%5Bculture%5D</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.franceinfo.fr/culture/patrimoine/de-la-revolution-francaise-a-mai-68-un-tresor-de-200-000-pieces-retrouve-dans-l-appartement-d-un-collectionneur_8313336.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Grand Est : Playmobil met à l’honneur la région avec deux nouvelles figurines</title>
+      <description><![CDATA[Pour la première fois en France, Playmobil propose deux figurines inspirées de l’Alsace, célébrant le patrimoine et les traditions locales. Une initiative qui ravit les collectionneurs et les familles.]]></description>
+      <link>https://news.google.com/rss/articles/CBMizwFBVV95cUxPaEFyeEs0VUM4M1ZmMDZkZ01XN0Rsck5sa3ZRajFsRWswZDIyMVYtT1hrUE5NckNPTENBQUtfWEJwcTNmMF8waXhyV1ltTzFLWC1VeHRVZG9QNW0welh4NjZ2enVBWnZLQ3JEMTVZZE9raHNKSTJvS2dFaWhpcldmUDN3Z194WWF1a25RcFQ5QTctMDFPZW8zbVY4UEpVcVdnRExEWkxSMUdlbVg1UFBKWkhSSko1MWNDX2liNmtDY3AzaEI3Q3BmS3VMcno2bXc?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMizwFBVV95cUxPaEFyeEs0VUM4M1ZmMDZkZ01XN0Rsck5sa3ZRajFsRWswZDIyMVYtT1hrUE5NckNPTENBQUtfWEJwcTNmMF8waXhyV1ltTzFLWC1VeHRVZG9QNW0welh4NjZ2enVBWnZLQ3JEMTVZZE9raHNKSTJvS2dFaWhpcldmUDN3Z194WWF1a25RcFQ5QTctMDFPZW8zbVY4UEpVcVdnRExEWkxSMUdlbVg1UFBKWkhSSko1MWNDX2liNmtDY3AzaEI3Q3BmS3VMcno2bXc?oc=5</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Insolite</category>
+      <source url="https://news.google.com/rss/articles/CBMizwFBVV95cUxPaEFyeEs0VUM4M1ZmMDZkZ01XN0Rsck5sa3ZRajFsRWswZDIyMVYtT1hrUE5NckNPTENBQUtfWEJwcTNmMF8waXhyV1ltTzFLWC1VeHRVZG9QNW0welh4NjZ2enVBWnZLQ3JEMTVZZE9raHNKSTJvS2dFaWhpcldmUDN3Z194WWF1a25RcFQ5QTctMDFPZW8zbVY4UEpVcVdnRExEWkxSMUdlbVg1UFBKWkhSSko1MWNDX2liNmtDY3AzaEI3Q3BmS3VMcno2bXc?oc=5">Un bien fou (Le Dauphiné Libéré)</source>
+    </item>
+    <item>
+      <title>L’Europe franchit une nouvelle étape avec son méga-lanceur spatial</title>
+      <description><![CDATA[Le futur lanceur d’Isar Aerospace pourrait devenir le plus puissant d’Europe. Une avancée majeure pour l’autonomie spatiale du continent.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi0gJBVV95cUxOeUlhbkdnaDdQdFRkRW5JZ2lYSVBoRUJKdkFYd2xubG1qMzQxUE80dzgyWkNEOHpjczR0Q1dSTHpjZGFOcWhxQW1SRFVneXVIV2FVbkx4b3hEdlJwVzFmaWh6bVlfNnVYMC1rVi1MSW5yTGk0SWFVSDNQMHVUYVpVbmxzQWVfVzlfVGpKZmwxNWF3cFR5czFIVXFPVC1XMEJCTW1lWE5ya01CWTJieVhmMElMamRJZjVPVk4weFoyVHJaUTVnaC1VcldmY0hob0RXbEQ3TVZ2U0w3U1FSZkxHcnZLSkdyRTU4MGZBWXIzd0JNa2REN1VkblcySDBUYjhVbDJxRGY3ZVRUa0U3eGVzWWRLelA1cUhnaWJYXzVXSG5jdFVGX0RhZ29zdDV2SDVTOXo2UzNwdnlrNTZXMDFMZVplUS1sZjVoOEk4c3FTSDNKZw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi0gJBVV95cUxOeUlhbkdnaDdQdFRkRW5JZ2lYSVBoRUJKdkFYd2xubG1qMzQxUE80dzgyWkNEOHpjczR0Q1dSTHpjZGFOcWhxQW1SRFVneXVIV2FVbkx4b3hEdlJwVzFmaWh6bVlfNnVYMC1rVi1MSW5yTGk0SWFVSDNQMHVUYVpVbmxzQWVfVzlfVGpKZmwxNWF3cFR5czFIVXFPVC1XMEJCTW1lWE5ya01CWTJieVhmMElMamRJZjVPVk4weFoyVHJaUTVnaC1VcldmY0hob0RXbEQ3TVZ2U0w3U1FSZkxHcnZLSkdyRTU4MGZBWXIzd0JNa2REN1VkblcySDBUYjhVbDJxRGY3ZVRUa0U3eGVzWWRLelA1cUhnaWJYXzVXSG5jdFVGX0RhZ29zdDV2SDVTOXo2UzNwdnlrNTZXMDFMZVplUS1sZjVoOEk4c3FTSDNKZw?oc=5</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Europe</category>
+      <source url="https://news.google.com/rss/articles/CBMi0gJBVV95cUxOeUlhbkdnaDdQdFRkRW5JZ2lYSVBoRUJKdkFYd2xubG1qMzQxUE80dzgyWkNEOHpjczR0Q1dSTHpjZGFOcWhxQW1SRFVneXVIV2FVbkx4b3hEdlJwVzFmaWh6bVlfNnVYMC1rVi1MSW5yTGk0SWFVSDNQMHVUYVpVbmxzQWVfVzlfVGpKZmwxNWF3cFR5czFIVXFPVC1XMEJCTW1lWE5ya01CWTJieVhmMElMamRJZjVPVk4weFoyVHJaUTVnaC1VcldmY0hob0RXbEQ3TVZ2U0w3U1FSZkxHcnZLSkdyRTU4MGZBWXIzd0JNa2REN1VkblcySDBUYjhVbDJxRGY3ZVRUa0U3eGVzWWRLelA1cUhnaWJYXzVXSG5jdFVGX0RhZ29zdDV2SDVTOXo2UzNwdnlrNTZXMDFMZVplUS1sZjVoOEk4c3FTSDNKZw?oc=5">Un bien fou (Presse francaise)</source>
+    </item>
     <item>
       <title>Auvergne-Rhône-Alpes : un village installe son propre distributeur de billets</title>
       <description><![CDATA[La commune de Plougastel-Daoulas, en Finistère, a mis en place un distributeur de billets géré par les habitants. Une solution locale pour pallier la fermeture des agences bancaires.]]></description>
@@ -153,24 +234,6 @@
       <source url="https://trustmyscience.com/et-si-les-futurs-satellites-etaient-en-bois-ces-echantillons-vont-etre-testes-dans-lespace/">Un bien fou (Trust My Science)</source>
     </item>
     <item>
-      <title>Handball : un champion en quête de nouveaux défis</title>
-      <description><![CDATA[Le handball voit l’un de ses plus grands noms évoquer l’avenir avec humilité. Une déclaration qui rappelle l’importance de se réinventer.]]></description>
-      <link>https://rmcsport.bfmtv.com/handball/video-handball-qu-on-m-efface-des-tablettes-ca-arrivera-un-jour-confie-karabatic_VN-202612020658.html</link>
-      <guid isPermaLink="true">https://rmcsport.bfmtv.com/handball/video-handball-qu-on-m-efface-des-tablettes-ca-arrivera-un-jour-confie-karabatic_VN-202612020658.html</guid>
-      <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://rmcsport.bfmtv.com/handball/video-handball-qu-on-m-efface-des-tablettes-ca-arrivera-un-jour-confie-karabatic_VN-202612020658.html">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Badminton : des jeunes talents en compétition</title>
-      <description><![CDATA[Le badminton rassemble une centaine de jeunes dans un cadre compétitif. Une occasion pour eux de se mesurer et de progresser.]]></description>
-      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTnFRVlpyWExhMEYyNUhlaUVodk80MG9WaXdOeGMxdHpUQlpZb2NEa2o2VGM5blJZU25sOWxRTDJhMHphSlFjTnNNOGZqZER0WHJ1R2ZERW1MUWt0THppSG9ET2dfTnFEQzJnaTBKc2phSktCTWQzUGZmODNOOTJCbmZCLW5YWGJucFlKMFdZcjJkTEFKVEdFTDJJMF9tWml2ODFOWS1ZVTZzb3IzQ3pPV3dENmltRFdKRy1leDNkam9tQVE?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTnFRVlpyWExhMEYyNUhlaUVodk80MG9WaXdOeGMxdHpUQlpZb2NEa2o2VGM5blJZU25sOWxRTDJhMHphSlFjTnNNOGZqZER0WHJ1R2ZERW1MUWt0THppSG9ET2dfTnFEQzJnaTBKc2phSktCTWQzUGZmODNOOTJCbmZCLW5YWGJucFlKMFdZcjJkTEFKVEdFTDJJMF9tWml2ODFOWS1ZVTZzb3IzQ3pPV3dENmltRFdKRy1leDNkam9tQVE?oc=5</guid>
-      <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTnFRVlpyWExhMEYyNUhlaUVodk80MG9WaXdOeGMxdHpUQlpZb2NEa2o2VGM5blJZU25sOWxRTDJhMHphSlFjTnNNOGZqZER0WHJ1R2ZERW1MUWt0THppSG9ET2dfTnFEQzJnaTBKc2phSktCTWQzUGZmODNOOTJCbmZCLW5YWGJucFlKMFdZcjJkTEFKVEdFTDJJMF9tWml2ODFOWS1ZVTZzb3IzQ3pPV3dENmltRFdKRy1leDNkam9tQVE?oc=5">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
       <title>Handicap invisible : briser les tabous pour mieux s’épanouir professionnellement</title>
       <description><![CDATA[Un défi quotidien, mais aussi une force méconnue. Travailler avec un handicap invisible, c’est apprendre à concilier performance et discrétion, sans jamais renoncer à ses ambitions.]]></description>
       <link>https://www.20minutes.fr/sante/4263875-20261203-voulais-voie-comme-quelqu-malade-vivre-handicap-invisible-travail?at_medium=display&amp;amp;at_campaign=149</link>
@@ -214,69 +277,6 @@
       <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
       <category>Santé</category>
       <source url="https://trustmyscience.com/vih-un-super-anticorps-pourrait-il-enfin-ouvrir-la-voie-a-un-vaccin/">Un bien fou (Trust My Science)</source>
-    </item>
-    <item>
-      <title>Sida : de nouveaux traitements réduisent la prise quotidienne à deux injections par an</title>
-      <description><![CDATA[Des traitements innovants contre le sida permettent désormais de réduire la prise quotidienne à seulement deux injections par an. Une révolution pour les patients.]]></description>
-      <link>https://sante.lefigaro.fr/social/sante-publique/deux-injections-par-an-au-lieu-d-un-comprime-par-jour-de-nouveaux-traitements-viennent-bouleverser-la-lutte-contre-le-sida-20261201</link>
-      <guid isPermaLink="true">https://sante.lefigaro.fr/social/sante-publique/deux-injections-par-an-au-lieu-d-un-comprime-par-jour-de-nouveaux-traitements-viennent-bouleverser-la-lutte-contre-le-sida-20261201</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://sante.lefigaro.fr/social/sante-publique/deux-injections-par-an-au-lieu-d-un-comprime-par-jour-de-nouveaux-traitements-viennent-bouleverser-la-lutte-contre-le-sida-20261201">Un bien fou (Santé Le Figaro)</source>
-    </item>
-    <item>
-      <title>Île-de-France : des élus parrainent 43 livreurs sans papiers pour les aider à régulariser leur situation</title>
-      <description><![CDATA[Plusieurs élus, dont le maire de Paris, ont décidé de parrainer 43 livreurs sans papiers. Une initiative pour les accompagner vers la régularisation.]]></description>
-      <link>https://www.20minutes.fr/societe/4267219-20261201-paris-pourquoi-plusieurs-elus-dont-maire-decide-parrainer-43-livreurs-papiers?at_medium=display&amp;amp;at_campaign=149</link>
-      <guid isPermaLink="true">https://www.20minutes.fr/societe/4267219-20261201-paris-pourquoi-plusieurs-elus-dont-maire-decide-parrainer-43-livreurs-papiers?at_medium=display&amp;amp;at_campaign=149</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.20minutes.fr/societe/4267219-20261201-paris-pourquoi-plusieurs-elus-dont-maire-decide-parrainer-43-livreurs-papiers?at_medium=display&amp;amp;at_campaign=149">Un bien fou (20 Minutes)</source>
-    </item>
-    <item>
-      <title>France : deux frères séparés depuis 40 ans se retrouvent par hasard en maison de retraite</title>
-      <description><![CDATA[Deux frères, séparés depuis quatre décennies, se sont retrouvés par hasard dans la même maison de retraite. Une histoire touchante qui rappelle l’importance des liens familiaux.]]></description>
-      <link>https://www.20minutes.fr/societe/4267200-20261201-deux-freres-vus-depuis-40-ans-retrouvent-savoir-maison-retraite?at_medium=display&amp;amp;at_campaign=149</link>
-      <guid isPermaLink="true">https://www.20minutes.fr/societe/4267200-20261201-deux-freres-vus-depuis-40-ans-retrouvent-savoir-maison-retraite?at_medium=display&amp;amp;at_campaign=149</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://www.20minutes.fr/societe/4267200-20261201-deux-freres-vus-depuis-40-ans-retrouvent-savoir-maison-retraite?at_medium=display&amp;amp;at_campaign=149">Un bien fou (20 Minutes)</source>
-    </item>
-    <item>
-      <title>Littérature : Louis-Philippe Dalembert élu à l’Académie Goncourt</title>
-      <description><![CDATA[L’écrivain Louis-Philippe Dalembert a été élu au couvert de Didier Decoin à l’Académie Goncourt. Une reconnaissance majeure pour sa carrière littéraire.]]></description>
-      <link>https://www.franceinfo.fr/culture/livres/prix-litteraires/le-romancier-et-ecrivain-louis-philippe-dalembert-elu-au-couvert-de-didier-decoin-a-l-academie-goncourt_8309703.html#xtor=RSS-3-%5Bculture%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/culture/livres/prix-litteraires/le-romancier-et-ecrivain-louis-philippe-dalembert-elu-au-couvert-de-didier-decoin-a-l-academie-goncourt_8309703.html#xtor=RSS-3-%5Bculture%5D</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.franceinfo.fr/culture/livres/prix-litteraires/le-romancier-et-ecrivain-louis-philippe-dalembert-elu-au-couvert-de-didier-decoin-a-l-academie-goncourt_8309703.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (France Info)</source>
-    </item>
-    <item>
-      <title>Salon du livre jeunesse de Montreuil : un rendez-vous international pour les ouvrages qui voyagent</title>
-      <description><![CDATA[Le salon du livre jeunesse de Montreuil a réuni des auteurs et des illustrateurs du monde entier. Une plateforme unique pour découvrir des histoires venues d’ailleurs.]]></description>
-      <link>https://www.franceinfo.fr/culture/livres/salon-du-livre-et-de-la-presse-jeunesse-de-montreuil/salon-du-livre-jeunesse-de-montreuil-un-rendez-vous-international-ou-les-ouvrages-voyagent_8307414.html#xtor=RSS-3-%5Bculture%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/culture/livres/salon-du-livre-et-de-la-presse-jeunesse-de-montreuil/salon-du-livre-jeunesse-de-montreuil-un-rendez-vous-international-ou-les-ouvrages-voyagent_8307414.html#xtor=RSS-3-%5Bculture%5D</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.franceinfo.fr/culture/livres/salon-du-livre-et-de-la-presse-jeunesse-de-montreuil/salon-du-livre-jeunesse-de-montreuil-un-rendez-vous-international-ou-les-ouvrages-voyagent_8307414.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (France Info)</source>
-    </item>
-    <item>
-      <title>Badminton — Un outil original pour l’insertion professionnelle</title>
-      <description><![CDATA[Le sport devient un support pour évaluer les compétences. Une initiative qui allie performance et employabilité.]]></description>
-      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVXFBUk05ZEJSSWQ5Y2t4LU12RlkxbkdjdTBVWmotUHhwXzEza2NPSEZ3TFhHY1BfNkx0ZUtkVEhKZTRqZXIyVEx2aVk0QkFJNHFramdKTGRSZXZKTXV4Z2xmMEN1M2U2U0ZfaDVjU25uOWd5eGxrNk92YXpXbjg1QU50ajFBMkVDVUptZzlYY0c2X2VtbHNzUDJ4RFd3OWNUbFJFVnk1M3ZBMjlpdGloMkRLcUJpdC1jNEFrUXFGMUVhdklTT0Zraw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVXFBUk05ZEJSSWQ5Y2t4LU12RlkxbkdjdTBVWmotUHhwXzEza2NPSEZ3TFhHY1BfNkx0ZUtkVEhKZTRqZXIyVEx2aVk0QkFJNHFramdKTGRSZXZKTXV4Z2xmMEN1M2U2U0ZfaDVjU25uOWd5eGxrNk92YXpXbjg1QU50ajFBMkVDVUptZzlYY0c2X2VtbHNzUDJ4RFd3OWNUbFJFVnk1M3ZBMjlpdGloMkRLcUJpdC1jNEFrUXFGMUVhdklTT0Zraw?oc=5</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVXFBUk05ZEJSSWQ5Y2t4LU12RlkxbkdjdTBVWmotUHhwXzEza2NPSEZ3TFhHY1BfNkx0ZUtkVEhKZTRqZXIyVEx2aVk0QkFJNHFramdKTGRSZXZKTXV4Z2xmMEN1M2U2U0ZfaDVjU25uOWd5eGxrNk92YXpXbjg1QU50ajFBMkVDVUptZzlYY0c2X2VtbHNzUDJ4RFd3OWNUbFJFVnk1M3ZBMjlpdGloMkRLcUJpdC1jNEFrUXFGMUVhdklTT0Zraw?oc=5">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Le prix du lait français en hausse grâce à un accord historique</title>
-      <description><![CDATA[Les producteurs laitiers obtiennent une augmentation significative du tarif de leur production. Une avancée concrète pour soutenir un secteur essentiel à l'économie rurale.]]></description>
-      <link>https://www.lafranceagricole.fr/prix-du-lait/article/906841/accord-apbo-bel-une-revalorisation-de-2-du-prix-du-lait</link>
-      <guid isPermaLink="true">https://www.lafranceagricole.fr/prix-du-lait/article/906841/accord-apbo-bel-une-revalorisation-de-2-du-prix-du-lait</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
-      <category>France</category>
-      <source url="https://www.lafranceagricole.fr/prix-du-lait/article/906841/accord-apbo-bel-une-revalorisation-de-2-du-prix-du-lait">Un bien fou (Presse francaise)</source>
     </item>
   </channel>
 </rss>
