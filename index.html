@@ -919,6 +919,32 @@
   @media (min-width:1240px){ .av-fen .av-bframe .av-picto { font-size:13px; } }
   .av-sun { background:radial-gradient(circle at 40% 35%, #fff 0%, #eef5fb 55%, #d5e3ef 100%) !important; box-shadow:0 0 6px rgba(255,255,255,.85) !important; opacity:.5 !important; }
   .av-spark { opacity:.3; }
+  /* ===== AVENT 2026 : mobile/tablette — mini-calendrier épinglé à droite, mitoyen aux articles (variante B, GO Tony 05/12) ===== */
+  @media (max-width:1239px){
+    body { padding-right:132px; } /* rail droit réservé au mini-calendrier : articles recentrés, mitoyens */
+    .avent { position:fixed; right:6px; top:44px; left:auto; width:124px; margin:0; padding:8px 6px 7px; max-width:none; max-height:calc(100vh - 58px); overflow-y:auto; border-radius:12px; z-index:60; }
+    .av-halo { width:220px; height:130px; top:-60px; }
+    .av-brand { gap:6px; }
+    .av-brand .av-logo { width:22px; height:22px; }
+    .av-name .av-n1 { font-size:12px; }
+    .av-name .av-n2 { font-size:6px; letter-spacing:1.5px; }
+    .av-krow { margin-top:5px; gap:5px; }
+    .av-krow svg { width:12px; height:17px; }
+    .av-kicker { font-size:6px; letter-spacing:1.5px; }
+    .av-title { font-size:12px; margin-top:4px; }
+    .av-sub { font-size:8px; margin-top:3px; }
+    .av-grid { grid-template-columns:repeat(3,1fr); gap:4px; margin-top:8px; }
+    .av-fen .av-num { font-size:10px; }
+    .av-fen .av-lock { font-size:7px; }
+    .av-fen .av-bframe .av-picto { font-size:11px; }
+    .av-dayline { font-size:8px; margin-top:8px; }
+    .av-count { font-size:7px; margin-top:3px; }
+    .av-ctarow { margin-top:8px; gap:5px; }
+    .av-cta { font-size:8px; padding:5px 10px; }
+    .av-arch { font-size:8px; }
+    .av-cactus { height:26px; }
+    .av-psst { font-size:6px; }
+  }
 /* === ETAT 25/12 « Les 24 lanternes et le lever du soleil » (production, prefixe .avx-*) === */
 /* ===== ÉTAT 25/12 — préfixe .avx-* (production) ===== */
   .avx-noel{position:relative;max-width:720px;margin:0 auto;padding:24px 16px 16px;box-sizing:border-box;background:radial-gradient(120% 90% at 50% 0%,#fff7ea 0%,#fffaf2 55%,#fdeede 100%);border:2px solid #f0dfc2;border-radius:22px;overflow:hidden;box-shadow:0 0 0 6px rgba(248,196,145,.16),0 10px 30px rgba(107,74,53,.08)}
