@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.unbienfou.fr/sitemap.xml
+Sitemap: https://www.unbienfou.fr/news-sitemap.xml

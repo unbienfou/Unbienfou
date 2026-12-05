@@ -1349,6 +1349,49 @@ jobs:
             console.log("json-ld regenere : " + Math.min(arts.length, 30) + " NewsArticle sur " + arts.length + " articles");
           '
 
+      - name: SEO - Regenerer news-sitemap.xml (Google News, 05/12 GO Tony)
+        run: |
+          node -e '
+            const fs = require("fs");
+            const html = fs.readFileSync("index.html", "utf8");
+            const m = html.match(/const ARTICLES = \[([\s\S]*?)\];\s*\n\/\/ AUTO-ARTICLES:END/);
+            if (!m) { console.log("NEWS-SITEMAP : bloc AUTO-ARTICLES introuvable, fichier inchange"); process.exit(0); }
+            const arts = JSON.parse("[" + m[1].replace(/,\s*$/, "") + "]");
+            const parseFr = t => {
+              const s = String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/(\d{1,2})\s?er\b/g, "$1 ").replace(/[^a-z0-9]+/g, " ").trim();
+              const mm = s.match(/(\d{1,2}) ([a-z]+) (\d{4})/);
+              if (!mm) return new Date().toISOString();
+              let mo;
+              if (mm[2].startsWith("juil")) mo = 6; else if (mm[2].startsWith("juin")) mo = 5;
+              else { const PRE = { jan: 0, fev: 1, mar: 2, avr: 3, mai: 4, aou: 7, sep: 8, oct: 9, nov: 10, dec: 11 }; mo = PRE[mm[2].slice(0, 3)]; }
+              if (mo === undefined) return new Date().toISOString();
+              return new Date(Date.UTC(+mm[3], mo, +mm[1], 6, 0, 0)).toISOString();
+            };
+            const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+            const LIM = Date.now() - 48 * 3600 * 1000;
+            const frais = arts.filter(a => new Date(parseFr(a.date)).getTime() >= LIM);
+            const retenus = frais.length ? frais : [arts[0]].filter(Boolean);
+            if (!retenus.length) { console.log("NEWS-SITEMAP : aucun article, fichier inchange"); process.exit(0); }
+            const titre = String(retenus[0].title || "").charAt(0).toUpperCase() + String(retenus[0].title || "").slice(1);
+            const dpub = parseFr(retenus[0].date);
+            let xml = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n";
+            xml += "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\">\n";
+            xml += "  <url>\n";
+            xml += "    <loc>https://www.unbienfou.fr/</loc>\n";
+            xml += "    <news:news>\n";
+            xml += "      <news:publication>\n";
+            xml += "        <news:name>Un bien fou</news:name>\n";
+            xml += "        <news:language>fr</news:language>\n";
+            xml += "      </news:publication>\n";
+            xml += "      <news:publication_date>" + dpub + "</news:publication_date>\n";
+            xml += "      <news:title>" + esc(titre) + "</news:title>\n";
+            xml += "    </news:news>\n";
+            xml += "  </url>\n";
+            xml += "</urlset>\n";
+            fs.writeFileSync("news-sitemap.xml", xml);
+            console.log("news-sitemap.xml regenere : " + retenus.length + " article(s) des 48h, date " + dpub);
+          '
+
       - name: Publier sur GitHub
         run: |
           git config user.name "robot-unbienfou"
@@ -1356,6 +1399,7 @@ jobs:
           git add index.html
           git add sitemap.xml 2>/dev/null || true
           git add rss.xml 2>/dev/null || true
+          git add news-sitemap.xml 2>/dev/null || true
           git add nl-historique.json 2>/dev/null || true
           git add nl-photos-exclues.json 2>/dev/null || true
           git add etat-robot.json 2>/dev/null || true
