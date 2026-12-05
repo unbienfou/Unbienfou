@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1795847627230,
-    "url": "https://www.franceinfo.fr/culture/musique/rock/avec-son-album-o-i-peter-gabriel-met-la-derniere-touche-a-un-diptyque-foisonnant-entame-en-2023_8279285.html",
-    "texte": "musique : Peter Gabriel sort son album \"O/I\", la dernière touche d'un diptyque foisonnant Peter Gabriel a sorti son album \"O/I\", marquant la dernière touche d'un diptyque foisonnant entamé en 2023. Une œuvre qui confirme son statut d'artiste visionnaire."
-  },
-  {
-    "ts": 1795847627230,
-    "url": "https://sciencepost.fr/james-webb-repere-la-paire-de-quasars-la-plus-ancienne-et-la-plus-compacte-jamais-vue/",
-    "texte": "innovation : le James Webb repère la paire de quasars la plus ancienne jamais observée Le télescope spatial James Webb a détecté la paire de quasars la plus ancienne et compacte jamais observée. Une découverte majeure pour l’astronomie."
-  },
-  {
-    "ts": 1795847627230,
-    "url": "https://www.20minutes.fr/societe/4266252-20261127-haute-vienne-approche-hiver-croix-rouge-manque-couvertures-lance-appel-dons?at_medium=display&at_campaign=149",
-    "texte": "solidarité : la Croix-Rouge lance un appel aux dons de couvertures en Haute-Vienne La Croix-Rouge de Haute-Vienne lance un appel aux dons de couvertures pour aider les personnes vulnérables à affronter l’hiver."
-  },
-  {
     "ts": 1795934032289,
     "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/marie-antoinette-comment-la-reine-la-plus-controversee-de-france-est-devenue-une-icone-pop_8305143.html",
     "texte": "culture : Marie-Antoinette, de la reine controversée à l’icône pop Marie-Antoinette, reine de France, est devenue une icône pop grâce à des films, des séries et des produits dérivés. Une réhabilitation inattendue de son image."
@@ -103,5 +88,20 @@
     "ts": 1796366053359,
     "url": "https://www.franceinfo.fr/culture/series/alice-la-premiere-realisatrice-de-l-histoire-ressuscitee-dans-une-captivante-fresque-sur-les-debuts-du-7e-art_8311107.html",
     "texte": "cinéma : Alice Guy, première réalisatrice de l’histoire, enfin mise à l’honneur Une fresque cinématographique retrace la vie d’Alice Guy, pionnière du cinéma français et première réalisatrice de l’histoire. Une reconnaissance tardive pour une figure majeure du 7e art."
+  },
+  {
+    "ts": 1796452506703,
+    "url": "https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html",
+    "texte": "Basketball : Wembanyama brille et qualifie les Spurs pour les demi-finales de la NBA Cup Victorieux grâce à une performance remarquée, les Spurs se hissent en demi-finale. L'équipe confirme sa progression avec une victoire éclatante."
+  },
+  {
+    "ts": 1796452506703,
+    "url": "https://www.republicain-lorrain.fr/societe/2026/12/05/telethon-quels-sont-les-departements-les-plus-genereux-dans-le-grand-est",
+    "texte": "Téléthon 2026 : la Moselle, département le plus généreux de Lorraine, avec des millions d’euros collectés La Moselle a été le département le plus généreux lors du Téléthon 2026, avec plusieurs millions d’euros collectés. Une mobilisation exceptionnelle."
+  },
+  {
+    "ts": 1796452506703,
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0xhdTczRFUwYWpEamxkcjJ6SjZ3bU5MQ2dmaGxWbURBVHNMX0F1SlBlZ0NyUk40NGpCZHpUb2M2SkJNcm9GTVBra1djMk1mUGZUR0tDQ1hkQzcwR25nZi1LQzE5M0tZR09XTFFaOTZYZU5IaFZZbWV0TXBzWUJfamxCYzUtZUUyMDZuenZzTW9zZ3VxeFZBc3NIM1ljRGVGNHA5eg?oc=5",
+    "texte": "littérature : Loïs Gauthier récompensé par le Prix littéraire du Périgord Loïs Gauthier a reçu le Prix littéraire du Périgord pour son roman. Une reconnaissance pour un auteur local qui séduit un public national."
   }
 ]
