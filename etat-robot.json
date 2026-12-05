@@ -1,14 +1,15 @@
 {
-  "date": "2026-12-05T15:42:25.377Z",
+  "date": "2026-12-05T22:17:31.003Z",
   "edition": "17 h",
-  "fluxTotal": 113,
+  "fluxTotal": 114,
   "fluxActifs": 111,
   "fluxMorts": [
+    "https://www.directvelo.com/feed",
     "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 15,
-  "articlesTotal": 37,
+  "nouveauxArticles": 11,
+  "articlesTotal": 35,
   "gatesNiveau1": [],
   "rubriquesVides": []
 }
