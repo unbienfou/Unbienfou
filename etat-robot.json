@@ -1,41 +1,14 @@
 {
-  "date": "2026-12-05T06:34:37.329Z",
-  "edition": "7 h",
-  "fluxTotal": 103,
-  "fluxActifs": 101,
+  "date": "2026-12-05T14:13:01.049Z",
+  "edition": "17 h",
+  "fluxTotal": 112,
+  "fluxActifs": 111,
   "fluxMorts": [
-    "https://trustmyscience.com/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 9,
+  "nouveauxArticles": 0,
   "articlesTotal": 38,
-  "gatesNiveau1": [
-    {
-      "titre": "Japon : un robot bat le record du monde en reconstituant un Rubik’s Cube en 0,081 seconde",
-      "raisons": "titre sportif sans discipline nommee"
-    }
-  ],
   "rubriquesVides": [],
-  "newsletter": {
-    "envoisOk": 31,
-    "envoisTentes": 31,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Basketball : Wembanyama brille et qualifie les Spurs pour les demi-finales de la",
-        "commons": "File:Victor Wembanyama San Antonio Spurs 2025 NBA Cup.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File%3AVictor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg"
-      },
-      {
-        "article": "Téléthon 2026 : la Moselle, département le plus généreux de Lorraine, avec des m",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "littérature : Loïs Gauthier récompensé par le Prix littéraire du Périgord",
-        "commons": "",
-        "page": ""
-      }
-    ]
-  }
+  "gatesNiveau1": [],
+  "raison": "IA sans article exploitable (270 titres collectes)"
 }
