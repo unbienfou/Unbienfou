@@ -868,6 +868,56 @@
   .av-mcard .av-bonus { font-family:var(--serif); font-size:12px; color:#8a7a66; margin-top:14px; font-style:italic; }
   .av-toast { position:fixed; left:50%; bottom:26px; transform:translateX(-50%); background:#fffaf2; border:1.5px solid #f0dfc2; box-shadow:0 10px 30px rgba(28,25,23,.18); border-radius:12px; padding:13px 20px; font-family:var(--serif); font-style:italic; font-size:14px; z-index:1001; }
   @media (prefers-reduced-motion: reduce) { .av-sun,.av-reflect,.av-spark,.av-halo,.av-light,.av-qcase { animation:none !important; } .av-fen.av-today { animation:none !important; opacity:1; transform:none; box-shadow:0 0 0 3px rgba(232,138,106,.18);} .av-fen { opacity:1; transform:none; animation:none !important; } .av-fen.av-today .av-jour, .av-fen .av-sweep::after { animation:none !important; } }
+  /* ===== AVENT 2026 : ambiance nuit + panneau latéral haut gauche + tuiles verre gifré (GO Tony 05/12) ===== */
+  .avent { background:linear-gradient(185deg,#16304f 0%,#1d3a5e 55%,#25476e 100%); border:2px solid #0e2036; box-shadow:0 14px 40px rgba(10,20,35,.3), 0 0 60px rgba(248,196,145,.2); }
+  .av-name .av-n1 { color:#fff; } .av-name .av-n2 { color:#f8c491; }
+  .av-kicker { color:#f8c491; }
+  .av-title { color:#fff; text-shadow:0 1px 0 rgba(0,0,0,.35), 0 0 24px rgba(255,232,205,.55); }
+  .av-sub { color:#ffe9cf; opacity:.92; }
+  .av-dayline { color:#ffe9cf; } .av-count { color:#ffe9cf; } .av-count b { color:#f8c491; }
+  .av-arch { color:#ffe9cf; } .av-psst { color:#a9b8c9; }
+  @media (min-width:1240px){
+    .avent { position:fixed; left:16px; right:auto; top:68px; width:284px; max-width:calc(100vw - 36px); max-height:calc(100vh - 92px); overflow-y:auto; margin:0; padding:16px 12px 14px; border-radius:14px; z-index:60; background:linear-gradient(185deg,#16304f 0%,#1d3a5e 55%,#25476e 100%); border:2px solid #0e2036; box-shadow:0 14px 40px rgba(10,20,35,.35), 0 0 60px rgba(248,196,145,.22); }
+    .av-halo { width:420px; height:240px; top:-90px; background:radial-gradient(ellipse at center, rgba(255,220,160,.4) 0%, rgba(255,232,205,.14) 45%, rgba(255,232,205,0) 70%); }
+    .av-brand .av-logo { width:36px; height:36px; }
+    .av-name .av-n1 { font-size:16px; color:#fff; }
+    .av-name .av-n2 { font-size:7px; letter-spacing:2.5px; color:#f8c491; }
+    .av-krow { margin-top:8px; gap:8px; }
+    .av-krow svg { width:20px; height:28px; }
+    .av-kicker { font-size:8px; letter-spacing:2.5px; color:#f8c491; }
+    .av-title { font-size:17px; margin-top:6px; color:#fff; text-shadow:0 1px 0 rgba(0,0,0,.35), 0 0 24px rgba(255,232,205,.55); }
+    .av-sub { font-size:11.5px; margin-top:4px; color:#ffe9cf; opacity:.9; }
+    .av-grid { grid-template-columns:repeat(4, 1fr); gap:7px; margin-top:14px; }
+    .av-dayline { font-size:11px; margin-top:12px; color:#ffe9cf; }
+    .av-count { font-size:10px; color:#ffe9cf; }
+    .av-count b { color:#f8c491; }
+    .av-ctarow { gap:7px; margin-top:12px; }
+    .av-cta { font-size:12px; padding:8px 18px; }
+    .av-arch { font-size:10.5px; color:#ffe9cf; }
+    .av-cactus { height:44px; }
+    .av-psst { font-size:8px; color:#a9b8c9; }
+  }
+  .av-head { position:relative; padding-top:8px; }
+  .av-fen { background:transparent; border:none; border-radius:14px; }
+  .av-fen::before, .av-fen::after { content:none; }
+  .av-grid { gap:8px; }
+  .av-fen .av-face { background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.14); border-radius:14px; }
+  .av-fen .av-num { top:50%; left:50%; transform:translate(-50%,-50%); background:none; border:none; color:rgba(255,255,255,.6); opacity:1; font-size:13px; font-weight:600; padding:0; box-shadow:none; }
+  @media (max-width:560px){ .av-fen .av-num { font-size:14px; } }
+  .av-fen .av-lock { color:rgba(255,255,255,.35); font-size:9px; opacity:1; }
+  .av-fen.av-today { background:none; border-color:transparent; animation:avGlassPulse 2s ease-in-out infinite; }
+  .av-fen.av-today .av-face { background:rgba(255,255,255,.07); border:2px solid #f8c491; }
+  .av-fen.av-today .av-jour { background:#f8c491; color:#3d2c1c; }
+  @keyframes avGlassPulse { 0%,100% { box-shadow:0 0 0 0 rgba(248,196,145,0); } 50% { box-shadow:0 0 16px 2px rgba(248,196,145,.35); } }
+  .av-fen .av-face.av-back { background:linear-gradient(150deg,rgba(255,214,145,.95),rgba(232,138,106,.9)); border:1px solid rgba(255,232,205,.6); border-radius:14px; box-shadow:0 0 18px rgba(255,200,120,.4); }
+  .av-fen .av-face.av-back::before, .av-fen .av-face.av-back::after { content:none; }
+  .av-fen .av-bframe { position:absolute; inset:0; border:none; border-radius:14px; background:transparent; box-shadow:none; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; }
+  .av-fen .av-bframe::before, .av-fen .av-bframe::after { content:none; }
+  .av-fen .av-bframe .av-etiq { display:none; }
+  .av-fen .av-bframe .av-picto { font-size:17px; }
+  @media (min-width:1240px){ .av-fen .av-bframe .av-picto { font-size:13px; } }
+  .av-sun { background:radial-gradient(circle at 40% 35%, #fff 0%, #eef5fb 55%, #d5e3ef 100%) !important; box-shadow:0 0 6px rgba(255,255,255,.85) !important; opacity:.5 !important; }
+  .av-spark { opacity:.3; }
 /* === ETAT 25/12 « Les 24 lanternes et le lever du soleil » (production, prefixe .avx-*) === */
 /* ===== ÉTAT 25/12 — préfixe .avx-* (production) ===== */
   .avx-noel{position:relative;max-width:720px;margin:0 auto;padding:24px 16px 16px;box-sizing:border-box;background:radial-gradient(120% 90% at 50% 0%,#fff7ea 0%,#fffaf2 55%,#fdeede 100%);border:2px solid #f0dfc2;border-radius:22px;overflow:hidden;box-shadow:0 0 0 6px rgba(248,196,145,.16),0 10px 30px rgba(107,74,53,.08)}
@@ -1575,6 +1625,7 @@ try {
     f.style.animationDelay = (0.05*i)+'s';
     var past = i < dayNum, today = i === dayNum, future = i > dayNum;
     if (past) f.classList.add('av-past');
+    if (past) f.classList.add('av-open'); // GO Tony 05/12 : fenêtres passées visuellement ouvertes (tuile dorée)
     if (today) f.classList.add('av-today');
     var badge = (today && !ouvertPublic) ? '<span class="av-jour">JOUR</span><span class="av-lock">\u{1F512}</span>' : (future ? '<span class="av-lock">\u{1F512}</span>' : '');
     f.innerHTML = '<div class="av-flip"><div class="av-face">' + (today && !modeArchive ? '<div class="av-sweep"></div>' : '') + '<span class="av-num">'+i+'</span>' + badge + '</div><div class="av-face av-back"><div class="av-bframe"><span class="av-picto">'+AVENT[i-1].p+'</span><span class="av-etiq">'+AVENT[i-1].t+'</span></div></div></div>';
