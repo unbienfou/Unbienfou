@@ -1,37 +1,16 @@
 {
-  "date": "2026-12-06T06:33:35.882Z",
-  "edition": "7 h",
-  "fluxTotal": 105,
-  "fluxActifs": 102,
+  "date": "2026-12-06T14:20:20.173Z",
+  "edition": "17 h",
+  "fluxTotal": 114,
+  "fluxActifs": 110,
   "fluxMorts": [
     "https://www.republicain-lorrain.fr/rss",
+    "https://www.directvelo.com/feed",
     "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 7,
-  "articlesTotal": 36,
+  "nouveauxArticles": 8,
+  "articlesTotal": 39,
   "gatesNiveau1": [],
-  "rubriquesVides": [],
-  "newsletter": {
-    "envoisOk": 31,
-    "envoisTentes": 31,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Basketball : Rouen Métropole Basket surprend le leader à domicile",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "Une méthode innovante pour protéger les élevages des rongeurs sans nuire à l’env",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "migraine : un nouvel espoir de guérison pour les patients résistants aux traitem",
-        "commons": "",
-        "page": ""
-      }
-    ]
-  }
+  "rubriquesVides": []
 }
