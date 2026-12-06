@@ -1,14 +1,15 @@
 {
-  "date": "2026-12-06T15:44:43.704Z",
+  "date": "2026-12-06T22:22:49.335Z",
   "edition": "17 h",
-  "fluxTotal": 113,
-  "fluxActifs": 111,
+  "fluxTotal": 108,
+  "fluxActifs": 105,
   "fluxMorts": [
+    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 10,
-  "articlesTotal": 37,
+  "nouveauxArticles": 7,
+  "articlesTotal": 38,
   "gatesNiveau1": [],
   "rubriquesVides": []
 }
