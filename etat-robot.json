@@ -1,15 +1,38 @@
 {
-  "date": "2026-12-06T22:22:49.335Z",
-  "edition": "17 h",
-  "fluxTotal": 108,
-  "fluxActifs": 105,
+  "date": "2026-12-07T06:33:35.414Z",
+  "edition": "7 h",
+  "fluxTotal": 104,
+  "fluxActifs": 102,
   "fluxMorts": [
-    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
+    "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 7,
-  "articlesTotal": 38,
+  "nouveauxArticles": 11,
+  "articlesTotal": 35,
   "gatesNiveau1": [],
-  "rubriquesVides": []
+  "rubriquesVides": [
+    "insolite"
+  ],
+  "newsletter": {
+    "envoisOk": 32,
+    "envoisTentes": 32,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "Basket : Sablé s’impose et gagne en confiance avant la pause",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "téléthon : la Concarn'Rose reverse 66 820 € à la lutte contre le cancer du sein",
+        "commons": "",
+        "page": ""
+      }
+    ]
+  }
 }
