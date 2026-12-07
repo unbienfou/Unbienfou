@@ -1,20 +1,16 @@
 {
-  "date": "2026-12-07T16:53:32.777Z",
+  "date": "2026-12-07T19:41:51.178Z",
   "edition": "17 h",
-  "fluxTotal": 112,
-  "fluxActifs": 109,
+  "fluxTotal": 114,
+  "fluxActifs": 110,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
+    "https://www.directvelo.com/feed",
     "https://news.google.com/rss/search?q=decouverte+medicale+OR+essai+prom",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
   "nouveauxArticles": 9,
-  "articlesTotal": 39,
-  "gatesNiveau1": [
-    {
-      "titre": "Course cycliste : Van der Poel s'impose avec panache",
-      "raisons": "titre sportif sans discipline nommee"
-    }
-  ],
+  "articlesTotal": 34,
+  "gatesNiveau1": [],
   "rubriquesVides": []
 }
