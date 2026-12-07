@@ -29,6 +29,19 @@ jobs:
           base64 -d musique.wav.b64 > musique.wav
           ls -la *.jpg musique.wav
 
+      - name: Verifier integrite (md5)
+        run: |
+          cd render/inputs
+          printf '%s\n' \
+            "d5eabd273f21337abe0be0210fefc711  planche1.jpg" \
+            "409cce0aba322d206965e534e91dcbce  planche2.jpg" \
+            "2b2935eb47f07339e08024c5a582ba2a  planche3.jpg" \
+            "f34f7646d86cada568a4917bfb311ce4  planche4.jpg" \
+            "0f0292a795fbc36a12ffccb2ebfca869  planche5.jpg" \
+            "e46e460c567d517d5946e5e3e704cbac  planche6.jpg" \
+            "e4bbe38ccd900da81be74774a8719ee1  musique.wav" > attendus.md5
+          md5sum -c attendus.md5
+
       - name: Clips Ken Burns (zoompan)
         run: |
           for i in 1 2 3 4 5 6; do
@@ -61,6 +74,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add render/out/bd-du-soir-7-12.mp4
+          md5sum render/out/bd-du-soir-7-12.mp4 > render/out/MP4.md5
+          git add render/out/bd-du-soir-7-12.mp4 render/out/MP4.md5
           git commit -m "video: bd-du-soir-7-12.mp4 (rendu ffmpeg Actions)"
           git push
