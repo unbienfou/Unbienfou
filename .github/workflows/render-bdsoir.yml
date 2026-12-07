@@ -1,0 +1,66 @@
+name: Rendu video BD du soir 7/12
+on:
+  push:
+    branches: [video-bdsoir-7-12]
+    paths: ['render/inputs/GO.txt']
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: video-bdsoir-7-12
+
+      - name: Garde - inputs complets
+        run: |
+          for i in 1 2 3 4 5 6; do
+            test -f "render/inputs/planche$i.jpg.b64" || { echo "inputs incomplets (run intermediaire ignore)"; exit 1; }
+          done
+          test -f render/inputs/musique.wav.b64 || { echo "musique manquante"; exit 1; }
+
+      - name: Decoder les inputs
+        run: |
+          cd render/inputs
+          for f in *.jpg.b64; do base64 -d "$f" > "${f%.b64}"; done
+          base64 -d musique.wav.b64 > musique.wav
+          ls -la *.jpg musique.wav
+
+      - name: Clips Ken Burns (zoompan)
+        run: |
+          for i in 1 2 3 4 5 6; do
+            ffmpeg -y -loop 1 -t 0.04 -i render/inputs/planche$i.jpg \
+              -filter_complex "scale=2160:3840,zoompan=z='1.02+0.04*on/104':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=105:s=1080x1920:fps=30,format=yuv420p" \
+              -t 3.5 -c:v libx264 -crf 16 -preset veryfast /tmp/clip$i.mp4
+          done
+
+      - name: Fondus xfade 2 a 2
+        run: |
+          ffmpeg -y -i /tmp/clip1.mp4 -i /tmp/clip2.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=3.1" -c:v libx264 -crf 16 -preset veryfast /tmp/x1.mp4
+          ffmpeg -y -i /tmp/x1.mp4 -i /tmp/clip3.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=6.2" -c:v libx264 -crf 16 -preset veryfast /tmp/x2.mp4
+          ffmpeg -y -i /tmp/x2.mp4 -i /tmp/clip4.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=9.3" -c:v libx264 -crf 16 -preset veryfast /tmp/x3.mp4
+          ffmpeg -y -i /tmp/x3.mp4 -i /tmp/clip5.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=12.4" -c:v libx264 -crf 16 -preset veryfast /tmp/x4.mp4
+          ffmpeg -y -i /tmp/x4.mp4 -i /tmp/clip6.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=15.5" -c:v libx264 -crf 16 -preset veryfast /tmp/x5.mp4
+
+      - name: Master final - fondus noir + musique
+        run: |
+          mkdir -p render/out
+          ffmpeg -y -i /tmp/x5.mp4 -i render/inputs/musique.wav \
+            -filter_complex "[0:v]fade=t=in:st=0:d=0.5,fade=t=out:st=18.4:d=0.6[v]" \
+            -map "[v]" -map 1:a -af "aresample=44100,afade=t=out:st=18.2:d=0.8" \
+            -c:v libx264 -crf 31 -preset slow -pix_fmt yuv420p \
+            -c:a aac -b:a 128k -movflags +faststart -t 19.0 \
+            render/out/bd-du-soir-7-12.mp4
+          ls -la render/out/
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 render/out/bd-du-soir-7-12.mp4
+
+      - name: Commit du MP4
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add render/out/bd-du-soir-7-12.mp4
+          git commit -m "video: bd-du-soir-7-12.mp4 (rendu ffmpeg Actions)"
+          git push
