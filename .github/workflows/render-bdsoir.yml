@@ -21,16 +21,32 @@ jobs:
             test -f "render/inputs/planche$i.jpg.b64" || { echo "inputs incomplets (run intermediaire ignore)"; exit 1; }
           done
           test -f render/inputs/musique.wav.b64 || { echo "musique manquante"; exit 1; }
+          touch /tmp/render.log
+
+      - name: Verifier ffmpeg (diagnostic + install si absent)
+        run: |
+          set -o pipefail
+          {
+            echo "=== ffmpeg check ==="
+            command -v ffmpeg && ffmpeg -version | head -2 || echo "FFMPEG ABSENT, installation..."
+          } 2>&1 | tee -a /tmp/render.log
+          if ! command -v ffmpeg; then
+            sudo apt-get update -qq 2>&1 | tee -a /tmp/render.log
+            sudo apt-get install -y -qq ffmpeg 2>&1 | tee -a /tmp/render.log
+          fi
+          command -v ffmpeg 2>&1 | tee -a /tmp/render.log
 
       - name: Decoder les inputs
         run: |
+          set -o pipefail
           cd render/inputs
           for f in *.jpg.b64; do base64 -d "$f" > "${f%.b64}"; done
           base64 -d musique.wav.b64 > musique.wav
-          ls -la *.jpg musique.wav
+          ls -la *.jpg musique.wav 2>&1 | tee -a /tmp/render.log
 
       - name: Verifier integrite (md5)
         run: |
+          set -o pipefail
           cd render/inputs
           printf '%s\n' \
             "d5eabd273f21337abe0be0210fefc711  planche1.jpg" \
@@ -40,35 +56,39 @@ jobs:
             "0f0292a795fbc36a12ffccb2ebfca869  planche5.jpg" \
             "e46e460c567d517d5946e5e3e704cbac  planche6.jpg" \
             "e4bbe38ccd900da81be74774a8719ee1  musique.wav" > attendus.md5
-          md5sum -c attendus.md5
+          md5sum -c attendus.md5 2>&1 | tee -a /tmp/render.log
 
       - name: Clips Ken Burns (zoompan)
         run: |
+          set -o pipefail
           for i in 1 2 3 4 5 6; do
+            echo "=== clip $i ===" | tee -a /tmp/render.log
             ffmpeg -y -loop 1 -t 0.04 -i render/inputs/planche$i.jpg \
               -filter_complex "scale=2160:3840,zoompan=z='1.02+0.04*on/104':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=105:s=1080x1920:fps=30,format=yuv420p" \
-              -t 3.5 -c:v libx264 -crf 16 -preset veryfast /tmp/clip$i.mp4
+              -t 3.5 -c:v libx264 -crf 16 -preset veryfast /tmp/clip$i.mp4 2>&1 | tail -20 | tee -a /tmp/render.log
           done
 
       - name: Fondus xfade 2 a 2
         run: |
-          ffmpeg -y -i /tmp/clip1.mp4 -i /tmp/clip2.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=3.1" -c:v libx264 -crf 16 -preset veryfast /tmp/x1.mp4
-          ffmpeg -y -i /tmp/x1.mp4 -i /tmp/clip3.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=6.2" -c:v libx264 -crf 16 -preset veryfast /tmp/x2.mp4
-          ffmpeg -y -i /tmp/x2.mp4 -i /tmp/clip4.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=9.3" -c:v libx264 -crf 16 -preset veryfast /tmp/x3.mp4
-          ffmpeg -y -i /tmp/x3.mp4 -i /tmp/clip5.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=12.4" -c:v libx264 -crf 16 -preset veryfast /tmp/x4.mp4
-          ffmpeg -y -i /tmp/x4.mp4 -i /tmp/clip6.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=15.5" -c:v libx264 -crf 16 -preset veryfast /tmp/x5.mp4
+          set -o pipefail
+          ffmpeg -y -i /tmp/clip1.mp4 -i /tmp/clip2.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=3.1" -c:v libx264 -crf 16 -preset veryfast /tmp/x1.mp4 2>&1 | tail -5 | tee -a /tmp/render.log
+          ffmpeg -y -i /tmp/x1.mp4 -i /tmp/clip3.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=6.2" -c:v libx264 -crf 16 -preset veryfast /tmp/x2.mp4 2>&1 | tail -5 | tee -a /tmp/render.log
+          ffmpeg -y -i /tmp/x2.mp4 -i /tmp/clip4.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=9.3" -c:v libx264 -crf 16 -preset veryfast /tmp/x3.mp4 2>&1 | tail -5 | tee -a /tmp/render.log
+          ffmpeg -y -i /tmp/x3.mp4 -i /tmp/clip5.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=12.4" -c:v libx264 -crf 16 -preset veryfast /tmp/x4.mp4 2>&1 | tail -5 | tee -a /tmp/render.log
+          ffmpeg -y -i /tmp/x4.mp4 -i /tmp/clip6.mp4 -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=15.5" -c:v libx264 -crf 16 -preset veryfast /tmp/x5.mp4 2>&1 | tail -5 | tee -a /tmp/render.log
 
       - name: Master final - fondus noir + musique
         run: |
+          set -o pipefail
           mkdir -p render/out
           ffmpeg -y -i /tmp/x5.mp4 -i render/inputs/musique.wav \
             -filter_complex "[0:v]fade=t=in:st=0:d=0.5,fade=t=out:st=18.4:d=0.6[v]" \
             -map "[v]" -map 1:a -af "aresample=44100,afade=t=out:st=18.2:d=0.8" \
             -c:v libx264 -crf 31 -preset slow -pix_fmt yuv420p \
             -c:a aac -b:a 128k -movflags +faststart -t 19.0 \
-            render/out/bd-du-soir-7-12.mp4
-          ls -la render/out/
-          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 render/out/bd-du-soir-7-12.mp4
+            render/out/bd-du-soir-7-12.mp4 2>&1 | tail -8 | tee -a /tmp/render.log
+          ls -la render/out/ | tee -a /tmp/render.log
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 render/out/bd-du-soir-7-12.mp4 2>&1 | tee -a /tmp/render.log
 
       - name: Commit du MP4
         run: |
@@ -78,3 +98,14 @@ jobs:
           git add render/out/bd-du-soir-7-12.mp4 render/out/MP4.md5
           git commit -m "video: bd-du-soir-7-12.mp4 (rendu ffmpeg Actions)"
           git push
+
+      - name: Commit du journal en cas d'echec
+        if: failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p render/out
+          cp /tmp/render.log render/out/ERREUR.log || echo "pas de log" > render/out/ERREUR.log
+          git add render/out/ERREUR.log
+          git commit -m "diag: journal d'echec du rendu"
+          git push || true
