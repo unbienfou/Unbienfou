@@ -1,1 +1,1 @@
-GO 2026-12-08 ~19h50 Paris — rendu BD animee 8/12 (apres validation apercu GIF + canvas par Tony)
+GO V2 2026-12-08 ~20h12 Paris — retours Tony : 6 nouvelles, marque chaque frame, rythme 31 s
