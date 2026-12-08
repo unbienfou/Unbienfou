@@ -1,16 +1,42 @@
 {
-  "date": "2026-12-07T19:41:51.178Z",
-  "edition": "17 h",
-  "fluxTotal": 114,
-  "fluxActifs": 110,
+  "date": "2026-12-08T06:33:19.972Z",
+  "edition": "7 h",
+  "fluxTotal": 105,
+  "fluxActifs": 102,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://www.directvelo.com/feed",
-    "https://news.google.com/rss/search?q=decouverte+medicale+OR+essai+prom",
-    "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
+    "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
+    "https://news.google.com/rss/search?q=decouverte+medicale+OR+essai+prom"
   ],
-  "nouveauxArticles": 9,
+  "nouveauxArticles": 12,
   "articlesTotal": 34,
-  "gatesNiveau1": [],
-  "rubriquesVides": []
+  "gatesNiveau1": [
+    {
+      "titre": "Japon : un robot bat le record du monde en reconstituant un Rubik’s Cube en 0,081 seconde",
+      "raisons": "titre sportif sans discipline nommee"
+    }
+  ],
+  "rubriquesVides": [],
+  "newsletter": {
+    "envoisOk": 32,
+    "envoisTentes": 32,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "une voiture solaire à 5 € de consommation mensuelle inventée par un local",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "cinéma : « Mariage au goût d’orange », le film choral bouleversant de Christophe",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "Handball féminin : record historique pour Danila So Delgado",
+        "commons": "",
+        "page": ""
+      }
+    ]
+  }
 }
