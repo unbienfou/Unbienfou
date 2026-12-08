@@ -1,0 +1,289 @@
+# -*- coding: utf-8 -*-
+# « LA BD DU SOIR ANIMÉE » — version NATIVE 1080x1920 (scale x2 de gen_bdanime.py, validé QA).
+# Rendu frame par frame pour la VOIE A (GitHub Actions ffmpeg). Identique au GIF validé,
+# toutes coordonnées doublées. Cactus officiel bit-exact (cut + mouthless), logo canonique.
+import math, random, os
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+INP = os.environ.get("BD_INPUTS", "/home/user/ubf-bdsoir")
+FNT = os.environ.get("BD_FONTS", "/home/user/skills/presentation-builder/runtime/library/.bundled")
+OUT = os.environ.get("BD_OUT", "/home/user/ubf-bdsoir/frames1080")
+
+W, H = 1080, 1920
+FPS = 12
+N_FRAMES = 150
+CREME = (255, 250, 242); CARD = (255, 253, 249); INK = (28, 25, 23)
+GOLD = (180, 83, 9); CORAIL = (232, 138, 106); VERT = (5, 150, 105)
+HAIR = (214, 204, 192); PECH = (240, 165, 106)
+
+F_TITLE = ImageFont.truetype(FNT + "/Gelasio-BoldItalic-aa87e21b.ttf", 112)
+F_KICK  = ImageFont.truetype(FNT + "/Archivo-Bold-951a0eba.ttf", 40)
+F_BUB   = ImageFont.truetype(FNT + "/Gelasio-Italic-1d8bda4f.ttf", 62)
+F_BUBB  = ImageFont.truetype(FNT + "/Gelasio-BoldItalic-aa87e21b.ttf", 62)
+F_CARD  = ImageFont.truetype(FNT + "/Gelasio-Bold-e0ef3add.ttf", 46)
+F_CHIP  = ImageFont.truetype(FNT + "/Archivo-Bold-951a0eba.ttf", 32)
+
+CAC_CUT = Image.open(INP + "/cactus-cut.png").convert("RGBA")
+CAC_MUT = Image.open(INP + "/cactus-mouthless.png").convert("RGBA")
+LOGO_IM = Image.open(INP + "/logo-240.png").convert("RGBA")
+
+CS = 1.36
+CAC_W, CAC_H = int(410 * CS), int(557 * CS)
+CAC_X, CAC_Y = 40, 1080
+MOUTH = (CAC_X + 230 * CS, CAC_Y + 242 * CS)
+
+def ease_out_cubic(t): return 1 - (1 - t) ** 3
+def ease_out_back(t, s=1.7):
+    t -= 1; return 1 + t * t * ((s + 1) * t + s)
+def ease_out_bounce(t):
+    if t < 1/2.75: return 7.5625 * t * t
+    if t < 2/2.75:
+        t -= 1.5/2.75; return 7.5625 * t * t + 0.75
+    if t < 2.5/2.75:
+        t -= 2.25/2.75; return 7.5625 * t * t + 0.9375
+    t -= 2.625/2.75; return 7.5625 * t * t + 0.984375
+def clamp01(v): return max(0.0, min(1.0, v))
+
+def make_bg():
+    bg = Image.new("RGB", (W, H), CREME)
+    glow = Image.new("L", (W, H), 0)
+    gd = ImageDraw.Draw(glow)
+    gd.ellipse([W/2-520, -440, W/2+520, 440], fill=90)
+    glow = glow.filter(ImageFilter.GaussianBlur(120))
+    warm = Image.new("RGB", (W, H), (255, 243, 222))
+    bg = Image.composite(warm, bg, glow)
+    d = ImageDraw.Draw(bg)
+    d.rectangle([0, 1760, W, H], fill=(247, 236, 218))
+    d.line([(0, 1760), (W, 1760)], fill=HAIR, width=4)
+    vin = Image.new("L", (W, H), 0)
+    vd = ImageDraw.Draw(vin)
+    vd.rectangle([0, 0, W, H], fill=70)
+    vd.ellipse([-140, -140, W+140, H+140], fill=0)
+    vin = vin.filter(ImageFilter.GaussianBlur(100))
+    dark = Image.new("RGB", (W, H), (120, 96, 72))
+    return Image.composite(bg, dark, vin)
+
+BG = make_bg()
+
+def text_a(base, xy, txt, font, fill, anchor="la"):
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    ld.text(xy, txt, font=font, fill=fill, anchor=anchor)
+    return Image.alpha_composite(base, layer)
+
+def wrap(txt, font, maxw):
+    words = txt.split(); lines = []; cur = ""
+    for w_ in words:
+        t = (cur + " " + w_).strip()
+        if font.getlength(t) <= maxw: cur = t
+        else:
+            if cur: lines.append(cur)
+            cur = w_
+    if cur: lines.append(cur)
+    return lines
+
+def check_mark(d, cx, cy, r, col, wdt):
+    d.line([(cx - r, cy), (cx - r*0.2, cy + r*0.7), (cx + r, cy - r*0.7)], fill=col, width=wdt, joint="curve")
+
+def chip(d, x, y, txt, font, fg, bg, padx=24, hgt=68):
+    tw = font.getlength(txt)
+    d.rounded_rectangle([x, y, x + tw + 2*padx, y + hgt], radius=hgt//2, fill=bg)
+    d.text((x + padx, y + hgt/2), txt, font=font, fill=fg, anchor="lm")
+
+def grad_thumb(w_, h_, c1, c2):
+    th = Image.new("RGB", (w_, h_))
+    for yy in range(h_):
+        t = yy / max(1, h_-1)
+        col = tuple(int(c1[i] + (c2[i] - c1[i]) * t) for i in range(3))
+        ImageDraw.Draw(th).line([(0, yy), (w_, yy)], fill=col)
+    mask = Image.new("L", (w_, h_), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, w_-1, h_-1], radius=32, fill=255)
+    return th, mask
+
+def bubble(base, lines, alpha, scale, words_frac, bold_first=False):
+    if alpha <= 0 or scale <= 0: return base
+    lh = 92; pad = 60
+    bw = max(F_BUB.getlength(l) for l in lines) + 2*pad
+    bh = 2*pad + lh * len(lines)
+    x1 = 1016; x0 = x1 - bw; y0 = 216
+    cxp, cyp = (x0+x1)/2, y0 + bh
+    sx0 = cxp - bw*scale/2; sx1 = cxp + bw*scale/2
+    sy0 = cyp - bh*scale; sy1 = cyp
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    a = int(255 * alpha)
+    mx, my = MOUTH
+    tailx = max(sx0 + 60, mx + 80)
+    ld.polygon([(tailx, sy1 - 16), (mx, my), (min(sx1 - 40, tailx + 180), sy1 - 16)], fill=(255, 253, 249, a))
+    ld.rounded_rectangle([sx0, sy0, sx1, sy1], radius=68, fill=(255, 253, 249, a), outline=HAIR + (a,), width=6)
+    total = sum(len(l.split()) for l in lines)
+    shown = int(round(total * words_frac))
+    ytext = sy0 + pad + 16
+    for li, l in enumerate(lines):
+        fnt = F_BUBB if (bold_first and li == 0) else F_BUB
+        nshow = max(0, min(len(l.split()), shown))
+        shown -= nshow
+        if nshow > 0:
+            sub = " ".join(l.split()[:nshow])
+            ld.text(((sx0+sx1)/2, ytext + li*lh), sub, font=fnt, fill=INK + (a,), anchor="mm")
+    return Image.alpha_composite(base, layer)
+
+def news_card(base, xoff, item, alpha=1.0):
+    if alpha <= 0: return base
+    x0, y0, x1, y1 = 610 + xoff, 744, 1030 + xoff, 1472
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    a = int(255 * alpha)
+    ld.rounded_rectangle([x0, y0, x1, y1], radius=44, fill=CARD + (a,), outline=HAIR + (a,), width=6)
+    chip(ld, x0 + 32, y0 + 32, item["chip"], F_CHIP, (255, 253, 249, a), CORAIL + (a,))
+    th, mk = grad_thumb(int(x1 - x0 - 64), 216, item["c1"], item["c2"])
+    thm = Image.new("RGBA", th.size, (0, 0, 0, 0))
+    thm.paste(th, (0, 0), mk)
+    layer.paste(thm, (int(x0 + 32), int(y0 + 124)), thm)
+    lines = wrap(item["title"], F_CARD, (x1 - x0) - 64)[:3]
+    ty = y0 + 380
+    for l in lines:
+        ld.text((x0 + 32, ty), l, font=F_CARD, fill=INK + (a,), anchor="la")
+        ty += 60
+    bx, by = x0 + 32, y1 - 92
+    ld.rounded_rectangle([bx, by, bx + 372, by + 60], radius=30, outline=VERT + (a,), width=4)
+    check_mark(ld, bx + 36, by + 30, 12, VERT + (a,), 6)
+    ld.text((bx + 64, by + 30), "VÉRIFIÉ · 8 DÉC.", font=F_CHIP, fill=VERT + (a,), anchor="lm")
+    return Image.alpha_composite(base, layer)
+
+def cactus(base, talking, bob, mouth=True, alpha=1.0):
+    src = CAC_CUT if mouth else CAC_MUT
+    if talking:
+        src = CAC_CUT if (int(bob / 2) % 4) < 2 else CAC_MUT
+    c = src.resize((CAC_W, CAC_H), Image.LANCZOS)
+    if alpha < 1:
+        c.putalpha(Image.eval(c.split()[3], lambda p: int(p * alpha)))
+    base.paste(c, (int(CAC_X), int(CAC_Y + bob)), c)
+    return base
+
+def confetti(base, parts):
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    for (px, py, dx, dy, col, sz, rot) in parts:
+        if rot % 2 == 0:
+            ld.rectangle([px, py, px + sz*4, py + sz*2], fill=col)
+        else:
+            ld.ellipse([px, py, px + sz*4, py + sz*4], fill=col)
+    return Image.alpha_composite(base, layer)
+
+def stars(base, frame, positions):
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    for i, (sx, sy) in enumerate(positions):
+        a = int(120 + 120 * math.sin(2 * math.pi * (frame + i * 5) / 22))
+        a = max(0, min(255, a))
+        r = 10 + 2 * (a // 60)
+        ld.line([(sx - r, sy), (sx + r, sy)], fill=(255, 245, 220, a), width=4)
+        ld.line([(sx, sy - r), (sx, sy + r)], fill=(255, 245, 220, a), width=4)
+    return Image.alpha_composite(base, layer)
+
+def title_group(base, alpha, logo_scale=1.0, yshift=0):
+    if alpha <= 0: return base
+    a = int(255 * alpha)
+    lg = LOGO_IM.resize((int(176 * logo_scale),) * 2, Image.LANCZOS)
+    base.paste(lg, (int((W - lg.width) / 2), int(128 + yshift)), lg)
+    base = text_a(base, (W/2, 392 + yshift), "MARDI 8 DÉCEMBRE · 19 H", F_KICK, GOLD + (a,), "mm")
+    base = text_a(base, (W/2, 516 + yshift), "LA BD DU SOIR", F_TITLE, INK + (a,), "mm")
+    base = text_a(base, (W/2, 612 + yshift), "avec Gaspard", F_BUB, CORAIL + (a,), "mm")
+    return base
+
+def outro(base, f):
+    base = title_group(base, ease_out_cubic(clamp01((f - 118) / 8)), 1.5, -16)
+    if f >= 124:
+        a = ease_out_cubic(clamp01((f - 124) / 8))
+        base = text_a(base, (W/2, 840), "Toutes les bonnes nouvelles", F_BUB, INK + (int(255*a),), "mm")
+        base = text_a(base, (W/2, 912), "sont sur unbienfou.fr", F_BUB, INK + (int(255*a),), "mm")
+    if f >= 130:
+        a = ease_out_cubic(clamp01((f - 130) / 8))
+        base = text_a(base, (W/2, 1060), "CHAQUE SOIR · 19 H", F_KICK, GOLD + (int(255*a),), "mm")
+    return base
+
+NEWS = [
+    dict(chip="SOLIDARITÉ", title="Un restaurant à prix libre ouvre à Redon",
+         c1=(138, 90, 58), c2=(240, 184, 126),
+         bub=["Bonsoir !", "Trois bonnes nouvelles ce soir."],
+         bub2=["À Redon, le restaurant", "où chacun paie ce qu'il peut !"]),
+    dict(chip="SCIENCE", title="Un marathon en orbite : 42,2 km en 3 h 47",
+         c1=(43, 58, 92), c2=(122, 156, 201),
+         bub2=["Un marathon bouclé", "depuis l'espace. 3 h 47 !"]),
+    dict(chip="ÉCOLOGIE", title="Une voiture solaire à 5 € par mois",
+         c1=(63, 107, 82), c2=(168, 192, 142),
+         bub2=["Cinq euros par mois.", "CINQ ! Le public est en feu !"]),
+]
+STAR_POS = [(660, 700), (1000, 780), (640, 1520), (1010, 1400), (820, 660), (700, 1560)]
+
+rnd = random.Random(42)
+CONF_SEEDS = []
+for s in range(3):
+    parts = []
+    for i in range(16):
+        parts.append((rnd.uniform(600, 1040), rnd.uniform(720, 800),
+                      rnd.uniform(-6, 6), rnd.uniform(4, 14),
+                      rnd.choice([CORAIL, PECH, VERT, GOLD, (255, 213, 74)]),
+                      rnd.uniform(6, 12), rnd.randint(0, 3)))
+    CONF_SEEDS.append(parts)
+CONF_OUT = [(rnd.uniform(0, W), rnd.uniform(-80, 0), rnd.uniform(-2, 2), rnd.uniform(4, 10),
+            rnd.choice([CORAIL, PECH, VERT, GOLD]), rnd.uniform(6, 12), rnd.randint(0, 3)) for _ in range(26)]
+
+def render(f):
+    im = BG.copy().convert("RGBA")
+    bob = 10 * math.sin(2 * math.pi * f / 36)
+    if f < 20:
+        im = title_group(im, ease_out_cubic(clamp01((f - 4) / 8)))
+        t = f / 12
+        yoff = (1 - ease_out_bounce(t)) * 840 if f < 12 else 0
+        im = cactus(im, False, bob - yoff, mouth=True, alpha=1.0 if f >= 8 else clamp01((f - 2) / 6))
+    elif f < 44:
+        if f < 26:
+            im = title_group(im, 1 - (f - 20) / 6)
+        s = f - 20
+        sc = 0.7 + 0.3 * ease_out_back(clamp01(s / 6))
+        wf = clamp01((s - 2) / 16)
+        im = bubble(im, NEWS[0]["bub"], 1.0, sc, wf, bold_first=True)
+        talking = wf > 0 and wf < 1
+        im = cactus(im, talking, bob, mouth=not talking)
+    elif f < 116:
+        idx = (f - 44) // 24
+        s = (f - 44) % 24
+        item = NEWS[idx]
+        xoff = (1 - ease_out_back(clamp01(s / 8))) * 560 if s < 8 else 0
+        im = news_card(im, xoff, item)
+        sc = 0.7 + 0.3 * ease_out_back(clamp01(s / 6)) if s < 6 else 1.0
+        wf = clamp01((s - 2) / 12)
+        im = bubble(im, item["bub2"], 1.0, sc, wf)
+        talking = wf > 0 and wf < 1
+        im = cactus(im, talking, bob, mouth=not talking)
+        if 6 <= s <= 18:
+            parts = []
+            for (px, py, dx, dy, col, sz, rot) in CONF_SEEDS[idx]:
+                tt = s - 6
+                parts.append((px + dx * tt * 2, py + dy * tt * 2 + 1.6 * tt * tt, dx, dy, col, sz, rot + tt))
+            im = confetti(im, parts)
+        if idx == 1:
+            im = stars(im, f, STAR_POS)
+    else:
+        s = f - 116
+        if s < 6:
+            im = news_card(im, ease_out_cubic(s / 6) * 640, NEWS[2])
+        im = outro(im, f)
+        im = cactus(im, False, bob, mouth=True)
+        parts = []
+        for (px, py, dx, dy, col, sz, rot) in CONF_OUT:
+            tt = s
+            parts.append(((px + dx * tt * 3) % W, (py + dy * tt * 3) % 1000 + 120, dx, dy, col, sz, rot + tt))
+        im = confetti(im, parts)
+    return im.convert("RGB")
+
+if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True)
+    for f in range(N_FRAMES):
+        render(f).save(OUT + "/f%03d.png" % f)
+    # QA : frames clés en JPG pour contrôle vision
+    for kf, name in [(0, "k0"), (30, "k30"), (42, "k42"), (58, "k58"), (82, "k82"), (106, "k106"), (140, "k140")]:
+        render(kf).save(OUT + "/qa-" + name + ".jpg", quality=88)
+    print("frames 1080x1920 rendues :", N_FRAMES, "->", OUT)
