@@ -1,20 +1,23 @@
 {
-  "date": "2026-12-08T16:33:05.436Z",
+  "date": "2026-12-08T18:34:17.496Z",
   "edition": "17 h",
-  "fluxTotal": 112,
-  "fluxActifs": 109,
+  "fluxTotal": 109,
+  "fluxActifs": 105,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
+    "https://www.directvelo.com/feed",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 12,
-  "articlesTotal": 37,
+  "nouveauxArticles": 8,
+  "articlesTotal": 32,
   "gatesNiveau1": [
     {
-      "titre": "Force athlétique : le record du monde jeunes décroché par Nolan Durand",
+      "titre": "Force athlétique : Nolan Durand sacré champion d'Europe et détenteur du record du monde je",
       "raisons": "titre sportif sans discipline nommee"
     }
   ],
-  "rubriquesVides": []
+  "rubriquesVides": [
+    "insolite"
+  ]
 }
