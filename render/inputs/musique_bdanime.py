@@ -1,14 +1,16 @@
 # -*- coding: utf-8 -*-
-# Musique originale « La BD du soir » 8/12 — recette maison Karplus-Strong + nappe + cloches
-# (famille musique.py du 7/12, zéro droit). Tempo 112, 12,9 s, cloches synchronisées avec
-# l'animation : cartes à 3,67 s / 5,67 s / 7,67 s, outro à 9,67 s (frames 44/68/92/116 @12fps).
+# Musique originale « La BD du soir » V2 — recette maison Karplus-Strong + nappe + cloches
+# (famille musique.py, zéro droit). Tempo 100 BPM, 13 mesures = 31,2 s pour la V2 (31 s).
+# Cloches synchronisées : bonsoir 5,0 s ; cartes à 5,33 / 9,0 / 12,67 / 16,33 / 20,0 / 23,67 s
+# (frames 60, 64+44i @12 fps) ; final outro 28,3 s.
 import math, wave, struct, os, random
 
 FS = 44100
-BPM = 112.0
+BPM = 100.0
 BEAT = 60.0 / BPM
-BAR = 4 * BEAT          # 2.143 s
-DUR = 6 * BAR + 0.6     # ~13.5 s (coupée à 12,5 s au montage, fondu inclus)
+BAR = 4 * BEAT          # 2.4 s
+N_BARS = 13
+DUR = N_BARS * BAR + 0.8
 N = int(DUR * FS)
 
 def f(n):
@@ -85,13 +87,13 @@ CHORDS = {
     'F': ([note('F2'), note('A2'), note('C3'), note('F3')], [note('F4'), note('C5'), note('F5'), note('A4')]),
 }
 
-# Intro (0 -> bar 1) : nappe C + carillon d'accueil
+# Mesure 0 : intro (nappe C + carillon d'accueil)
 add(pad(CHORDS['C'][0], BAR * 1.05), 0)
 add(bell(f(note('C6')), 2.5), 0.05)
 add(bell(f(note('E6')), 1.6, vol=0.06), 0.55)
 
-# Thème : 4 mesures C / G / Am / F (bars 1-5)
-PROG = ['C', 'G', 'Am', 'F']
+# Mesures 1-11 : theme (bonsoir + 6 cartes + pont vers l'outro)
+PROG = ['C', 'G', 'Am', 'F', 'C', 'G', 'Am', 'F', 'Am', 'F', 'C']
 for bi, ch in enumerate(PROG):
     t0 = (1 + bi) * BAR
     padnotes, arp = CHORDS[ch]
@@ -100,19 +102,20 @@ for bi, ch in enumerate(PROG):
     for k, pi in enumerate(pattern):
         add(karplus(f(arp[pi]), min(0.9, BEAT * 0.95), vol=0.42), t0 + k * BEAT / 2)
 
-# Cloches synchronisées avec l'animation (arrivée des cartes + outro)
-add(bell(f(note('G6')), 1.4, vol=0.08), 3.67)   # carte Redon
-add(bell(f(note('C6')), 1.4, vol=0.08), 5.67)   # carte ISS
-add(bell(f(note('E6')), 1.4, vol=0.08), 7.67)   # carte solaire
-add(bell(f(note('G5')), 1.6, vol=0.07), 9.67)   # outro logo
+# Cloches synchronisees avec l'animation
+add(bell(f(note('G6')), 1.4, vol=0.07), 5.0)    # bulle bonsoir complete
+CARD_T = [5.33, 9.0, 12.67, 16.33, 20.0, 23.67]  # arrivee des 6 cartes
+BELL_NOTES = ['G6', 'C6', 'E6', 'G5', 'C6', 'E6']
+for t, nn in zip(CARD_T, BELL_NOTES):
+    add(bell(f(note(nn)), 1.4, vol=0.08), t)
+add(bell(f(note('C5')), 1.6, vol=0.07), 28.3)    # outro logo
 
-# Outro (bars 5-6) : résolution F -> C + arpège final
-t0 = 5 * BAR
-add(pad(CHORDS['F'][0], BAR * 1.05), t0)
-add(pad(CHORDS['C'][0], BAR * 1.3), t0 + BAR)
+# Mesure 12 : resolution finale
+t0 = 12 * BAR
+add(pad(CHORDS['C'][0], BAR * 1.3), t0)
 for k, nn in enumerate(['C4', 'G4', 'E5', 'C5', 'G4', 'E4', 'C4']):
     add(karplus(f(note(nn)), 1.4, vol=0.34), t0 + k * BEAT)
-add(bell(f(note('C6')), 3.0, vol=0.08), t0 + BAR)
+add(bell(f(note('C6')), 3.0, vol=0.08), t0)
 
 peak = max(abs(s) for s in mix)
 g = 0.88 / peak

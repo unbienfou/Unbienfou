@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
-# « LA BD DU SOIR ANIMÉE » — version NATIVE 1080x1920 (scale x2 de gen_bdanime.py, validé QA).
-# Rendu frame par frame pour la VOIE A (GitHub Actions ffmpeg). Identique au GIF validé,
-# toutes coordonnées doublées. Cactus officiel bit-exact (cut + mouthless), logo canonique.
+# « LA BD DU SOIR ANIMÉE » V2 — NATIF 1080x1920. Règle Tony 08/12 : logo + unbienfou.fr
+# visibles sur CHAQUE frame (badge coin haut-droit + bandeau footer intégrés au fond).
+# V2 : 6 nouvelles sourcées (édition 8/12), rythme ralenti (372 frames @12 fps = 31 s).
+# Cactus officiel bit-exact (cut + mouthless), logo canonique rasterisé. VOIE A.
 import math, random, os
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -11,10 +12,10 @@ OUT = os.environ.get("BD_OUT", "/home/user/ubf-bdsoir/frames1080")
 
 W, H = 1080, 1920
 FPS = 12
-N_FRAMES = 150
+N_FRAMES = 372
 CREME = (255, 250, 242); CARD = (255, 253, 249); INK = (28, 25, 23)
 GOLD = (180, 83, 9); CORAIL = (232, 138, 106); VERT = (5, 150, 105)
-HAIR = (214, 204, 192); PECH = (240, 165, 106)
+HAIR = (214, 204, 192); PECH = (240, 165, 106); CACAO = (107, 74, 53)
 
 F_TITLE = ImageFont.truetype(FNT + "/Gelasio-BoldItalic-aa87e21b.ttf", 112)
 F_KICK  = ImageFont.truetype(FNT + "/Archivo-Bold-951a0eba.ttf", 40)
@@ -22,6 +23,8 @@ F_BUB   = ImageFont.truetype(FNT + "/Gelasio-Italic-1d8bda4f.ttf", 62)
 F_BUBB  = ImageFont.truetype(FNT + "/Gelasio-BoldItalic-aa87e21b.ttf", 62)
 F_CARD  = ImageFont.truetype(FNT + "/Gelasio-Bold-e0ef3add.ttf", 46)
 F_CHIP  = ImageFont.truetype(FNT + "/Archivo-Bold-951a0eba.ttf", 32)
+F_BRAND = ImageFont.truetype(FNT + "/Archivo-Bold-951a0eba.ttf", 26)
+F_FOOT  = ImageFont.truetype(FNT + "/Archivo-Bold-951a0eba.ttf", 22)
 
 CAC_CUT = Image.open(INP + "/cactus-cut.png").convert("RGBA")
 CAC_MUT = Image.open(INP + "/cactus-mouthless.png").convert("RGBA")
@@ -31,6 +34,12 @@ CS = 1.36
 CAC_W, CAC_H = int(410 * CS), int(557 * CS)
 CAC_X, CAC_Y = 40, 1080
 MOUTH = (CAC_X + 230 * CS, CAC_Y + 242 * CS)
+
+# Structure V2 (frames @12 fps) : intro 32, bonsoir 32, 6 cartes x 44, outro 44
+T_INTRO, T_BONJOUR, T_CARD, T_OUTRO = 32, 32, 44, 44
+CARDS_START = T_INTRO + T_BONJOUR            # 64
+CARDS_END = CARDS_START + 6 * T_CARD         # 328
+assert T_INTRO + T_BONJOUR + 6 * T_CARD + T_OUTRO == N_FRAMES
 
 def ease_out_cubic(t): return 1 - (1 - t) ** 3
 def ease_out_back(t, s=1.7):
@@ -55,6 +64,13 @@ def make_bg():
     d = ImageDraw.Draw(bg)
     d.rectangle([0, 1760, W, H], fill=(247, 236, 218))
     d.line([(0, 1760), (W, 1760)], fill=HAIR, width=4)
+    # RÈGLE MARQUE : badge logo + unbienfou.fr sur CHAQUE frame (coin haut-droit)
+    lg = LOGO_IM.resize((84, 84), Image.LANCZOS)
+    bg.paste(lg, (int(960 - 42), 40), lg)
+    tw = F_BRAND.getlength("unbienfou.fr")
+    d.text((960, 152), "unbienfou.fr", font=F_BRAND, fill=CACAO, anchor="mm")
+    # RÈGLE MARQUE : footer unbienfou.fr dans la bande basse
+    d.text((W/2, 1848), "unbienfou.fr · LE MÉDIA POSITIF · SOURCÉ · VÉRIFIÉ", font=F_FOOT, fill=CACAO, anchor="mm")
     vin = Image.new("L", (W, H), 0)
     vd = ImageDraw.Draw(vin)
     vd.rectangle([0, 0, W, H], fill=70)
@@ -104,6 +120,7 @@ def bubble(base, lines, alpha, scale, words_frac, bold_first=False):
     if alpha <= 0 or scale <= 0: return base
     lh = 92; pad = 60
     bw = max(F_BUB.getlength(l) for l in lines) + 2*pad
+    assert bw <= 980, "bulle trop large: " + repr(lines)
     bh = 2*pad + lh * len(lines)
     x1 = 1016; x0 = x1 - bw; y0 = 216
     cxp, cyp = (x0+x1)/2, y0 + bh
@@ -140,7 +157,7 @@ def news_card(base, xoff, item, alpha=1.0):
     thm = Image.new("RGBA", th.size, (0, 0, 0, 0))
     thm.paste(th, (0, 0), mk)
     layer.paste(thm, (int(x0 + 32), int(y0 + 124)), thm)
-    lines = wrap(item["title"], F_CARD, (x1 - x0) - 64)[:3]
+    lines = wrap(item["title"], F_CARD, (x1 - x0) - 64)[:4]
     ty = y0 + 380
     for l in lines:
         ld.text((x0 + 32, ty), l, font=F_CARD, fill=INK + (a,), anchor="la")
@@ -193,20 +210,20 @@ def title_group(base, alpha, logo_scale=1.0, yshift=0):
     return base
 
 def outro(base, f):
-    base = title_group(base, ease_out_cubic(clamp01((f - 118) / 8)), 1.5, -16)
-    if f >= 124:
-        a = ease_out_cubic(clamp01((f - 124) / 8))
+    s = f - CARDS_END  # 0..43
+    base = title_group(base, ease_out_cubic(clamp01((s - 8) / 10)), 1.5, -16)
+    if s >= 20:
+        a = ease_out_cubic(clamp01((s - 20) / 10))
         base = text_a(base, (W/2, 840), "Toutes les bonnes nouvelles", F_BUB, INK + (int(255*a),), "mm")
         base = text_a(base, (W/2, 912), "sont sur unbienfou.fr", F_BUB, INK + (int(255*a),), "mm")
-    if f >= 130:
-        a = ease_out_cubic(clamp01((f - 130) / 8))
+    if s >= 30:
+        a = ease_out_cubic(clamp01((s - 30) / 10))
         base = text_a(base, (W/2, 1060), "CHAQUE SOIR · 19 H", F_KICK, GOLD + (int(255*a),), "mm")
     return base
 
 NEWS = [
     dict(chip="SOLIDARITÉ", title="Un restaurant à prix libre ouvre à Redon",
          c1=(138, 90, 58), c2=(240, 184, 126),
-         bub=["Bonsoir !", "Trois bonnes nouvelles ce soir."],
          bub2=["À Redon, le restaurant", "où chacun paie ce qu'il peut !"]),
     dict(chip="SCIENCE", title="Un marathon en orbite : 42,2 km en 3 h 47",
          c1=(43, 58, 92), c2=(122, 156, 201),
@@ -214,12 +231,21 @@ NEWS = [
     dict(chip="ÉCOLOGIE", title="Une voiture solaire à 5 € par mois",
          c1=(63, 107, 82), c2=(168, 192, 142),
          bub2=["Cinq euros par mois.", "CINQ ! Le public est en feu !"]),
+    dict(chip="BIODIVERSITÉ", title="Le rorqual boréal de retour en mer du Nord",
+         c1=(24, 40, 70), c2=(90, 130, 170),
+         bub2=["Un rorqual boréal", "est de retour en mer du Nord.", "La nature sourit !"]),
+    dict(chip="SOLIDARITÉ", title="Téléthon : un record en Martinique",
+         c1=(180, 83, 9), c2=(245, 200, 140),
+         bub2=["56 000 € de promesses", "de dons en Martinique.", "Un record historique !"]),
+    dict(chip="SPORT", title="Handball : large victoire française à l'Euro",
+         c1=(35, 60, 110), c2=(130, 170, 220),
+         bub2=["La France féminine ouvre", "son Euro en large victoire !"]),
 ]
 STAR_POS = [(660, 700), (1000, 780), (640, 1520), (1010, 1400), (820, 660), (700, 1560)]
 
 rnd = random.Random(42)
 CONF_SEEDS = []
-for s in range(3):
+for s in range(6):
     parts = []
     for i in range(16):
         parts.append((rnd.uniform(600, 1040), rnd.uniform(720, 800),
@@ -233,43 +259,43 @@ CONF_OUT = [(rnd.uniform(0, W), rnd.uniform(-80, 0), rnd.uniform(-2, 2), rnd.uni
 def render(f):
     im = BG.copy().convert("RGBA")
     bob = 10 * math.sin(2 * math.pi * f / 36)
-    if f < 20:
-        im = title_group(im, ease_out_cubic(clamp01((f - 4) / 8)))
-        t = f / 12
-        yoff = (1 - ease_out_bounce(t)) * 840 if f < 12 else 0
+    if f < T_INTRO:
+        im = title_group(im, ease_out_cubic(clamp01((f - 4) / 10)))
+        t = f / 16
+        yoff = (1 - ease_out_bounce(t)) * 840 if f < 16 else 0
         im = cactus(im, False, bob - yoff, mouth=True, alpha=1.0 if f >= 8 else clamp01((f - 2) / 6))
-    elif f < 44:
-        if f < 26:
-            im = title_group(im, 1 - (f - 20) / 6)
-        s = f - 20
-        sc = 0.7 + 0.3 * ease_out_back(clamp01(s / 6))
-        wf = clamp01((s - 2) / 16)
-        im = bubble(im, NEWS[0]["bub"], 1.0, sc, wf, bold_first=True)
+    elif f < CARDS_START:
+        if f < T_INTRO + 10:
+            im = title_group(im, 1 - (f - T_INTRO) / 10)
+        s = f - T_INTRO
+        sc = 0.7 + 0.3 * ease_out_back(clamp01(s / 8))
+        wf = clamp01((s - 8) / 20)
+        im = bubble(im, ["Bonsoir !", "Six bonnes nouvelles ce soir."], 1.0, sc, wf, bold_first=True)
         talking = wf > 0 and wf < 1
         im = cactus(im, talking, bob, mouth=not talking)
-    elif f < 116:
-        idx = (f - 44) // 24
-        s = (f - 44) % 24
+    elif f < CARDS_END:
+        idx = (f - CARDS_START) // T_CARD
+        s = (f - CARDS_START) % T_CARD
         item = NEWS[idx]
-        xoff = (1 - ease_out_back(clamp01(s / 8))) * 560 if s < 8 else 0
+        xoff = (1 - ease_out_back(clamp01(s / 10))) * 560 if s < 10 else 0
         im = news_card(im, xoff, item)
-        sc = 0.7 + 0.3 * ease_out_back(clamp01(s / 6)) if s < 6 else 1.0
-        wf = clamp01((s - 2) / 12)
+        sc = 0.7 + 0.3 * ease_out_back(clamp01((s - 2) / 8)) if s < 10 else 1.0
+        wf = clamp01((s - 8) / 18)
         im = bubble(im, item["bub2"], 1.0, sc, wf)
         talking = wf > 0 and wf < 1
         im = cactus(im, talking, bob, mouth=not talking)
-        if 6 <= s <= 18:
+        if 12 <= s <= 30:
             parts = []
             for (px, py, dx, dy, col, sz, rot) in CONF_SEEDS[idx]:
-                tt = s - 6
+                tt = s - 12
                 parts.append((px + dx * tt * 2, py + dy * tt * 2 + 1.6 * tt * tt, dx, dy, col, sz, rot + tt))
             im = confetti(im, parts)
         if idx == 1:
             im = stars(im, f, STAR_POS)
     else:
-        s = f - 116
-        if s < 6:
-            im = news_card(im, ease_out_cubic(s / 6) * 640, NEWS[2])
+        s = f - CARDS_END
+        if s < 10:
+            im = news_card(im, ease_out_cubic(s / 10) * 640, NEWS[5])
         im = outro(im, f)
         im = cactus(im, False, bob, mouth=True)
         parts = []
@@ -283,7 +309,7 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for f in range(N_FRAMES):
         render(f).save(OUT + "/f%03d.png" % f)
-    # QA : frames clés en JPG pour contrôle vision
-    for kf, name in [(0, "k0"), (30, "k30"), (42, "k42"), (58, "k58"), (82, "k82"), (106, "k106"), (140, "k140")]:
+    for kf, name in [(0, "k0"), (40, "k40-bonsoir"), (110, "k110-redon"), (198, "k198-rorqual"),
+                     (286, "k286-handball"), (360, "k360-outro")]:
         render(kf).save(OUT + "/qa-" + name + ".jpg", quality=88)
-    print("frames 1080x1920 rendues :", N_FRAMES, "->", OUT)
+    print("frames 1080x1920 V2 rendues :", N_FRAMES, "->", OUT)
