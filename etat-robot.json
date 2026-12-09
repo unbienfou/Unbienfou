@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09T18:50:57.747Z",
+  "date": "2026-12-09T21:08:55.406Z",
   "edition": "17 h",
   "fluxTotal": 114,
   "fluxActifs": 112,
@@ -7,11 +7,10 @@
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.cnrs.fr/rss/lesoresdufutur.xml"
   ],
-  "nouveauxArticles": 0,
-  "articlesTotal": 39,
+  "nouveauxArticles": 16,
+  "articlesTotal": 36,
+  "gatesNiveau1": [],
   "rubriquesVides": [
     "insolite"
-  ],
-  "gatesNiveau1": [],
-  "raison": "IA sans article exploitable (264 titres collectes)"
+  ]
 }
