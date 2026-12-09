@@ -1,0 +1,116 @@
+name: Rendu video BD animee 9/12 (V3)
+on:
+  push:
+    branches: [video-bdanimee-9-12]
+    paths: ['render/inputs/GO.txt']
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: video-bdanimee-9-12
+
+      - name: Garde - inputs complets
+        run: |
+          for f in cactus-cut.png cactus-mouthless.png logo-240.png \
+                   Gelasio-BoldItalic-aa87e21b.ttf Gelasio-Italic-1d8bda4f.ttf \
+                   Gelasio-Bold-e0ef3add.ttf Archivo-Bold-951a0eba.ttf; do
+            test -f "render/inputs/$f.b64" || { echo "input manquant: $f.b64"; exit 1; }
+          done
+          test -f render/inputs/gen_bdanime1080.py || { echo "script animation manquant"; exit 1; }
+          test -f render/inputs/musique_bdanime.py || { echo "script musique manquant"; exit 1; }
+          touch /tmp/render.log
+
+      - name: Verifier ffmpeg (diagnostic + install si absent)
+        run: |
+          set -o pipefail
+          {
+            echo "=== ffmpeg check ==="
+            command -v ffmpeg && ffmpeg -version | head -2 || echo "FFMPEG ABSENT, installation..."
+          } 2>&1 | tee -a /tmp/render.log
+          if ! command -v ffmpeg; then
+            sudo apt-get update -qq 2>&1 | tee -a /tmp/render.log
+            sudo apt-get install -y -qq ffmpeg 2>&1 | tee -a /tmp/render.log
+          fi
+          command -v ffmpeg 2>&1 | tee -a /tmp/render.log
+
+      - name: Installer Pillow
+        run: |
+          set -o pipefail
+          python3 --version 2>&1 | tee -a /tmp/render.log
+          pip3 install --quiet --disable-pip-version-check pillow 2>&1 | tail -2 | tee -a /tmp/render.log
+          python3 -c "import PIL; print('Pillow', PIL.__version__)" 2>&1 | tee -a /tmp/render.log
+
+      - name: Decoder les inputs
+        run: |
+          set -o pipefail
+          cd render/inputs
+          for f in *.b64; do base64 -d "$f" > "${f%.b64}"; done
+          ls -la *.png *.ttf 2>&1 | tee -a /tmp/render.log
+
+      - name: Verifier integrite (md5)
+        run: |
+          set -o pipefail
+          cd render/inputs
+          printf '%s\n' \
+            "aef6f6869548a37ed1bc31d3b53cb627  cactus-cut.png" \
+            "af49a64818e720102195765c5fb344c4  cactus-mouthless.png" \
+            "5a0f34b0517872bc494685ef1382db03  logo-240.png" \
+            "19d256bbaac7040890d5eb4a84859da9  Gelasio-BoldItalic-aa87e21b.ttf" \
+            "8e57d0c4a37003f0326dd1b3a601bd00  Gelasio-Italic-1d8bda4f.ttf" \
+            "eeed8d720e73774c193b69e0338ebd65  Gelasio-Bold-e0ef3add.ttf" \
+            "11b04ce3f7b479b1edd12eaee2c161dc  Archivo-Bold-951a0eba.ttf" \
+            "1c52201ca1b83dc6d3bb6366c09b7938  gen_bdanime1080.py" > attendus.md5
+          md5sum -c attendus.md5 2>&1 | tee -a /tmp/render.log
+
+      - name: Rendu des 372 frames 1080x1920 (Pillow natif)
+        run: |
+          set -o pipefail
+          BD_INPUTS=render/inputs BD_FONTS=render/inputs BD_OUT=render/frames \
+            python3 render/inputs/gen_bdanime1080.py 2>&1 | tail -5 | tee -a /tmp/render.log
+          test "$(ls render/frames/f*.png | wc -l)" -eq 372 || { echo "PAS 372 FRAMES"; exit 1; }
+          echo "372 frames OK" | tee -a /tmp/render.log
+
+      - name: Musique originale (synthese maison)
+        run: |
+          set -o pipefail
+          BD_MUSIQUE_OUT=render/inputs/bd-animee-musique.wav \
+            python3 render/inputs/musique_bdanime.py 2>&1 | tee -a /tmp/render.log
+
+      - name: Encodage master H.264 1080x1920
+        run: |
+          set -o pipefail
+          mkdir -p render/out
+          ffmpeg -y -framerate 12 -i render/frames/f%03d.png -i render/inputs/bd-animee-musique.wav \
+            -filter_complex "[0:v]fps=30,format=yuv420p,fade=t=in:st=0:d=0.4:color=0xFFFaf2,fade=t=out:st=30.5:d=0.5:color=0xFFFaf2[v];[1:a]aresample=44100,afade=t=out:st=30.0:d=1.0[a]" \
+            -map "[v]" -map "[a]" \
+            -c:v libx264 -crf 28 -preset slow -c:a aac -b:a 128k \
+            -movflags +faststart -t 31.0 \
+            render/out/bd-animee-9-12.mp4 2>&1 | tail -10 | tee -a /tmp/render.log
+          ls -la render/out/ | tee -a /tmp/render.log
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 render/out/bd-animee-9-12.mp4 2>&1 | tee -a /tmp/render.log
+
+      - name: Commit du MP4
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          md5sum render/out/bd-animee-9-12.mp4 > render/out/MP4.md5
+          git add render/out/bd-animee-9-12.mp4 render/out/MP4.md5
+          git commit -m "video: bd-animee-9-12.mp4 V3 (6 nouvelles, 31 s, marque chaque frame)"
+          git push
+
+      - name: Commit du journal en cas d'echec
+        if: failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p render/out
+          cp /tmp/render.log render/out/ERREUR.log || echo "pas de log" > render/out/ERREUR.log
+          git add render/out/ERREUR.log
+          git commit -m "diag: journal d echec du rendu V3"
+          git push || true
