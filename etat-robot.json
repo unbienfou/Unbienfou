@@ -1,23 +1,43 @@
 {
-  "date": "2026-12-08T18:34:17.496Z",
-  "edition": "17 h",
-  "fluxTotal": 109,
-  "fluxActifs": 105,
+  "date": "2026-12-09T06:35:07.991Z",
+  "edition": "7 h",
+  "fluxTotal": 102,
+  "fluxActifs": 100,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
-    "https://www.directvelo.com/feed",
-    "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
+    "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9"
   ],
-  "nouveauxArticles": 8,
-  "articlesTotal": 32,
+  "nouveauxArticles": 23,
+  "articlesTotal": 39,
   "gatesNiveau1": [
     {
-      "titre": "Force athlétique : Nolan Durand sacré champion d'Europe et détenteur du record du monde je",
+      "titre": "Japon : un robot bat le record du monde en reconstituant un Rubik’s Cube en 0,081 seconde",
       "raisons": "titre sportif sans discipline nommee"
     }
   ],
   "rubriquesVides": [
     "insolite"
-  ]
+  ],
+  "newsletter": {
+    "envoisOk": 32,
+    "envoisTentes": 32,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "Montpellier : la start-up OùSoigner remporte le prix de l’Innovation Territorial",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "Cannes : le réseau d’énergie marine franchit une nouvelle étape",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "En Slovénie, un arboretum se transforme en un spectacle lumineux de Noël",
+        "commons": "",
+        "page": ""
+      }
+    ]
+  }
 }
