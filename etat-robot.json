@@ -1,43 +1,17 @@
 {
-  "date": "2026-12-09T06:35:07.991Z",
-  "edition": "7 h",
-  "fluxTotal": 102,
-  "fluxActifs": 100,
+  "date": "2026-12-09T18:50:57.747Z",
+  "edition": "17 h",
+  "fluxTotal": 114,
+  "fluxActifs": 112,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9"
+    "https://www.cnrs.fr/rss/lesoresdufutur.xml"
   ],
-  "nouveauxArticles": 23,
+  "nouveauxArticles": 0,
   "articlesTotal": 39,
-  "gatesNiveau1": [
-    {
-      "titre": "Japon : un robot bat le record du monde en reconstituant un Rubik’s Cube en 0,081 seconde",
-      "raisons": "titre sportif sans discipline nommee"
-    }
-  ],
   "rubriquesVides": [
     "insolite"
   ],
-  "newsletter": {
-    "envoisOk": 32,
-    "envoisTentes": 32,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Montpellier : la start-up OùSoigner remporte le prix de l’Innovation Territorial",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "Cannes : le réseau d’énergie marine franchit une nouvelle étape",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "En Slovénie, un arboretum se transforme en un spectacle lumineux de Noël",
-        "commons": "",
-        "page": ""
-      }
-    ]
-  }
+  "gatesNiveau1": [],
+  "raison": "IA sans article exploitable (264 titres collectes)"
 }
