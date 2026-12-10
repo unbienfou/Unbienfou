@@ -1,0 +1,23 @@
+Python 3.14.4
+Pillow 13.0.0
+-rw-r--r-- 1 runner runner 192180 Dec 10 07:10 Archivo-Bold-951a0eba.ttf
+-rw-r--r-- 1 runner runner 148380 Dec 10 07:10 Gelasio-Bold-e0ef3add.ttf
+-rw-r--r-- 1 runner runner 160812 Dec 10 07:10 Gelasio-BoldItalic-aa87e21b.ttf
+-rw-r--r-- 1 runner runner 160268 Dec 10 07:10 Gelasio-Italic-1d8bda4f.ttf
+-rw-r--r-- 1 runner runner 342762 Dec 10 07:10 cactus-cut.png
+-rw-r--r-- 1 runner runner 395698 Dec 10 07:10 scene1.jpg
+-rw-r--r-- 1 runner runner 360805 Dec 10 07:10 scene2.jpg
+-rw-r--r-- 1 runner runner 246653 Dec 10 07:10 scene3.jpg
+-rw-r--r-- 1 runner runner 461339 Dec 10 07:10 scene4.jpg
+scene1.jpg: FAILED
+scene2.jpg: OK
+scene3.jpg: OK
+scene4.jpg: OK
+cactus-cut.png: OK
+Gelasio-BoldItalic-aa87e21b.ttf: OK
+Gelasio-Italic-1d8bda4f.ttf: OK
+Gelasio-Bold-e0ef3add.ttf: OK
+Archivo-Bold-951a0eba.ttf: OK
+render_logo.py: OK
+gen_bdmatin.py: OK
+md5sum: WARNING: 1 computed checksum did NOT match
