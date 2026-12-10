@@ -1,17 +1,16 @@
 {
-  "date": "2026-12-10T20:47:12.710Z",
+  "date": "2026-12-10T22:52:06.024Z",
   "edition": "17 h",
-  "fluxTotal": 112,
-  "fluxActifs": 110,
+  "fluxTotal": 113,
+  "fluxActifs": 112,
   "fluxMorts": [
-    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://news.google.com/rss/search?q=d%C3%A9couverte+Europe+OR+solidar"
+    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re"
   ],
-  "nouveauxArticles": 12,
-  "articlesTotal": 38,
+  "nouveauxArticles": 11,
+  "articlesTotal": 34,
   "gatesNiveau1": [
     {
-      "titre": "Force athlétique : Nolan Durand sacré champion d'Europe et record du monde jeunes",
+      "titre": "Force athlétique : Nolan Durand sacré champion d'Europe et nouveau record du monde jeunes",
       "raisons": "titre sportif sans discipline nommee"
     }
   ],
