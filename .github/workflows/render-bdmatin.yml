@@ -88,8 +88,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cd render/out
           md5sum bd-matin-10-12-carre.jpg bd-matin-10-12-tiktok.jpg qa-case*.jpg > JPG.md5
-          git add bd-matin-10-12-carre.jpg bd-matin-10-12-tiktok.jpg qa-case*.jpg JPG.md5
-          git commit -m "planche: bd-matin-10-12 (4 cases, scenes + cactus bit-exact)"
+          cd ../inputs
+          md5sum scene1.jpg scene2.jpg scene3.jpg scene4.jpg cactus-cut.png >> ../out/JPG.md5
+          cd ../out
+          base64 -w 76 bd-matin-10-12-carre.jpg > bd-matin-10-12-carre.jpg.b64
+          base64 -w 76 bd-matin-10-12-tiktok.jpg > bd-matin-10-12-tiktok.jpg.b64
+          git add bd-matin-10-12-carre.jpg bd-matin-10-12-tiktok.jpg qa-case*.jpg JPG.md5 bd-matin-10-12-carre.jpg.b64 bd-matin-10-12-tiktok.jpg.b64
+          git commit -m "planche: bd-matin-10-12 (4 cases, scenes + cactus bit-exact, + b64 pour QA)"
           git push
 
       - name: Commit du journal en cas d'echec
