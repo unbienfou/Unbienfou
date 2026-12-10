@@ -1,1 +1,1 @@
-GO v3 planche BD matin du jeudi 10 decembre 2026 (diagnostic md5, rendu autorise).
+GO v4 planche BD matin du jeudi 10 decembre 2026 (b64 QA + md5 runner).
