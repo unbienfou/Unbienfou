@@ -1,1 +1,1 @@
-GO v2 planche BD matin du jeudi 10 decembre 2026 (scene1 reparee, md5 verifie).
+GO v3 planche BD matin du jeudi 10 decembre 2026 (diagnostic md5, rendu autorise).
