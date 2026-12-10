@@ -1,1 +1,1 @@
-GO planche BD matin du jeudi 10 decembre 2026 (4 cases, scenes + cactus bit-exact).
+GO v2 planche BD matin du jeudi 10 decembre 2026 (scene1 reparee, md5 verifie).
