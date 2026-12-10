@@ -1,16 +1,38 @@
 {
-  "date": "2026-12-09T21:08:55.406Z",
-  "edition": "17 h",
-  "fluxTotal": 114,
-  "fluxActifs": 112,
+  "date": "2026-12-10T06:33:35.877Z",
+  "edition": "7 h",
+  "fluxTotal": 103,
+  "fluxActifs": 101,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.cnrs.fr/rss/lesoresdufutur.xml"
   ],
-  "nouveauxArticles": 16,
-  "articlesTotal": 36,
+  "nouveauxArticles": 11,
+  "articlesTotal": 40,
   "gatesNiveau1": [],
   "rubriquesVides": [
     "insolite"
-  ]
+  ],
+  "newsletter": {
+    "envoisOk": 32,
+    "envoisTentes": 32,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "musique : Orelsan à l’Accor Arena, un concert qui marque les esprits",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "Cyclisme : un duel intense entre le Madinina Bikers et le VCD en Martinique",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "Sauvetage en mer : 95 personnes secourues en Méditerranée",
+        "commons": "",
+        "page": ""
+      }
+    ]
+  }
 }

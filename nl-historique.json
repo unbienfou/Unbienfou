@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1796279627252,
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNnZ5TkdfZnVvNEN2QVhmTzBWd1g0bV9JQ2pLRUpwc3dCZ29TVl80bkhyVmdXbWhoTE9VN0poOHlKRFlwMUJLejBxX1JFYWE1NG52eG9wYXpkNmhNbWtSem0xVVhqRDY2WEJKYXRHeGw3RVRVazJmLWZpQ1hkMnlLZnFtZGp0VUtLSlFHTlE2V0J4OGgwRGlSU3UwNXVwMlpwU2lTN3NQLXZBYXdwME13cmpMSl91eDd3SkQ1Rm5DaGoxMFRwYjhCcF9PQi1SZw?oc=5",
-    "texte": "la région se classe 3e en production de richesse La Nouvelle-Aquitaine confirme sa place parmi les régions les plus dynamiques de France. Avec une croissance soutenue, elle devance plusieurs autres territoires."
-  },
-  {
-    "ts": 1796279627252,
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQclNVYy1UYzhoeUZVMjJiZWd5VGpIa1JVZVlUS0UwZF9YM0VHanZUbHJEUnhHR2NEMXdYck9zT3M4Ul9zTnJBU0ZBNWdGcVl1UVZwdG02M3k2dlI1djVaaGFDQVFIcS1sYk1OMDZ0RGhId2lyQ0lncFRIcWt6OVF5S3BuYmNkdnJ5MktQMGlEeUJaWGVEc0hYRm01RU4teU12anc?oc=5",
-    "texte": "Provence-Alpes-Côte d'Azur : les vélos en libre-service de retour à Marseille Après une longue interruption, le service de vélos en libre-service a été relancé dans la ville de Marseille. Une solution écologique pour les déplacements urbains."
-  },
-  {
-    "ts": 1796279627252,
-    "url": "https://sante.lefigaro.fr/medecine/des-mini-cerveaux-sur-puce-pour-predire-l-efficacite-des-medicaments-en-psychiatrie-20261201",
-    "texte": "santé : des mini-cerveaux sur puce pour prédire l’efficacité des médicaments Des chercheurs utilisent des mini-cerveaux sur puce pour tester l’efficacité des médicaments en psychiatrie. Une avancée prometteuse pour la médecine."
-  },
-  {
     "ts": 1796366053359,
     "url": "https://www.rfi.fr/fr/france/20261204-paris-restitue-%C3%A0-la-guyane-six-d%C3%A9pouilles-d-am%C3%A9rindiens-gard%C3%A9es-au-mus%C3%A9e-de-l-homme",
     "texte": "Île-de-France : Paris restitue six dépouilles d’Amérindiens conservées au Musée de l’Homme Une cérémonie symbolique a permis le retour de six dépouilles vers la Guyane, mettant fin à un siècle de conservation controversée. Ces restes humains, issus de communautés kali’na et arawak, sont désormais entre les mains de leurs descendants."
@@ -103,5 +88,20 @@
     "ts": 1796798126005,
     "url": "https://fr.euronews.com/video/2026/12/08/larboretum-de-volcji-potok-en-slovenie-scintille-avec-32-installations-de-noel",
     "texte": "En Slovénie, un arboretum se transforme en un spectacle lumineux de Noël L’arboretum de Volčji Potok offre désormais un écrin féerique grâce à 32 installations lumineuses. Une initiative qui attire les visiteurs en quête de magie hivernale."
+  },
+  {
+    "ts": 1796884455119,
+    "url": "https://www.huffingtonpost.fr/culture/article/orelsan-a-l-accor-arena-on-a-assiste-au-premier-des-15-concerts-du-rappeur-et-c-etait-impressionnant_372000.html",
+    "texte": "musique : Orelsan à l’Accor Arena, un concert qui marque les esprits Orelsan a donné le premier de ses quinze concerts à l’Accor Arena. Le rappeur a livré une performance impressionnante, saluée par la critique et le public. Une soirée mémorable pour ses fans."
+  },
+  {
+    "ts": 1796884455119,
+    "url": "https://la1ere.franceinfo.fr/martinique/cyclisme-en-martinique-le-madinina-bikers-et-le-vcd-s-arment-pour-un-duel-au-sommet-1765847.html",
+    "texte": "Cyclisme : un duel intense entre le Madinina Bikers et le VCD en Martinique Une rencontre sportive qui promet d'être spectaculaire. Deux équipes locales s'affrontent dans une compétition cycliste intense."
+  },
+  {
+    "ts": 1796884455119,
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM05SRXNKUHN5Z2Fad09UcEMtSjFWYWhZREVuTEVPOHc0aDhtUWRoZVVhNkp1WF9mUF9vTjdBd0wtenFPbUZzY3k5cmJlVWlFY1V5WUtPbENCNkZQMU1yQ0F1NGZxRURQcFh0aU5uamFvY1M3YmZpSTNlMnVKNzdCc01wUzN0cFpCc1FXWmIzRk9JSEJOdE51WmRkTWRIc2lKcVA3SA?oc=5",
+    "texte": "Sauvetage en mer : 95 personnes secourues en Méditerranée Une opération de sauvetage a permis de porter assistance à 95 migrants en situation de détresse. Les autorités maritimes saluent la réactivité des équipes engagées."
   }
 ]
