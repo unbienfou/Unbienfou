@@ -1,20 +1,46 @@
 {
-  "date": "2026-12-10T22:52:06.024Z",
-  "edition": "17 h",
-  "fluxTotal": 113,
-  "fluxActifs": 112,
+  "date": "2026-12-11T06:33:26.396Z",
+  "edition": "7 h",
+  "fluxTotal": 100,
+  "fluxActifs": 99,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re"
   ],
-  "nouveauxArticles": 11,
-  "articlesTotal": 34,
+  "nouveauxArticles": 12,
+  "articlesTotal": 33,
   "gatesNiveau1": [
     {
-      "titre": "Force athlétique : Nolan Durand sacré champion d'Europe et nouveau record du monde jeunes",
+      "titre": "littérature : l’Ouzbek Javokhir Sindarov devient le 19e champion du monde d’échecs",
+      "raisons": "titre sportif sans discipline nommee"
+    },
+    {
+      "titre": "Athlétisme — Luke Lammie vise de nouveaux sommets",
       "raisons": "titre sportif sans discipline nommee"
     }
   ],
   "rubriquesVides": [
-    "insolite"
-  ]
+    "solidarite"
+  ],
+  "newsletter": {
+    "envoisOk": 32,
+    "envoisTentes": 32,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "insolite : Lionel Messi joue au quidditch avec un jeune sorcier dans une pub Har",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "mobilité : un fauteuil roulant imaginé avec BMW peut monter les escaliers et rou",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "Outre-mer : Maurice Ng Kon Tia, hommage à une figure du commerce guyanais",
+        "commons": "",
+        "page": ""
+      }
+    ]
+  }
 }
