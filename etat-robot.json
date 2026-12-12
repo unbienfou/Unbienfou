@@ -1,46 +1,16 @@
 {
-  "date": "2026-12-12T06:33:34.151Z",
-  "edition": "7 h",
-  "fluxTotal": 108,
-  "fluxActifs": 108,
-  "fluxMorts": [],
-  "nouveauxArticles": 13,
-  "articlesTotal": 35,
-  "gatesNiveau1": [
-    {
-      "titre": "Écaillage : Marcel bat le record du monde avec 2064 huîtres ouvertes en une heure",
-      "raisons": "titre sportif sans discipline nommee"
-    }
+  "date": "2026-12-12T20:38:44.457Z",
+  "edition": "17 h",
+  "fluxTotal": 129,
+  "fluxActifs": 126,
+  "fluxMorts": [
+    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
+    "https://www.fftri.com/actualite/feed/",
+    "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "rubriquesVides": [
-    "culture"
-  ],
-  "newsletter": {
-    "envoisOk": 32,
-    "envoisTentes": 32,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Un concours qui célèbre la diversité et l’audace : le défi Miss Cagole Nomade",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "écologie : des camions-poubelles à Taipei jouent Für Elise pour réduire les déch",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "énergie : des cellules photovoltaïques utilisent une couche de silicium ultramin",
-        "commons": "",
-        "page": ""
-      }
-    ]
-  },
-  "photosArticles": 0,
-  "photosModeManuel": {
-    "date": "2026-12-12T19:40:53.153Z",
-    "ajoutees": 0,
-    "verifsIA": 30
-  }
+  "nouveauxArticles": 11,
+  "articlesTotal": 38,
+  "photosArticles": 3,
+  "gatesNiveau1": [],
+  "rubriquesVides": []
 }
