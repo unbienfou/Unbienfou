@@ -324,6 +324,106 @@ jobs:
           }
           }
           // === NEWSLETTER (fonction partagee) : envoyee a l edition de 7h, meme sans nouvel article ===
+          // === v12.38 (GO Tony 12/12) : PHOTO LIBRE DE DROITS PAR ARTICLE POUR LES CARTES DU SITE ===
+          // Cascade cote site : photo verifiee ici -> illustration de rubrique (CAT_IMAGES) -> cactus.
+          // Differences avec la newsletter (v12.27) : seuil IA 7/10 (au lieu de 8), budget global
+          // 30 verifications IA par run, et AUCUNE exclusion persistante — un fichier refuse aujourd hui
+          // peut repasser plus tard (evite l asphyxie constatee sur nl-photos-exclues.json, 137 bannis a vie).
+          // Sources : Wikimedia Commons puis Openverse (CC uniquement), credit obligatoire sur la carte.
+          async function chercherPhotoCarte(a, budget){
+          try {
+              const titreOrigine = String(a.title || '');
+              const lieuDetect = regionDetected(a) || '';
+              const clean = titreOrigine.replace(/[^\p{L}\p{N}\s'-]/gu, ' ');
+              const STOP = /^(avec|dans|pour|après|vers|depuis|grâce|face|encore|toujours|leurs|leur|cette|ceux|celui|comme|mais|plus|moins|fait|font|entre|aussi|alors|très|bien|bonne|nouvelle|nouvel|récupère|récupèrent|récolte|récoltent|réduit|réduisent|attire|attirent|célèbre|célèbrent|propose|proposent|offre|offrent|ouvre|rouvre|lance|annoncent|annonce|obtient|obtiennent|signe|battent|bat|dépasse|recueille|recueillent|collecte|collectent|égale|franchit|franchissent|atteint|remporte|gagne|sauvent|sauve|accueille|accueillent|reçoit|reçoivent|devient|élisent|élit|prime|première|premier|fois|dernière|dernier)$/i;
+              const motsBruts = clean.split(/\s+/).filter(m => m.length > 3 && !STOP.test(m));
+              const posDeuxPoints = titreOrigine.indexOf(':');
+              const avantDeuxPoints = posDeuxPoints >= 0 ? titreOrigine.slice(0, posDeuxPoints).toLowerCase() : '';
+              const estFort = (m) => {
+                if (/[a-zà-ÿ]/.test(m) && /[A-ZÀ-Þ]/.test(m.slice(1))) return true;
+                if (m.length > 1 && m === m.toUpperCase() && /[A-ZÀ-Þ]{2,}/.test(m)) return true;
+                if (posDeuxPoints >= 0 && avantDeuxPoints.includes(m.toLowerCase())) return true;
+                return false;
+              };
+              const forts = motsBruts.filter(m => estFort(m));
+              const caps = motsBruts.filter((m, i) => i > 0 && /^[A-ZÀ-Þ]/.test(m) && !forts.includes(m));
+              const autres = motsBruts.filter(m => !forts.includes(m) && !caps.includes(m));
+              const noyau = [...new Set([...forts, ...caps])];
+              const requetes = [];
+              if (noyau.length){
+                requetes.push(noyau.slice(0, 4).join(' '));
+                if (autres.length) requetes.push(noyau.slice(0, 2).join(' ') + ' ' + autres.slice(0, 2).join(' '));
+              }
+              requetes.push(motsBruts.slice(0, 4).join(' '));
+              requetes.push(motsBruts.slice(0, 2).join(' '));
+              const reqBase = [...new Set(requetes)].filter(q => q.length > 3);
+              const reqLieu = lieuDetect ? [String(lieuDetect + ' ' + (noyau.slice(0, 2).join(' ') || motsBruts.slice(0, 2).join(' '))).trim()].filter(q => q.length > lieuDetect.length + 4) : [];
+              const requetesFinales = [...new Set([...reqLieu, ...reqBase])].slice(0, 4);
+              const RE_NON_PHOTO_CARTE = /kit body|kit[_ -]|\bkit\b|logo|icon|icone|blason|coat of arms|crest|\bflag\b|\bmap\b|diagram|chart|graph|signature|seal|stub|placeholder/i;
+              const dejaVus = new Set();
+              for (const source of ['commons', 'openverse']){
+                if (budget.n >= budget.max) return null;
+                for (const q of requetesFinales){
+                  if (budget.n >= budget.max) return null;
+                  let candidats = [];
+                  try {
+                    if (source === 'commons'){
+                      const api = 'https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch='
+                        + encodeURIComponent(q) + '&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=300&format=json';
+                      const r = await fetch(api, { headers: { 'User-Agent': 'Unbienfou-site/1.0 (https://www.unbienfou.fr)' } });
+                      if (!r.ok) continue;
+                      const d = await r.json();
+                      candidats = Object.values((d.query || {}).pages || {}).map(p => {
+                        const ii = (p.imageinfo || [])[0]; if (!ii) return null;
+                        const md = ii.extmetadata || {};
+                        return { titre: String(p.title || ''), url: String((ii.thumburl || ii.url)).split('?')[0],
+                          lic: String(md.LicenseShortName ? md.LicenseShortName.value : ''),
+                          page: 'https://commons.wikimedia.org/wiki/' + encodeURIComponent(String(p.title || '').replace(/ /g, '_')),
+                          art: String(md.Artist ? md.Artist.value : '').replace(/<[^>]+>/g, '').trim().slice(0, 60) || 'Auteur inconnu' };
+                      }).filter(Boolean);
+                    } else {
+                      const r = await fetch('https://api.openverse.org/v1/images/?q=' + encodeURIComponent(q) + '&license_type=all-cc&page_size=8', { headers: { 'User-Agent': 'Unbienfou-site/1.0 (https://www.unbienfou.fr)' } });
+                      if (!r.ok){ if (r.status === 429 || r.status === 401 || r.status === 403){ console.log('CARTES PHOTOS : Openverse indisponible (HTTP ' + r.status + '), source ignoree pour ce run.'); } continue; }
+                      const d = await r.json();
+                      candidats = (d.results || []).map(x => {
+                        const u = String(x.url || '').split('?')[0];
+                        return /\.(jpe?g|png)$/i.test(u) ? { titre: 'Openverse: ' + String(x.title || ''), url: u,
+                          lic: 'CC ' + String(x.license || '').toUpperCase() + (x.license_version ? ' ' + x.license_version : ''),
+                          page: String(x.foreign_landing_url || ''), art: String(x.creator || 'Auteur inconnu').slice(0, 60) } : null;
+                      }).filter(Boolean);
+                    }
+                  } catch (eSrc) { continue; }
+                  for (const p of candidats){
+                    if (budget.n >= budget.max) return null;
+                    if (!/^(CC|Public domain|No restrictions|PD)/i.test(p.lic)) continue;
+                    if (!/\.(jpe?g|png)$/i.test(p.url)) continue;
+                    if (RE_NON_PHOTO_CARTE.test(String(p.titre || '') + ' ' + p.url)) continue;
+                    if (dejaVus.has(p.url)) continue;
+                    dejaVus.add(p.url);
+                    const titreFichier = String(p.titre || '').toLowerCase();
+                    const matches = motsBruts.filter(m => titreFichier.includes(m.toLowerCase().replace(/s$/, '')) || titreFichier.includes(m.toLowerCase()));
+                    if (matches.length < 2) continue;
+                    if (lieuDetect && matches.length > 0 && matches.every(m => String(lieuDetect).toLowerCase().includes(m.toLowerCase().replace(/s$/, '')))) continue;
+                    if (typeof mistral === 'function'){
+                      budget.n++;
+                      try {
+                        const verdict = await mistral('Tu es le controle qualite photo d un media de bonnes nouvelles. Article : « ' + titreOrigine.slice(0, 200) + ' » (rubrique ' + String(a.cat || '') + ', lieu detecte : ' + (lieuDetect || 'non identifie') + '). Photo candidate de source libre de droits : « ' + String(p.titre || '') + ' ». (1) VRAIE photographie (pas un schema, un logo ni une carte) ? (2) Correspond-elle au sujet de l article — la personne, le lieu ou l objet du texte ? Une photo d un autre lieu ou d un autre objet que celui nomme dans l article est APPROXIMATIVE : ok false. (3) Presentable a des lecteurs (pas d image crue) ? Reponds en JSON : {"ok": true|false, "score": entier de 0 a 10, "raison": "..."');
+                        const scoreIA = Number(verdict && verdict.score);
+                        if (verdict && (verdict.ok === false || !(scoreIA >= 7))){
+                          console.log('CARTE IA : ' + String(p.titre || '').slice(0, 50) + ' refusee (score ' + (isNaN(scoreIA) ? '?' : scoreIA) + '/10) — sous le seuil 7/10 v12.38.');
+                          continue;
+                        }
+                      } catch (eIA){ continue; }
+                    }
+                    console.log('CARTE PHOTO : « ' + titreOrigine.slice(0, 45) + ' » -> ' + p.url.slice(0, 80) + ' (' + p.lic + ')');
+                    return { url: p.url, credit: p.art, licence: p.lic, page: p.page };
+                  }
+                }
+              }
+          } catch (e) { console.log('Photo carte skip : ' + e.message); }
+          return null;
+          }
+
           // === VIGNETTES NEWSLETTER (v12.27) : vraie photo libre de droits par article via Wikimedia Commons,
           // avec verification IA automatique de la correspondance article/photo (regle credibilite Tony 16/11).
           async function chercherPhotoCommons(a){
@@ -1185,6 +1285,23 @@ jobs:
           tous = gN1.gardes;
           if (tous.length < nbTousAvantGates){ console.log('GATES NIVEAU 1 : ' + (nbTousAvantGates - tous.length) + ' article(s) ecarte(s) ou repris. Rejets : ' + gN1.rejets.map(r => r.titre.slice(0, 45) + ' (' + r.raisons + ')').join(' | ').slice(0, 600)); }
           if (tous.length < 16){ console.log('GATES NIVEAU 1 : ATTENTION, il ne reste que ' + tous.length + ' articles — verifier le garde-fou site non vide.'); }
+          // === v12.38 (GO Tony 12/12) : PHOTO LIBRE DE DROITS PAR ARTICLE — attachement avant ecriture du site ===
+          // Un article deja pourvu (ancien avec photo valide) est conserve ; budget IA global 30 verifs/run ;
+          // la cascade finale (illustration de rubrique puis cactus) est geree cote site par cardHTML.
+          const budgetIACartes = { n: 0, max: 30 };
+          const RE_URL_PHOTO_CARTE = /^https:\/\/.+\.(jpe?g|png)$/i;
+          for (const a of tous){
+            if (a.photo && RE_URL_PHOTO_CARTE.test(String(a.photo))) continue; // ancien deja pourvu
+            if (budgetIACartes.n >= budgetIACartes.max){ console.log('CARTES PHOTOS : budget IA epuise (' + budgetIACartes.max + ' verifications), les articles restants gardent leur illustration de rubrique.'); break; }
+            try {
+              const phC = await chercherPhotoCarte(a, budgetIACartes);
+              if (phC && RE_URL_PHOTO_CARTE.test(phC.url)){
+                a.photo = phC.url; a.photoCredit = phC.credit; a.photoLicence = phC.licence; a.photoPage = phC.page;
+              }
+            } catch (ePC) { console.log('Photo carte impossible pour « ' + String(a.title || '').slice(0, 40) + ' » : ' + ePC.message); }
+          }
+          console.log('CARTES PHOTOS : ' + tous.filter(a => a.photo).length + ' article(s) sur ' + tous.length + ' avec une vraie photo libre de droits.');
+
           const entries = tous.slice(0, 40).map((a, i) => {
           const cat = CATS.includes(a.cat) ? a.cat : 'france';
           const obj = {
@@ -1199,6 +1316,7 @@ jobs:
           date: a.date || dateFr, // v12.20 CHRONOLOGIE : date d ARRIVEE sur le site (dateFr seulement pour un nouvel article ; un ancien CONSERVE sa date stockee — sinon la purge 7 jours serait cassee et toutes les cartes afficheraient la date du jour)
           readTime: a.readTime || '3 min'
           };
+          if (a.photo){ obj.photo = a.photo; obj.photoCredit = String(a.photoCredit || '').slice(0, 60); obj.photoLicence = String(a.photoLicence || '').slice(0, 40); obj.photoPage = a.photoPage || ''; } // v12.38 : licence CC = credit obligatoire
           if (i === 0) obj.hero = true;
           return '  ' + JSON.stringify(obj) + ',';
           }).join('\n');
@@ -1224,7 +1342,7 @@ jobs:
           console.log('Couverture complete : les ' + CATS.length + ' rubriques ont au moins un article.');
           }
           // === RAPPORT D'ETAT pour la veille (lu par l'etape suivante du workflow) ===
-          fs.writeFileSync('etat-robot.json', JSON.stringify({ date: new Date().toISOString(), edition: edition, fluxTotal: feedHealth.length, fluxActifs: vivants.length, fluxMorts: morts, nouveauxArticles: nouveaux.length, articlesTotal: tous.length, gatesNiveau1: GATES_RAPPORT, rubriquesVides: manquantes }, null, 2));
+          fs.writeFileSync('etat-robot.json', JSON.stringify({ date: new Date().toISOString(), edition: edition, fluxTotal: feedHealth.length, fluxActifs: vivants.length, fluxMorts: morts, nouveauxArticles: nouveaux.length, articlesTotal: tous.length, photosArticles: tous.filter(a => a.photo).length, gatesNiveau1: GATES_RAPPORT, rubriquesVides: manquantes }, null, 2));
           console.log('Rapport etat-robot.json ecrit.');
 
           // === NEWSLETTER : envoi du meilleur de l edition a 7h ===
