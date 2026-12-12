@@ -714,7 +714,8 @@
   .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
   @media (max-width:900px){ .grid { grid-template-columns:repeat(2,1fr); } }
   @media (max-width:600px){ .grid { grid-template-columns:1fr; } }
-  .cat-thumb { margin:-24px -24px 16px -24px; height:110px; overflow:hidden; border-radius:6px 6px 0 0; }
+  .cat-thumb { position:relative; margin:-24px -24px 16px -24px; height:110px; overflow:hidden; border-radius:6px 6px 0 0; }
+  .thumb-credit { position:absolute; bottom:0; left:0; right:0; padding:10px 8px 3px; font-size:9px; line-height:1.2; color:#fff; background:linear-gradient(transparent, rgba(0,0,0,.55)); }
   .cat-thumb img { width:100%; height:110px; object-fit:cover; display:block; }
   .card { background:var(--card); border:1px solid var(--hair); border-radius:6px; padding:24px; cursor:pointer; display:flex; flex-direction:column; gap:12px; box-shadow:var(--shadow); transition:transform .15s, border-color .15s, box-shadow .15s; }
   .card:hover { transform:translateY(-3px); border-color:var(--gold); box-shadow:0 16px 34px rgba(28,25,23,.09); }
@@ -1343,7 +1344,9 @@ var CAT_IMAGES = {
 function cardHTML(a) {
   var c = catOf(a);
   return '<div class="card" onclick="openA(' + a.id + ')">' +
-    '<div class="cat-thumb"><img src="' + (CAT_IMAGES[c.id] || "") + '" alt=""></div>' +
+    '<div class="cat-thumb"><img src="' + (a.photo || CAT_IMAGES[c.id] || 'https://www.unbienfou.fr/static/newsletter/cactus.png') + '" alt="" loading="lazy">' +
+    (a.photo ? '<div class="thumb-credit">Photo : ' + esc(a.photoCredit || 'Wikimedia Commons') + '</div>' : '') +
+    '</div>' +
     '<span class="cat-chip" style="background:' + c.color + '14; color:' + c.color + '">' + esc(c.name) + "</span>" +
     "<h3>" + esc(a.title) + "</h3>" +
     '<div class="excerpt">' + esc(a.excerpt) + "</div>" +
