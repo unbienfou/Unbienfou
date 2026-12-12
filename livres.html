@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Des livres qui font du bien — Un bien fou</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Crect width='240' height='240' rx='70' fill='%23f4b37e'/%3E%3Crect x='106' y='56' width='24' height='102' rx='12' fill='%23527055'/%3E%3Cpath d='M 130 106 q 28 -2 28 -26 q 0 -10 10 -10 q 9 0 9 10 q 0 40 -47 40 z' fill='%23527055'/%3E%3C/svg%3E">
+<meta name="description" content="Des livres qui font du bien : un livre positif par semaine, choisi par la rédaction d'Un bien fou. Romans feel-good, essais, nature, jeunesse.">
+<link rel="canonical" href="https://www.unbienfou.fr/livres.html">
+<style>
+  :root {
+    --paper:#faf8f3; --card:#fffdf9; --ink:#1c1917; --soft:#44403c; --muted:#8a8177;
+    --gold:#b45309; --gold-bg:#d97706; --gold-soft:#f7ead2; --emerald:#059669;
+    --hair:#e9e2d4; --hair2:#d6ccc0;
+    --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    --shadow:0 1px 2px rgba(28,25,23,.04),0 10px 30px rgba(28,25,23,.05);
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:var(--sans); background:var(--paper); color:var(--ink); min-height:100vh; }
+  a { color:var(--gold); }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+
+  .masthead { border-bottom:1px solid var(--hair2); padding:22px 0; text-align:center; }
+  .mh-top { font-size:.66rem; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin-bottom:12px; }
+  .mh-brand { display:inline-flex; align-items:center; gap:12px; cursor:pointer; }
+  .mh-brand svg { width:44px; height:44px; }
+  .mh-title { font-family:var(--serif); font-weight:800; font-size:1.7rem; letter-spacing:.01em; color:var(--ink); }
+  .crumbs { font-size:.66rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); text-align:center; margin:26px 0 6px; }
+  .crumbs a { color:var(--muted); text-decoration:none; }
+  .crumbs a:hover { color:var(--gold); }
+
+  .phead { text-align:center; max-width:600px; margin:0 auto 20px; }
+  .phead h1 { font-family:var(--serif); font-weight:800; font-size:2.1rem; line-height:1.15; }
+  .phead h1 em { color:var(--gold); font-style:italic; }
+  .phead p { font-family:var(--serif); font-style:italic; font-size:1rem; line-height:1.6; color:var(--soft); margin-top:10px; }
+
+  .tags { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:22px 0 36px; }
+  .tag { font-size:.62rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; padding:7px 14px; border-radius:999px; border:1px solid var(--hair2); color:var(--muted); background:var(--card); }
+  .tag.on { background:var(--ink); border-color:var(--ink); color:var(--paper); }
+
+  .fiche { background:var(--card); border:1px solid var(--hair); border-left:3px solid var(--gold-bg); border-radius:8px; padding:30px; box-shadow:var(--shadow); }
+  .f-k { font-size:.64rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; }
+  .f-main { display:flex; gap:26px; }
+  @media (max-width:640px){ .f-main { flex-direction:column; } }
+  .cover { flex:none; width:150px; border-radius:4px 8px 8px 4px; overflow:hidden; border:1px solid var(--hair2); }
+  .cover svg { display:block; width:100%; height:auto; }
+  .f-title { font-family:var(--serif); font-weight:800; font-size:1.55rem; line-height:1.2; margin-bottom:6px; }
+  .f-by { font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:16px; }
+  .f-pitch { font-family:var(--serif); font-style:italic; font-size:1.02rem; line-height:1.6; color:var(--soft); margin-bottom:18px; }
+  .f-why { list-style:none; display:flex; flex-direction:column; gap:10px; margin-bottom:20px; }
+  .f-why li { display:flex; gap:10px; font-size:.9rem; line-height:1.6; color:var(--soft); }
+  .f-why li b { color:var(--gold-bg); flex:none; }
+  .f-tags { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:20px; }
+  .f-tag { font-size:.56rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; background:var(--gold-soft); color:var(--gold); padding:4px 10px; border-radius:999px; }
+  .f-buy { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .f-btn { display:inline-block; background:var(--ink); color:var(--paper); font-size:.74rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; padding:12px 22px; border-radius:3px; text-decoration:none; }
+  .f-btn:hover { background:var(--gold-bg); }
+  .f-aff { font-size:.64rem; color:var(--muted); }
+
+  .disc { background:var(--gold-soft); border:1px solid var(--hair); border-radius:8px; padding:16px 20px; font-size:.78rem; color:var(--soft); line-height:1.7; margin-top:26px; }
+  .disc b { color:var(--ink); }
+
+  .back { text-align:center; margin:36px 0 50px; }
+  .backbtn { display:inline-block; border:1px solid var(--hair2); background:var(--card); border-radius:3px; padding:10px 18px; text-decoration:none; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); }
+  .backbtn:hover { border-color:var(--gold); color:var(--gold); }
+
+  footer { border-top:3px double var(--hair2); background:var(--card); }
+  .fbottom { text-align:center; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); padding:18px; }
+  .fbottom a { text-decoration:none; }
+</style>
+</head>
+<body>
+
+<header class="masthead wrap">
+  <div class="mh-top">Le média positif · sourcé · vérifié</div>
+  <a class="mh-brand" href="https://www.unbienfou.fr/" aria-label="Un bien fou, retour à l'accueil">
+    <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Un bien fou">
+      <defs>
+        <radialGradient id="solLivres" cx="50%" cy="100%" r="92%">
+          <stop offset="0%" stop-color="#f0a56a"/><stop offset="55%" stop-color="#f8c491"/><stop offset="100%" stop-color="#ffe8cd"/>
+        </radialGradient>
+        <radialGradient id="haloLivres" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#f8c491" stop-opacity="0.55"/><stop offset="100%" stop-color="#f8c491" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="cacLivres" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#8aa882"/><stop offset="50%" stop-color="#6d8f68"/><stop offset="100%" stop-color="#527055"/>
+        </linearGradient>
+      </defs>
+      <rect width="240" height="240" rx="60" fill="#fdf3e4" stroke="#f0dfc2" stroke-width="2"/>
+      <circle cx="120" cy="160" r="80" fill="url(#haloLivres)"/>
+      <path d="M 60 160 A 58 58 0 0 1 176 160 Z" fill="url(#solLivres)"/>
+      <path d="M 84 160 A 34 34 0 0 1 152 160" fill="none" stroke="#fff3de" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <path d="M 52 161 Q 118 154 184 161" fill="none" stroke="#8a6547" stroke-width="2.6" stroke-linecap="round"/>
+      <g fill="url(#cacLivres)">
+        <rect x="106" y="74" width="24" height="84" rx="12"/>
+        <path d="M 106 118 q -28 -2 -28 -21 q 0 -10 10 -10 q 9 0 9 10 q 0 6 9 8 z"/>
+        <path d="M 130 106 q 28 -2 28 -26 q 0 -10 10 -10 q 9 0 9 10 q 0 40 -47 40 z"/>
+      </g>
+      <circle cx="118" cy="66" r="6" fill="#e88a6a"/>
+      <circle cx="118" cy="66" r="2.4" fill="#fff3de"/>
+    </svg>
+    <span class="mh-title">Un&nbsp;bien&nbsp;fou</span>
+  </a>
+</header>
+
+<main class="wrap">
+  <div class="crumbs"><a href="https://www.unbienfou.fr/">Accueil</a> / Des livres qui font du bien</div>
+
+  <section class="phead">
+    <h1>Des livres qui <em>font du bien</em></h1>
+    <p>Un livre positif par semaine, choisi par la rédaction. Romans feel-good, essais, nature, jeunesse : de quoi lire autrement le dimanche.</p>
+  </section>
+
+  <nav class="tags" aria-label="Thèmes des livres">
+    <span class="tag on">Tous</span>
+    <span class="tag">Feel-good</span>
+    <span class="tag">Psychologie</span>
+    <span class="tag">Nature &amp; écologie</span>
+    <span class="tag">Récits vrais</span>
+    <span class="tag">Jeunesse</span>
+  </nav>
+
+  <article class="fiche">
+    <div class="f-k">☀️ Le livre de la semaine · dimanche 13 décembre 2026</div>
+    <div class="f-main">
+      <div class="cover" aria-hidden="true">
+        <svg viewBox="0 0 150 200" xmlns="http://www.w3.org/2000/svg">
+          <defs><radialGradient id="cvSol" cx="50%" cy="100%" r="92%"><stop offset="0%" stop-color="#f0a56a"/><stop offset="55%" stop-color="#f8c491"/><stop offset="100%" stop-color="#ffe8cd"/></radialGradient></defs>
+          <rect width="150" height="200" fill="#fdf3e4"/>
+          <rect width="9" height="200" fill="#f0dfc2"/>
+          <path d="M 20 156 A 55 55 0 0 1 130 156 Z" fill="url(#cvSol)"/>
+          <path d="M 19 157 Q 75 151 131 157" fill="none" stroke="#8a6547" stroke-width="2"/>
+          <rect x="68" y="60" width="13" height="45" rx="6.5" fill="#6d8f68"/>
+          <path d="M 81 82 q -15 -1 -15 -12 q 0 -5.5 5.5 -5.5 q 5 0 5 5.5 q 0 3.5 4.5 4.5 z" fill="#6d8f68"/>
+          <circle cx="75" cy="53" r="4.5" fill="#e88a6a"/>
+          <text x="79" y="180" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#6b4a35">Hector et la</text>
+          <text x="79" y="192" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#6b4a35">recherche du bonheur</text>
+        </svg>
+      </div>
+      <div>
+        <h2 class="f-title">Hector et la recherche du bonheur</h2>
+        <div class="f-by">François Lelord · Le Livre de poche · 190 pages</div>
+        <p class="f-pitch">Hector est psychiatre. Un jour, il prend son carnet, quitte ses patients et part faire le tour du monde pour écrire la liste des leçons du bonheur. Naïf, drôle, émouvant : le roman feel-good français le plus traduit au monde.</p>
+        <ul class="f-why">
+          <li><b>1.</b> Une lecture douce qui va droit au but : chaque chapitre apporte une leçon simple, à la manière de nos phrases du jour.</li>
+          <li><b>2.</b> Un ton léger qui ne cache pas la profondeur : le bonheur y est une question sérieuse, traitée avec un sourire.</li>
+          <li><b>3.</b> Un livre à offrir : court, universel, il fait du bien à ceux qui le reçoivent, autant qu'à ceux qui le donnent.</li>
+        </ul>
+        <div class="f-tags"><span class="f-tag">Feel-good</span><span class="f-tag">Psychologie</span></div>
+        <div class="f-buy">
+          <!-- TODO (Tony) : remplacer ce lien de recherche par ton lien affilié du programme Partenaires Amazon une fois inscrit -->
+          <a class="f-btn" href="https://www.amazon.fr/s?k=Hector+et+la+recherche+du+bonheur+Fran%C3%A7ois+Lelord" rel="nofollow noopener" target="_blank">Acheter le livre ↗</a>
+          <span class="f-aff">lien affilié</span>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <div class="disc">
+    <b>Transparence :</b> le lien d'achat est un lien affilié (programme Partenaires). Une petite commission aide à financer le journal, sans aucun surcoût pour vous. Les livres sont choisis par la rédaction, jamais imposés par un éditeur ; si un éditeur nous envoie un exemplaire gratuit, cela sera mentionné dans la fiche.
+  </div>
+
+  <div class="back"><a class="backbtn" href="https://www.unbienfou.fr/">← Retour aux bonnes nouvelles</a></div>
+</main>
+
+<footer>
+  <div class="fbottom">© 2026 Un bien fou — unbienfou.fr — <a href="https://www.unbienfou.fr/">Le journal des nouvelles qui font du bien</a></div>
+</footer>
+
+<script data-goatcounter="https://unbienfou.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
