@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1796366053359,
-    "url": "https://www.rfi.fr/fr/france/20261204-paris-restitue-%C3%A0-la-guyane-six-d%C3%A9pouilles-d-am%C3%A9rindiens-gard%C3%A9es-au-mus%C3%A9e-de-l-homme",
-    "texte": "Île-de-France : Paris restitue six dépouilles d’Amérindiens conservées au Musée de l’Homme Une cérémonie symbolique a permis le retour de six dépouilles vers la Guyane, mettant fin à un siècle de conservation controversée. Ces restes humains, issus de communautés kali’na et arawak, sont désormais entre les mains de leurs descendants."
-  },
-  {
-    "ts": 1796366053359,
-    "url": "https://actu.fr/loisirs-culture/une-quinzaine-de-marches-de-noel-dans-le-jura-ce-week-end-des-5-et-6-decembre-voici-ou-profiter-des-festivites_65133587.html",
-    "texte": "Bourgogne-Franche-Comté : des marchés de Noël en fête pour célébrer l’hiver Une quinzaine de marchés de Noël animent les villes et villages du Jura ce week-end, offrant une palette de produits locaux et d’animations festives. Une occasion de soutenir l’économie locale avant les fêtes."
-  },
-  {
-    "ts": 1796366053359,
-    "url": "https://www.franceinfo.fr/culture/series/alice-la-premiere-realisatrice-de-l-histoire-ressuscitee-dans-une-captivante-fresque-sur-les-debuts-du-7e-art_8311107.html",
-    "texte": "cinéma : Alice Guy, première réalisatrice de l’histoire, enfin mise à l’honneur Une fresque cinématographique retrace la vie d’Alice Guy, pionnière du cinéma français et première réalisatrice de l’histoire. Une reconnaissance tardive pour une figure majeure du 7e art."
-  },
-  {
     "ts": 1796452506703,
     "url": "https://rmcsport.bfmtv.com/basket/nba/nba-cup-auteur-de-40-points-wemby-envoie-les-spurs-en-demi-finale_AV-202612050133.html",
     "texte": "Basketball : Wembanyama brille et qualifie les Spurs pour les demi-finales de la NBA Cup Victorieux grâce à une performance remarquée, les Spurs se hissent en demi-finale. L'équipe confirme sa progression avec une victoire éclatante."
@@ -118,5 +103,20 @@
     "ts": 1796970829239,
     "url": "https://la1ere.franceinfo.fr/guyane/maurice-ng-kon-tia-dernier-hommage-a-une-figure-du-commerce-guyanais-1766249.html",
     "texte": "Outre-mer : Maurice Ng Kon Tia, hommage à une figure du commerce guyanais Des centaines de personnes ont rendu un dernier hommage à Maurice Ng Kon Tia, une personnalité emblématique du commerce en Guyane."
+  },
+  {
+    "ts": 1797057233606,
+    "url": "https://www.20minutes.fr/societe/4269454-20261212-peux-etre-veux-marseille-concours-miss-cagole-nomade-antipodes-miss-france?at_medium=display&amp;at_campaign=149",
+    "texte": "Un concours qui célèbre la diversité et l’audace : le défi Miss Cagole Nomade Un événement original et inclusif met en lumière la liberté de s’affirmer sans stéréotypes. Une initiative qui bouscule les codes traditionnels de la beauté."
+  },
+  {
+    "ts": 1797057233606,
+    "url": "https://sciencepost.fr/a-taipei-les-camions-poubelles-jouent-fur-elise-mais-c-est-le-sac-payant-qui-a-fait-chuter-les-dechets-de-65/",
+    "texte": "écologie : des camions-poubelles à Taipei jouent Für Elise pour réduire les déchets de 65 % À Taipei, les camions-poubelles jouent une mélodie classique pour inciter les habitants à trier leurs déchets. Une initiative qui a permis une baisse spectaculaire des ordures."
+  },
+  {
+    "ts": 1797057233606,
+    "url": "https://www.pourlascience.fr/sd/science-des-materiaux/cellules-photovoltaique-une-astuce-permet-d-utiliser-une-couche-de-silicium-ultramince-29838.php",
+    "texte": "énergie : des cellules photovoltaïques utilisent une couche de silicium ultramince pour plus d’efficacité Des chercheurs ont mis au point des cellules photovoltaïques avec une couche de silicium ultramince, permettant d’augmenter leur rendement. Une innovation prometteuse pour l’énergie solaire."
   }
 ]
