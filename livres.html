@@ -57,6 +57,11 @@
   .f-btn { display:inline-block; background:var(--ink); color:var(--paper); font-size:.74rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; padding:12px 22px; border-radius:3px; text-decoration:none; }
   .f-btn:hover { background:var(--gold-bg); }
   .f-aff { font-size:.64rem; color:var(--muted); }
+  .f-love { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:20px; }
+  .pill { cursor:pointer; display:inline-flex; align-items:center; gap:8px; border:1px solid var(--hair2); background:var(--card); color:var(--soft); font-family:var(--sans); font-size:.72rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; padding:10px 18px; border-radius:999px; text-decoration:none; }
+  .pill:hover { border-color:var(--gold); color:var(--gold); }
+  .pill.on { background:var(--gold-soft); border-color:var(--gold); color:var(--gold); }
+  .pill .he { font-size:.9rem; }
 
   .disc { background:var(--gold-soft); border:1px solid var(--hair); border-radius:8px; padding:16px 20px; font-size:.78rem; color:var(--soft); line-height:1.7; margin-top:26px; }
   .disc b { color:var(--ink); }
@@ -143,6 +148,10 @@
           <a class="f-btn" href="https://www.decitre.fr/livres/le-voyage-d-hector-ou-la-recherche-du-bonheur-9782738113979.html" rel="nofollow noopener" target="_blank">Decitre ↗</a>
           <span class="f-aff">liens marchands</span>
         </div>
+        <div class="f-love">
+          <button class="pill" id="loveBtn" type="button" aria-pressed="false"><span class="he">&#9825;</span><span class="lb">J'aime</span></button>
+          <button class="pill" id="shareBtn" type="button">&#8599; Je partage</button>
+        </div>
       </div>
     </div>
   </article>
@@ -159,5 +168,28 @@
 </footer>
 
 <script data-goatcounter="https://unbienfou.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var loveBtn=document.getElementById('loveBtn'), he=loveBtn.querySelector('.he'), lb=loveBtn.querySelector('.lb');
+  try{ if(localStorage.getItem('ubf-love-livres')==='1'){ loveBtn.classList.add('on'); loveBtn.setAttribute('aria-pressed','true'); he.innerHTML='&#10084;'; lb.textContent='Merci !'; } }catch(e){}
+  loveBtn.addEventListener('click',function(){
+    var on=loveBtn.classList.toggle('on');
+    loveBtn.setAttribute('aria-pressed', on?'true':'false');
+    he.innerHTML=on?'&#10084;':'&#9825;';
+    lb.textContent=on?'Merci !':"J'aime";
+    try{ on?localStorage.setItem('ubf-love-livres','1'):localStorage.removeItem('ubf-love-livres'); }catch(e){}
+  });
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var data={title:'Des livres qui font du bien — Un bien fou', text:'Le Voyage d\'Hector ou la recherche du bonheur, le livre de la semaine d\'Un bien fou \u{1F338}', url:'https://www.unbienfou.fr/livres.html'};
+    if(navigator.share){ navigator.share(data).catch(function(){}); }
+    else{
+      var done=function(){ shareBtn.textContent='Lien copi\u00E9 \u2713'; setTimeout(function(){ shareBtn.innerHTML='&#8599; Je partage'; },2500); };
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(data.url).then(done,done); }
+      else{ var t=document.createElement('textarea'); t.value=data.url; document.body.appendChild(t); t.select(); try{document.execCommand('copy');}catch(e){} document.body.removeChild(t); done(); }
+    }
+  });
+})();
+</script>
 </body>
 </html>
