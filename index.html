@@ -798,6 +798,26 @@
   .fgrid h4 { font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:var(--ink); margin-bottom:12px; }
   .fbottom { border-top:1px solid var(--hair); text-align:center; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); padding:18px; }
   .factions button { display:inline-block; border:none; background:none; color:var(--gold); cursor:pointer; font-size:.86rem; padding:0; margin-right:16px; text-decoration:underline; }
+  /* === RENDEZ-VOUS LIVRES « Des livres qui font du bien » (fil comms 12/12/2026, statique hebdo, hors robot) === */
+  .rv-section { margin:52px auto 0; padding-top:22px; border-top:3px double var(--hair2); }
+  .rv-head { display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:18px; }
+  .rv-head h2 { font-family:var(--serif); font-weight:700; font-size:1.65rem; }
+  .rv-head h2 em { color:var(--gold); font-style:italic; }
+  .rv-when { font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+  .rv-card { background:var(--card); border:1px solid var(--hair); border-left:3px solid var(--gold-bg); border-radius:8px; padding:22px; box-shadow:var(--shadow); cursor:pointer; display:flex; gap:22px; transition:transform .15s, border-color .15s; }
+  .rv-card:hover { transform:translateY(-3px); border-color:var(--gold); }
+  .rv-cover { flex:none; width:132px; border-radius:4px 8px 8px 4px; overflow:hidden; border:1px solid var(--hair2); }
+  .rv-cover svg { display:block; width:100%; height:auto; }
+  .rv-k { font-size:.62rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--gold); margin-bottom:8px; }
+  .rv-title { font-family:var(--serif); font-weight:700; font-size:1.15rem; line-height:1.3; margin-bottom:8px; }
+  .rv-txt { font-size:.87rem; color:var(--muted); line-height:1.6; margin-bottom:12px; }
+  .rv-tags { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:14px; }
+  .rv-tag { font-size:.56rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; background:var(--gold-soft); color:var(--gold); padding:4px 10px; border-radius:999px; }
+  .rv-btn { display:inline-block; background:var(--ink); color:var(--paper); font-size:.72rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; padding:11px 20px; border-radius:3px; text-decoration:none; }
+  .rv-btn:hover { background:var(--gold-bg); }
+  .rv-aff { font-size:.62rem; color:var(--muted); margin-left:10px; }
+  @media (max-width:640px){ .rv-card { flex-direction:column; } .rv-cover { width:110px; } }
+
   /* === BLOC AVENT (1er-24 déc. 2026, auto-effacement après le 6/01/2027) === */
   .avent { position:relative; overflow:hidden; max-width:860px; margin:18px auto 22px; background:radial-gradient(130% 100% at 50% -10%, #fffef9 0%, #fffaf2 48%, #fdf3e4 100%); border:2px solid #f4e4c8; border-radius:18px; padding:26px 22px 22px; box-shadow:0 14px 40px rgba(28,25,23,.08), 0 0 70px rgba(248,196,145,.38); }
   .av-halo { position:absolute; top:-120px; left:50%; width:560px; height:340px; transform:translateX(-50%); pointer-events:none; background:radial-gradient(ellipse at center, rgba(255,220,160,.55) 0%, rgba(255,232,205,.22) 45%, rgba(255,232,205,0) 70%); filter:blur(6px); animation:avHalo 5s ease-in-out infinite; }
@@ -1095,6 +1115,36 @@
 
 <main class="wrap" id="main"></main>
 
+<!-- === RENDEZ-VOUS LIVRES « Des livres qui font du bien » (fil comms 12/12/2026, statique hebdo, hors bloc AUTO-ARTICLES) === -->
+<section class="wrap rv-section" id="rvLivres" role="region" aria-label="Des livres qui font du bien">
+  <div class="rv-head">
+    <h2>Des livres qui <em>font du bien</em></h2>
+    <span class="rv-when">☀️ Le rendez-vous du dimanche</span>
+  </div>
+  <div class="rv-card" onclick="location.href='livres.html'">
+    <div class="rv-cover" aria-hidden="true">
+      <svg viewBox="0 0 132 176" xmlns="http://www.w3.org/2000/svg">
+        <defs><radialGradient id="rvSol" cx="50%" cy="100%" r="92%"><stop offset="0%" stop-color="#f0a56a"/><stop offset="55%" stop-color="#f8c491"/><stop offset="100%" stop-color="#ffe8cd"/></radialGradient></defs>
+        <rect width="132" height="176" fill="#fdf3e4"/>
+        <rect width="8" height="176" fill="#f0dfc2"/>
+        <path d="M 18 138 A 48 48 0 0 1 114 138 Z" fill="url(#rvSol)"/>
+        <path d="M 17 139 Q 66 133 115 139" fill="none" stroke="#8a6547" stroke-width="2"/>
+        <rect x="60" y="52" width="12" height="40" rx="6" fill="#6d8f68"/>
+        <circle cx="66" cy="46" r="4" fill="#e88a6a"/>
+        <text x="66" y="162" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#6b4a35">Hector et la recherche du bonheur</text>
+      </svg>
+    </div>
+    <div class="rv-body">
+      <div class="rv-k">Le livre de la semaine · dimanche 13 décembre</div>
+      <h3 class="rv-title">« Hector et la recherche du bonheur » : les 23 leçons d&rsquo;un psychiatre voyageur</h3>
+      <p class="rv-txt">Un livre positif par semaine, choisi par la rédaction. Cette semaine : le petit roman feel-good de François Lelord, psychiatre qui part faire le tour du monde avec un carnet pour noter les leçons du bonheur. À lire ou à offrir.</p>
+      <div class="rv-tags"><span class="rv-tag">Feel-good</span><span class="rv-tag">Psychologie</span></div>
+      <a class="rv-btn" href="livres.html">Découvrir la fiche</a>
+      <span class="rv-aff">Achat : lien affilié</span>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="fgrid">
     <div>
@@ -1280,6 +1330,7 @@ function renderNav() {
   CATEGORIES.forEach(function(c) {
     html += '<button class="sec ' + (view === c.id ? "active" : "") + '" onclick="go(\'' + c.id + '\')">' + esc(c.name) + (c.id === "europe" ? badgeNavHTML() : "") + "</button>";
   });
+  html += '<a class="sec" style="color:var(--gold-bg)" href="livres.html">\u2600\uFE0F Livres</a>';
   document.getElementById("nav").innerHTML = html;
 }
 
