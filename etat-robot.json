@@ -36,5 +36,11 @@
         "page": ""
       }
     ]
+  },
+  "photosArticles": 0,
+  "photosModeManuel": {
+    "date": "2026-12-12T19:40:53.153Z",
+    "ajoutees": 0,
+    "verifsIA": 30
   }
 }
