@@ -4,6 +4,12 @@ on:
     - cron: "7 5,15 * * *"   # 6h07 et 16h07 heure de Paris (hiver : UTC+1) — hors heure pleine, ou GitHub droppe des runs (docs.github.com)
     - cron: "20 6 * * *"    # 7h20 Paris — NIVEAU 2 (22/11, GO Tony) : merge staging > main + newsletter du matin
   workflow_dispatch:
+    inputs:
+      photos_only:
+        description: 'true = recherche de photos uniquement (articles existants, v12.40) — false = edition directe historique'
+        required: false
+        default: false
+        type: boolean
 
 # === VERROU ANTI-CONCURRENCE (05/11/2026, GO Tony) : un seul run d edition a la fois ===
 # Un 2e run (double-clic Run workflow, cron retarde par GitHub, repli 7h30) est mis EN FILE D ATTENTE
@@ -31,6 +37,9 @@ jobs:
           if [ "${{ github.event.schedule }}" = "20 6 * * *" ] && [ "$(TZ=Europe/Paris date +%H)" -ge 6 ] && [ "$(TZ=Europe/Paris date +%H)" -lt 11 ]; then
             echo "MODE_EDITION=publication" >> "$GITHUB_ENV"
             echo "Mode : publication (merge staging + newsletter)"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.photos_only }}" = "true" ]; then
+            echo "MODE_EDITION=photos" >> "$GITHUB_ENV"
+            echo "Mode : photos seulement (run manuel v12.40)"
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "MODE_EDITION=direct" >> "$GITHUB_ENV"
             echo "Mode : direct (run manuel, comportement historique)"
@@ -112,7 +121,7 @@ jobs:
             const dPrec = etatPrecedent.date ? new Date(etatPrecedent.date) : null;
             const memeJour = dPrec && !isNaN(dPrec.getTime()) && dPrec.toDateString() === new Date().toDateString();
             const heureGF = new Date().getUTCHours() + 2; // heure de Paris (meme convention que le reste du script)
-            if (memeJour && (process.env.MODE_EDITION || 'edition') !== 'edition' && etatPrecedent.edition === '7 h' && etatPrecedent.newsletter && Number(etatPrecedent.newsletter.envoisOk) > 0){ // v12.35 : anti double envoi, tout mode sauf edition (incident 24/11 : cron 7h20 parti a 18h48)
+            if (memeJour && (process.env.MODE_EDITION || 'edition') !== 'edition' && (process.env.MODE_EDITION || 'edition') !== 'photos' && etatPrecedent.edition === '7 h' && etatPrecedent.newsletter && Number(etatPrecedent.newsletter.envoisOk) > 0){ // v12.35 : anti double envoi, tout mode sauf edition (incident 24/11 : cron 7h20 parti a 18h48)
               console.log('GARDE-FOU : edition du matin deja publiee aujourd hui (' + etatPrecedent.newsletter.envoisOk + ' envois newsletter confirmes par Brevo) — arret propre, aucune action.');
               process.exit(0);
             }
@@ -422,6 +431,40 @@ jobs:
               }
           } catch (e) { console.log('Photo carte skip : ' + e.message); }
           return null;
+          }
+
+          // === v12.40 (GO Tony 12/12) : MODE PHOTOS SEULEMENT (workflow_dispatch, input photos_only) ===
+          // Recherche de photos libres de droits pour les articles DEJA en ligne : sans regenerer d edition,
+          // sans newsletter, sans toucher au texte des articles. Reecrit le bloc AUTO-ARTICLES puis arret propre.
+          if (process.env.MODE_EDITION === 'photos'){
+            const htmlPh = fs.readFileSync('index.html', 'utf8');
+            const sPh = htmlPh.indexOf('// AUTO-ARTICLES:START');
+            const ePh = htmlPh.indexOf('// AUTO-ARTICLES:END');
+            if (sPh === -1 || ePh === -1){ console.log('PHOTOS : marqueurs AUTO-ARTICLES introuvables, arret.'); process.exit(0); }
+            const mPh = htmlPh.slice(sPh, ePh).match(/const ARTICLES = (\[[\s\S]*?\]);/);
+            if (!mPh){ console.log('PHOTOS : bloc ARTICLES illisible, arret.'); process.exit(0); }
+            const articlesPh = JSON.parse(mPh[1].replace(/,\s*\]/g, ']'));
+            console.log('PHOTOS : ' + articlesPh.length + ' articles lus sur le site.');
+            const budgetPh = { n: 0, max: 30 };
+            const RE_URL_PH = /^https:\/\/.+\.(jpe?g|png)$/i;
+            let nbAjoutees = 0;
+            for (const a of articlesPh){
+              if (a.photo && RE_URL_PH.test(String(a.photo))) continue;
+              if (budgetPh.n >= budgetPh.max){ console.log('PHOTOS : budget IA epuise (' + budgetPh.max + ' verifications), fin du passage.'); break; }
+              try {
+                const phC = await chercherPhotoCarte(a, budgetPh);
+                if (phC && RE_URL_PH.test(phC.url)){ a.photo = phC.url; a.photoCredit = phC.credit; a.photoLicence = phC.licence; a.photoPage = phC.page; nbAjoutees++; }
+              } catch (ePC2) { console.log('PHOTOS : impossible pour un article : ' + ePC2.message); }
+            }
+            const totalAvec = articlesPh.filter(a => a.photo).length;
+            console.log('PHOTOS : ' + nbAjoutees + ' photo(s) ajoutee(s) ; ' + totalAvec + ' article(s) avec photo sur ' + articlesPh.length + '.');
+            if (nbAjoutees > 0){
+              const htmlNewPh = htmlPh.slice(0, sPh) + blocArticlesBrut(articlesPh) + htmlPh.slice(ePh + '// AUTO-ARTICLES:END'.length);
+              fs.writeFileSync('index.html', htmlNewPh);
+              console.log('PHOTOS : bloc AUTO-ARTICLES reecrit avec les photos, reste du fichier intact.');
+            } else { console.log('PHOTOS : aucune nouvelle photo, fichier inchange.'); }
+            try { const ePh2 = JSON.parse(fs.readFileSync('etat-robot.json', 'utf8') || '{}'); ePh2.photosArticles = totalAvec; ePh2.photosModeManuel = { date: new Date().toISOString(), ajoutees: nbAjoutees, verifsIA: budgetPh.n }; fs.writeFileSync('etat-robot.json', JSON.stringify(ePh2, null, 2)); } catch (ePh3) { console.log('PHOTOS : etat-robot.json non mis a jour : ' + ePh3.message); }
+            process.exit(0);
           }
 
           // === VIGNETTES NEWSLETTER (v12.27) : vraie photo libre de droits par article via Wikimedia Commons,
