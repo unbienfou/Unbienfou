@@ -1,0 +1,8 @@
+ETAPE 1 : creation de l agent
+>> POST /v1/agents -> 403
+ERREUR HTTP: {"object":"Error","message":"Creating agents is not available for this organization. Use Managed Agents instead.","type":"invalid_request_error","code":3000}
+ECHEC GENERAL : Error: /v1/agents -> 403
+    at api (file:///home/runner/work/Unbienfou/Unbienfou/test.mjs:8:72)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async file:///home/runner/work/Unbienfou/Unbienfou/test.mjs:24:14
+exit=1
