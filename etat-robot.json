@@ -1,37 +1,36 @@
 {
-  "date": "2026-12-13T19:58:12.353Z",
+  "date": "2026-12-13T21:47:12.864Z",
   "edition": "17 h",
   "fluxTotal": 129,
-  "fluxActifs": 125,
+  "fluxActifs": 126,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
-    "https://www.directvelo.com/feed",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 14,
+  "nouveauxArticles": 6,
   "articlesTotal": 38,
-  "photosArticles": 14,
-  "illustrationsIA": 10,
+  "photosArticles": 24,
+  "illustrationsIA": 20,
   "gatesNiveau1": [],
   "rubriquesVides": [
     "insolite"
   ],
   "titresEcartes": [
     "[france] Votre linge ne sèche pas en hiver ? Cette méthode norvégienne pourrait vous aider",
-    "[france] Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronn&#xE9;e",
-    "[regions] Bonne nouvelle pour les voitures électriques à Lyon : le Groupama Stadium ouvre ses bornes",
-    "[europe] Tesla toujours championne de la fidélité, Washington qui bannit officiellement les voiture",
-    "[sport] Mercato PSG : Ce prodige argentin ne jure plus que par Paris !",
-    "[sport] Hugo Calderano et Shunsuke Togami en finale des WTT Finals à Hong Kong - L'Équipe",
-    "[innovation] Plus vaste que l&#8217;Himalaya, cette chaîne de montagnes géante aurait influencé l&#8217",
-    "[ecologie] Les humains ont un sonar ! (comme les dauphins)",
-    "[ecologie] «&#160;Data center bombs&#160;» : l’explosion à venir des impacts de l’IA",
-    "[sante] L’Iran en proie à une épidémie grippale sur fond de pénurie de vaccins",
-    "[solidarite] Mobilisation lycéenne : La préfecture de police de Paris interdit tout rassemblement non d",
-    "[culture] &quot;Je ne m&#039;y attendais pas !&quot; Avec leur chouette de Bourgogne, mère et fille ",
-    "[culture] Fort d&#039;un &quot;sacré chauvinisme&quot; : comment le Nord Pas-de-Calais est-il devenu",
-    "[insolite] « Dune : Troisième Partie » : Zendaya a attiré les regards avec sa robe, une des dernières",
-    "[insolite] A la découverte de Collioure insolite, les trésors cachés du bord de mer - ici.fr"
+    "[france] En images : Vous aimez les marchés de Noël ? Celui de Strasbourg est classique mais toujou",
+    "[regions] Strasbourg. En immersion avec les policiers anti-pickpockets au marché de Noël",
+    "[europe] Si Andreas Malm n’a plus droit de cité, c’est que quelque chose est en train de très mal t",
+    "[sport] EdFF &#8211; Les Bleues concèdent la défaite d&#8217;un but face aux Allemandes.",
+    "[sport] Handball. Après la victoire du HBC Nantes face au PSG : « Soixante minutes à prendre en ré",
+    "[innovation] Un message \"passe-muraille\"",
+    "[ecologie] Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les ",
+    "[ecologie] Que deviendra ce projet éolien initié en 2015 dans deux communes en Sarthe ? Une nouvelle ",
+    "[sante] Bonne nouvelle : dans cette ville bretonne, le cabinet d’ophtalmologie a trouvé un médecin",
+    "[solidarite] Sauvetage sportif : l'AASS d'Agde file à Istres pour les championnats de France - Echo des",
+    "[solidarite] SERENA RENCONTRE JUL",
+    "[culture] “Dune 3” contre “Avengers : Doomsday” : pourquoi Dunesday est LE moment de l’année à Holly",
+    "[insolite] Frères sur France 2 : de quelle incroyable histoire vraie ce film est-il inspiré ? - Télé ",
+    "[insolite] « Elle est déconnectée de la réalité »… C’est quoi ce « scandale de la salade » qui révolt"
   ]
 }
