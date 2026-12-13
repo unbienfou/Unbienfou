@@ -4,6 +4,8 @@ on:
     branches: [test-imagegen]
     paths:
       - 'render/inputs2/GO.txt'
+permissions:
+  contents: write
 jobs:
   test:
     runs-on: ubuntu-latest
