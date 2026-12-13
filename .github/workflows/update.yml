@@ -1371,6 +1371,64 @@ jobs:
             } catch (ePC) { console.log('Photo carte impossible pour « ' + String(a.title || '').slice(0, 40) + ' » : ' + ePC.message); }
           }
           console.log('CARTES PHOTOS : ' + tous.filter(a => a.photo).length + ' article(s) sur ' + tous.length + ' avec une vraie photo libre de droits.');
+          // === v12.43 (GO Tony 13/12) : ILLUSTRATION IA MAISON PAR ARTICLE — conversation directe Mistral, outil image_generation ===
+          // Cascade finale inchangee : photo reelle > illustration IA maison > illustration de rubrique (cardHTML) > cactus.
+          // Budget 10/run ; compression sharp 800 px JPG q80 (repli PNG si sharp indisponible) ; un echec n'entraine JAMAIS l'echec de l'edition.
+          const budgetIllu = { n: 0, max: 10 };
+          const RE_ILLU_DEJA = /\/static\/illustrations\//;
+          const STYLE_ILLU = 'Warm flat vector illustration in a consistent editorial style: cream background (#fffaf2), sage green (#6d8f68), coral (#e88a6a), peach (#f0a56a) and cocoa brown (#6b4a35) accents, soft rounded organic shapes, gentle sunlight, minimal detail, cozy optimistic mood, absolutely no text, no words, no letters, no logos, no photorealism, landscape card format 16:9.';
+          const INSTR_ILLU = 'You are the illustration generator for the French good-news website Un bien fou (unbienfou.fr). For each user message describing a news article (title, excerpt, category), use the image generation tool to produce EXACTLY ONE image: a concrete, positive scene derived from the article description. Fixed style, never change it: ' + STYLE_ILLU + ' Absolutely never include text, words, letters, logos or photorealism. Never depict real identifiable people.';
+          async function genererIllustration(a){
+          budgetIllu.n++;
+          const descriptif = 'Article a illustrer. Categorie: ' + (a.cat || 'actu') + '. Titre: ' + String(a.title || '') + '. Extrait: ' + String(a.excerpt || '').slice(0, 300);
+          const ctrlI = new AbortController(); const tI = setTimeout(() => ctrlI.abort(), 90000);
+          let rI;
+          try {
+          rI = await fetch('https://api.mistral.ai/v1/conversations', { method: 'POST', signal: ctrlI.signal,
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json', 'Authorization': 'Bearer ' + KEY },
+          body: JSON.stringify({ model: 'mistral-medium-latest', stream: false, store: false, tools: [{ type: 'image_generation' }], inputs: [{ role: 'user', content: INSTR_ILLU + '\n\n' + descriptif }] }) });
+          } finally { clearTimeout(tI); }
+          const txtI = await rI.text();
+          if (!rI.ok) throw new Error('conversations ' + rI.status + ' : ' + txtI.slice(0, 120));
+          let convI = null; try { convI = JSON.parse(txtI); } catch (eI2) { throw new Error('reponse conversations non JSON'); }
+          const urlsI = [];
+          for (const outI of (convI.outputs || [])){
+          if (outI && outI.type === 'tool.execution' && outI.name === 'image_generation'){
+          let resI = outI.info && outI.info.result; try { resI = JSON.parse(resI); } catch (eI3) {}
+          if (resI && resI.url) urlsI.push(resI.url); else if (typeof resI === 'string' && resI.startsWith('http')) urlsI.push(resI);
+          const tcI = outI.content; if (typeof tcI === 'string'){ const mI = tcI.match(/!\[[^\]]*\]\((https?:\/\/[^)]+)\)/); if (mI) urlsI.push(mI[1]); }
+          }
+          }
+          const urlI = urlsI.find(u => /^https?:\/\//.test(u));
+          if (!urlI) throw new Error('aucune URL d image dans la reponse');
+          const dlI = await fetch(urlI, { signal: AbortSignal.timeout(60000) });
+          if (!dlI.ok) throw new Error('download ' + dlI.status);
+          const bufI = Buffer.from(await dlI.arrayBuffer());
+          if (!bufI || bufI.length < 5000) throw new Error('image trop petite ou vide (' + (bufI ? bufI.length : 0) + ' octets)');
+          const slugI = String(a.title || 'article').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 50) || 'article';
+          let nomI = 'illu-' + String(a.date || '').replace(/[^0-9]/g, '').slice(-8) + '-' + slugI + '-' + Math.random().toString(36).slice(2, 6) + '.jpg';
+          let sharpI = null; try { sharpI = (await import('sharp')).default; } catch (eI4) {}
+          if (sharpI){
+          await sharpI(bufI).resize({ width: 800, withoutEnlargement: true }).jpeg({ quality: 80 }).toFile('static/illustrations/' + nomI);
+          } else {
+          nomI = nomI.replace(/\.jpg$/, '.png'); fs.writeFileSync('static/illustrations/' + nomI, bufI);
+          console.log('ILLU : sharp indisponible, PNG non compresse commite (' + nomI + ').');
+          }
+          a.photo = 'https://www.unbienfou.fr/static/illustrations/' + nomI;
+          a.photoCredit = 'Illustration · Un bien fou';
+          a.photoLicence = 'IA maison';
+          a.photoPage = '';
+          console.log('ILLU IA : ' + nomI + ' pour « ' + String(a.title || '').slice(0, 50) + ' » (' + budgetIllu.n + '/' + budgetIllu.max + ').');
+          }
+          try { fs.mkdirSync('static/illustrations', { recursive: true }); } catch (eMk) { console.log('ILLU : mkdir static/illustrations impossible : ' + eMk.message); }
+          if (KEY){
+          for (const a of tous){
+          if (a.photo) continue;
+          if (budgetIllu.n >= budgetIllu.max){ console.log('ILLU IA : budget epuise (' + budgetIllu.max + '), les articles restants gardent leur illustration de rubrique.'); break; }
+          try { await genererIllustration(a); } catch (eIll) { console.log('ILLU : echec pour « ' + String(a.title || '').slice(0, 40) + ' » : ' + eIll.message); }
+          }
+          }
+          console.log('ILLU IA : ' + tous.filter(a => a.photo && RE_ILLU_DEJA.test(a.photo)).length + ' illustration(s) maison sur ' + tous.length + ' articles.');
 
           const entries = tous.slice(0, 40).map((a, i) => {
           const cat = CATS.includes(a.cat) ? a.cat : recatSansFrance(a); // v12.39 : plus de rubrique France
@@ -1416,7 +1474,7 @@ jobs:
           const nonRetenus41 = headlines.filter(h => !urlsRetenues41.has(normU(h.url)));
           const titresEcartes41 = nonRetenus41.filter((h, i, a) => i % Math.max(1, Math.ceil(a.length / 15)) === 0).slice(0, 15).map(h => '[' + h.cat + '] ' + String(h.title || '').slice(0, 90));
           // === RAPPORT D'ETAT pour la veille (lu par l'etape suivante du workflow) ===
-          fs.writeFileSync('etat-robot.json', JSON.stringify({ date: new Date().toISOString(), edition: edition, fluxTotal: feedHealth.length, fluxActifs: vivants.length, fluxMorts: morts, nouveauxArticles: nouveaux.length, articlesTotal: tous.length, photosArticles: tous.filter(a => a.photo).length, gatesNiveau1: GATES_RAPPORT, rubriquesVides: manquantes, titresEcartes: titresEcartes41 }, null, 2));
+          fs.writeFileSync('etat-robot.json', JSON.stringify({ date: new Date().toISOString(), edition: edition, fluxTotal: feedHealth.length, fluxActifs: vivants.length, fluxMorts: morts, nouveauxArticles: nouveaux.length, articlesTotal: tous.length, photosArticles: tous.filter(a => a.photo).length, illustrationsIA: tous.filter(a => a.photo && RE_ILLU_DEJA.test(a.photo)).length, gatesNiveau1: GATES_RAPPORT, rubriquesVides: manquantes, titresEcartes: titresEcartes41 }, null, 2));
           console.log('Rapport etat-robot.json ecrit.');
 
           // === NEWSLETTER : envoi du meilleur de l edition a 7h ===
@@ -1427,6 +1485,7 @@ jobs:
           console.log('Edition du soir : pas de newsletter (envoi uniquement a 7h).');
           }
           SCRIPT_EOF
+          timeout 120 npm install --no-save --no-package-lock sharp >/dev/null 2>&1 || echo "sharp indisponible : illustrations IA en PNG non compresse"
           node update.mjs
 
       - name: SEO - Regenerer sitemap.xml (lastmod du jour)
@@ -1596,6 +1655,7 @@ jobs:
           git add nl-historique.json 2>/dev/null || true
           git add nl-photos-exclues.json 2>/dev/null || true
           git add etat-robot.json 2>/dev/null || true
+          git add static/illustrations 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Aucun changement"
             exit 0
