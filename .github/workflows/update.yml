@@ -367,7 +367,9 @@ jobs:
               requetes.push(motsBruts.slice(0, 2).join(' '));
               const reqBase = [...new Set(requetes)].filter(q => q.length > 3);
               const reqLieu = lieuDetect ? [String(lieuDetect + ' ' + (noyau.slice(0, 2).join(' ') || motsBruts.slice(0, 2).join(' '))).trim()].filter(q => q.length > lieuDetect.length + 4) : [];
-              const requetesFinales = [...new Set([...reqLieu, ...reqBase])].slice(0, 4);
+              // === V12.42 : REQUETE LIEU SEUL EN DERNIER RECOURS — une belle photo de la ville/paysage est une carte credible quand le sujet n'a pas de photo libre ===
+              const reqLieuSeul = lieuDetect ? [String(lieuDetect)] : [];
+              const requetesFinales = [...new Set([...reqLieu, ...reqBase, ...reqLieuSeul])].slice(0, 5);
               const RE_NON_PHOTO_CARTE = /kit body|kit[_ -]|\bkit\b|logo|icon|icone|blason|coat of arms|crest|\bflag\b|\bmap\b|diagram|chart|graph|signature|seal|stub|placeholder/i;
               const dejaVus = new Set();
               for (const source of ['commons', 'openverse']){
@@ -445,7 +447,7 @@ jobs:
             if (!mPh){ console.log('PHOTOS : bloc ARTICLES illisible, arret.'); process.exit(0); }
             const articlesPh = JSON.parse(mPh[1].replace(/,\s*\]/g, ']'));
             console.log('PHOTOS : ' + articlesPh.length + ' articles lus sur le site.');
-            const budgetPh = { n: 0, max: 30 };
+            const budgetPh = { n: 0, max: 60 }; // v12.42 : 60 verifs/run
             const RE_URL_PH = /^https:\/\/.+\.(jpe?g|png)$/i;
             let nbAjoutees = 0;
             for (const a of articlesPh){
@@ -1354,9 +1356,9 @@ jobs:
           if (tous.length < nbTousAvantGates){ console.log('GATES NIVEAU 1 : ' + (nbTousAvantGates - tous.length) + ' article(s) ecarte(s) ou repris. Rejets : ' + gN1.rejets.map(r => r.titre.slice(0, 45) + ' (' + r.raisons + ')').join(' | ').slice(0, 600)); }
           if (tous.length < 16){ console.log('GATES NIVEAU 1 : ATTENTION, il ne reste que ' + tous.length + ' articles — verifier le garde-fou site non vide.'); }
           // === v12.38 (GO Tony 12/12) : PHOTO LIBRE DE DROITS PAR ARTICLE — attachement avant ecriture du site ===
-          // Un article deja pourvu (ancien avec photo valide) est conserve ; budget IA global 30 verifs/run ;
+          // Un article deja pourvu (ancien avec photo valide) est conserve ; budget IA global 60 verifs/run (v12.42) ;
           // la cascade finale (illustration de rubrique puis cactus) est geree cote site par cardHTML.
-          const budgetIACartes = { n: 0, max: 30 };
+          const budgetIACartes = { n: 0, max: 60 }; // v12.42 : 60 verifs/run
           const RE_URL_PHOTO_CARTE = /^https:\/\/.+\.(jpe?g|png)$/i;
           for (const a of tous){
             if (a.photo && RE_URL_PHOTO_CARTE.test(String(a.photo))) continue; // ancien deja pourvu
