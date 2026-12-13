@@ -46,8 +46,14 @@ jobs:
             echo "mode=${{ inputs.mode || 'prepare' }}" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Installer sharp
-        run: timeout 120 npm install --no-save --no-package-lock sharp || echo "sharp indisponible"
+      - name: Installer sharp (log committé pour diagnostic)
+        run: |
+          mkdir -p reseaux
+          echo "=== npm $(npm --version) / node $(node --version) / $(date -u) ===" > reseaux/npm-install.log
+          npm install --no-save --no-package-lock sharp >> reseaux/npm-install.log 2>&1
+          echo "exit=$?" >> reseaux/npm-install.log
+          ls -la node_modules/sharp 2>/dev/null >> reseaux/npm-install.log 2>&1 || echo "sharp ABSENT" >> reseaux/npm-install.log
+          cat reseaux/npm-install.log
 
       - name: Installer les polices maison (Gelasio, Archivo)
         run: |
@@ -69,7 +75,9 @@ jobs:
           LINKEDIN_AUTHOR: ${{ secrets.LINKEDIN_AUTHOR }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-        run: node reseaux/reseaux.mjs 2>&1 | tee reseaux/run.log
+        run: |
+          set -o pipefail
+          node reseaux/reseaux.mjs 2>&1 | tee reseaux/run.log
 
       - name: Commit du kit / des résultats
         if: always()
@@ -79,7 +87,8 @@ jobs:
           # le checkout laisse le dépôt en HEAD détaché : rattacher à main (les fichiers générés non suivis sont conservés)
           git fetch origin main
           git checkout -B main origin/main
-          git add static/reseaux reseaux/kit.json reseaux/publish-log.json reseaux/run.log 2>/dev/null || true
+          git add static/reseaux 2>/dev/null || true
+          git add reseaux/kit.json reseaux/publish-log.json reseaux/run.log reseaux/npm-install.log 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Rien à committer."
             exit 0
