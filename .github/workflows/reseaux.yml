@@ -69,14 +69,17 @@ jobs:
           LINKEDIN_AUTHOR: ${{ secrets.LINKEDIN_AUTHOR }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-        run: node reseaux/reseaux.mjs
+        run: node reseaux/reseaux.mjs 2>&1 | tee reseaux/run.log
 
       - name: Commit du kit / des résultats
         if: always()
         run: |
           git config user.name "robot-unbienfou"
           git config user.email "actions@github.com"
-          git add static/reseaux reseaux/kit.json reseaux/publish-log.json 2>/dev/null || true
+          # le checkout laisse le dépôt en HEAD détaché : rattacher à main (les fichiers générés non suivis sont conservés)
+          git fetch origin main
+          git checkout -B main origin/main
+          git add static/reseaux reseaux/kit.json reseaux/publish-log.json reseaux/run.log 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Rien à committer."
             exit 0
