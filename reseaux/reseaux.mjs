@@ -30,7 +30,7 @@ function extraireArticles() {
   const reste = bloc.slice(ai);
   const debut = reste.indexOf('[');
   const fin = reste.lastIndexOf(']');
-  const articles = JSON.parse(reste.slice(debut, fin + 1));
+  const articles = JSON.parse(reste.slice(debut, fin + 1).replace(/,\s*(\])$/, "$1"));
   if (!Array.isArray(articles) || articles.length === 0) throw new Error('ARTICLES vide');
   return articles;
 }
