@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
  * Robot réseaux sociaux — Un bien fou
- * MODE=prepare : génère le visuel du jour (1080x1350) + kit.json (légendes 3 réseaux), committés.
- * MODE=publish : publie le kit sur X, LinkedIn, Instagram (les réseaux dont les secrets existent).
+ * MODE=prepare : génère 3 visuels du jour (1080x1350) + kit.json (légendes 3 réseaux), committés.
+ * MODE=publish : publie les visuels sur les réseaux actifs (v2 : LinkedIn uniquement, volonté Tony 13/12).
  * Aucune invention de contenu : titre/extrait exacts du bloc AUTO-ARTICLES (règle Lebrun).
  */
 import fs from 'node:fs';
@@ -35,8 +35,21 @@ function extraireArticles() {
   return articles;
 }
 
-function choisirArticle(articles) {
-  return articles.find(a => a.hero === true) || articles[0];
+// v2 (Tony 13/12 : « au moins 3 visuels ») : la une + 2 articles.
+// Règle : hero d'abord ; puis priorité aux articles vérifiés AVEC photo, en variant la rubrique.
+const NB_VISUELS = 3;
+function choisirArticles(articles) {
+  const pris = [];
+  const rubriquesPrises = new Set();
+  const hero = articles.find(a => a.hero === true) || articles[0];
+  pris.push(hero); rubriquesPrises.add(hero.cat);
+  const reste = articles.filter(a => a !== hero);
+  const score = a => ((a.verified ? 2 : 0) + (a.photo ? 2 : 0) + (rubriquesPrises.has(a.cat) ? 0 : 1));
+  for (const a of reste.slice().sort((x, y) => score(y) - score(x))) {
+    if (pris.length >= NB_VISUELS) break;
+    pris.push(a); rubriquesPrises.add(a.cat);
+  }
+  return pris.slice(0, NB_VISUELS);
 }
 
 // ---------- Texte ----------
@@ -271,30 +284,38 @@ async function publierInstagram(kit, igUserId, igToken) {
 // ---------- Orchestration ----------
 async function preparer() {
   const articles = extraireArticles();
-  const a = choisirArticle(articles);
+  const choisis = choisirArticles(articles);
   const cejour = new Date().toISOString().slice(0, 10);
   fs.mkdirSync('static/reseaux', { recursive: true });
-  const fichier = `${cejour}.jpg`;
-  const sortie = path.join('static/reseaux', fichier);
-  await genererVisuel(a, sortie);
-  const legendes = kitLégendes(a);
-  const kit = {
-    date: cejour,
-    titre: a.title,
-    rubrique: a.cat,
-    source: a.source,
-    imagePath: sortie,
-    imageUrl: `${SITE}/static/reseaux/${fichier}`,
-    altText: 'Illustration Un bien fou : ' + majuscule(a.title),
-    legendes,
-    publie: false
-  };
+  const visuels = [];
+  for (let i = 0; i < choisis.length; i++) {
+    const a = choisis[i];
+    const suffixe = i === 0 ? '' : '-' + (i + 1);
+    const fichier = `${cejour}${suffixe}.jpg`;
+    const sortie = path.join('static/reseaux', fichier);
+    await genererVisuel(a, sortie);
+    visuels.push({
+      titre: a.title,
+      rubrique: a.cat,
+      source: a.source,
+      imagePath: sortie,
+      imageUrl: `${SITE}/static/reseaux/${fichier}`,
+      altText: 'Illustration Un bien fou : ' + majuscule(a.title),
+      legendes: kitLégendes(a),
+      publie: false
+    });
+    console.log('KIT VISUEL ' + (i + 1) + '/' + choisis.length + ' —', a.title);
+    console.log('Image:', visuels[i].imageUrl);
+  }
+  const kit = { date: cejour, visuels };
   fs.mkdirSync('reseaux', { recursive: true });
   fs.writeFileSync('reseaux/kit.json', JSON.stringify(kit, null, 2));
-  console.log('KIT PRÊT — Une:', a.title);
-  console.log('Image:', kit.imageUrl);
   return kit;
 }
+
+// v2 (Tony 13/12 : « dans un premier temps on va essayer sur LinkedIn ») :
+// liste blanche des réseaux actifs. X et Instagram restent codés mais inactifs.
+const RESEAUX_ACTIFS = ['linkedin'];
 
 async function publier() {
   const aujourdhui = new Date().toISOString().slice(0, 10);
@@ -302,40 +323,42 @@ async function publier() {
   if (fs.existsSync('reseaux/kit.json')) {
     kit = JSON.parse(fs.readFileSync('reseaux/kit.json', 'utf8'));
   }
-  if (!kit || kit.date !== aujourdhui) {
+  if (!kit || kit.date !== aujourdhui || !Array.isArray(kit.visuels)) {
     console.log('Kit du jour absent — préparation avant publication.');
     kit = await preparer();
   }
-  if (kit.publie) { console.log('Kit déjà publié aujourd’hui, rien à faire.'); return; }
-  const resultats = {};
+  const resultats = [];
   const erreurs = [];
-  // X
-  if (process.env.X_API_KEY && process.env.X_ACCESS_TOKEN) {
-    try {
-      resultats.x = await publierX(kit, {
-        key: process.env.X_API_KEY, secret: process.env.X_API_SECRET,
-        token: process.env.X_ACCESS_TOKEN, tokenSecret: process.env.X_ACCESS_SECRET
-      });
-      console.log('X OK —', resultats.x);
-    } catch (e) { erreurs.push('X: ' + e.message); }
-  } else { console.log('X : secrets absents, ignoré.'); }
-  // LinkedIn
-  if (process.env.LINKEDIN_ACCESS_TOKEN && process.env.LINKEDIN_AUTHOR) {
-    try {
-      resultats.linkedin = await publierLinkedIn(kit, process.env.LINKEDIN_ACCESS_TOKEN, process.env.LINKEDIN_AUTHOR);
-      console.log('LinkedIn OK —', resultats.linkedin);
-    } catch (e) { erreurs.push('LinkedIn: ' + e.message); }
-  } else { console.log('LinkedIn : secrets absents, ignoré.'); }
-  // Instagram
-  if (process.env.IG_USER_ID && process.env.IG_TOKEN) {
-    try {
-      resultats.instagram = await publierInstagram(kit, process.env.IG_USER_ID, process.env.IG_TOKEN);
-      console.log('Instagram OK —', resultats.instagram);
-    } catch (e) { erreurs.push('Instagram: ' + e.message); }
-  } else { console.log('Instagram : secrets absents, ignoré.'); }
-  if (Object.keys(resultats).length > 0) {
-    kit.publie = true;
-    kit.resultats = resultats;
+  for (const v of kit.visuels) {
+    if (v.publie) { console.log('Déjà publié :', v.titre); continue; }
+    // X (inactif v2 : RESEAUX_ACTIFS ne contient pas 'x')
+    if (RESEAUX_ACTIFS.includes('x') && process.env.X_API_KEY && process.env.X_ACCESS_TOKEN) {
+      try {
+        const id = await publierX(v, {
+          key: process.env.X_API_KEY, secret: process.env.X_API_SECRET,
+          token: process.env.X_ACCESS_TOKEN, tokenSecret: process.env.X_ACCESS_SECRET
+        });
+        resultats.push({ titre: v.titre, reseau: 'x', id }); console.log('X OK —', id);
+      } catch (e) { erreurs.push('X (' + v.titre + '): ' + e.message); }
+    }
+    // LinkedIn (seul réseau actif v2)
+    if (RESEAUX_ACTIFS.includes('linkedin') && process.env.LINKEDIN_ACCESS_TOKEN && process.env.LINKEDIN_AUTHOR) {
+      try {
+        const id = await publierLinkedIn(v, process.env.LINKEDIN_ACCESS_TOKEN, process.env.LINKEDIN_AUTHOR);
+        v.publie = true;
+        resultats.push({ titre: v.titre, reseau: 'linkedin', id }); console.log('LinkedIn OK —', id);
+      } catch (e) { erreurs.push('LinkedIn (' + v.titre + '): ' + e.message); }
+    } else if (RESEAUX_ACTIFS.includes('linkedin')) {
+      console.log('LinkedIn : secrets absents, ignoré.');
+    }
+    // Instagram (inactif v2)
+    if (RESEAUX_ACTIFS.includes('instagram') && process.env.IG_USER_ID && process.env.IG_TOKEN) {
+      try {
+        const id = await publierInstagram(v, process.env.IG_USER_ID, process.env.IG_TOKEN);
+        v.publie = true;
+        resultats.push({ titre: v.titre, reseau: 'instagram', id }); console.log('Instagram OK —', id);
+      } catch (e) { erreurs.push('Instagram (' + v.titre + '): ' + e.message); }
+    }
     fs.writeFileSync('reseaux/kit.json', JSON.stringify(kit, null, 2));
   }
   fs.writeFileSync('reseaux/publish-log.json', JSON.stringify({ date: new Date().toISOString(), resultats, erreurs }, null, 2));
@@ -345,9 +368,9 @@ async function publier() {
 const mode = process.env.MODE || 'prepare';
 if (mode === 'prepare') {
   await preparer();
-  // hygiène : ne garder que 15 jours d'images
+  // hygiène : ne garder que 15 jours d'images (45 fichiers à 3 visuels/jour)
   const fichiers = fs.readdirSync('static/reseaux').filter(f => f.endsWith('.jpg')).sort();
-  for (const vieux of fichiers.slice(0, Math.max(0, fichiers.length - 15))) {
+  for (const vieux of fichiers.slice(0, Math.max(0, fichiers.length - 45))) {
     fs.unlinkSync(path.join('static/reseaux', vieux));
     console.log('Nettoyage image ancienne:', vieux);
   }
