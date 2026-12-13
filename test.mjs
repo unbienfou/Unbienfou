@@ -11,16 +11,20 @@ const api = async (path, opts) => {
 const STYLE = 'Warm flat vector illustration in a consistent editorial style: cream background (#fffaf2), sage green (#6d8f68), coral (#e88a6a), peach (#f0a56a) and cocoa brown (#6b4a35) accents, soft rounded organic shapes, gentle sunlight, minimal detail, cozy optimistic mood, absolutely no text, no words, no letters, no logos, no photorealism, landscape card format 16:9.';
 const INSTR = 'You are the illustration generator for the French good-news website Un bien fou (unbienfou.fr). For each user message describing a news article (title, excerpt, category), use the image generation tool to produce EXACTLY ONE image: a concrete, positive scene derived from the article description. Fixed style, never change it: ' + STYLE + ' Absolutely never include text, words, letters, logos or photorealism. Never depict real identifiable people.';
 const fs = await import('node:fs');
-// Round 3 : file_id est un UUID simple (ex. 933c5b5a-1c47-4cdd-84f6-f32526bd161b)
-const findFileIds = (o, acc) => {
-  if (!o || typeof o !== 'object') return acc;
-  if (Array.isArray(o)) { o.forEach(x => findFileIds(x, acc)); return acc; }
-  for (const [k, v] of Object.entries(o)) {
-    if (typeof v === 'string' && k === 'file_id') acc.push(v);
-    else if (typeof v === 'string' && (k === 'image' || k === 'file') && /^(myfi|file-|img|fal|[0-9a-f]{8}-[0-9a-f]{4}-)/i.test(v)) acc.push(v);
-    else findFileIds(v, acc);
+// Round 4 : l outil image_generation retourne une URL signee dans tool.execution.info.result
+const findImgUrl = (conv) => {
+  const urls = [];
+  for (const out of (conv?.outputs || [])){
+    if (out?.type !== 'tool.execution' || out?.name !== 'image_generation') continue;
+    let res = out?.info?.result;
+    try { res = JSON.parse(res); } catch (e) {}
+    if (res?.url) urls.push(res.url);
+    else if (typeof res === 'string' && res.startsWith('http')) urls.push(res);
+    // message.output en markdown ![...](url)
+    const txt = out?.content;
+    if (typeof txt === 'string') { const m = txt.match(/!\[[^\]]*\]\((https?:\/\/[^)]+)\)/); if (m) urls.push(m[1]); }
   }
-  return acc;
+  return [...new Set(urls)];
 };
 (async () => {
   const scenes = [
@@ -36,12 +40,12 @@ const findFileIds = (o, acc) => {
       inputs: [{ role: 'user', content: INSTR + '\n\n' + scenes[i] }]
     })});
     fs.writeFileSync('test-imagegen-out/conv-' + (i+1) + '.json', JSON.stringify(conv, null, 2));
-    const ids = [...new Set(findFileIds(conv, []))];
-    console.log('IDs de fichier detectes : ' + JSON.stringify(ids));
-    if (ids.length){
-      const fid = ids[0];
+    const urls = findImgUrl(conv);
+    console.log('URLs d image detectees : ' + urls.length);
+    if (urls.length){
+      const url = urls[0];
       try {
-        const dl = await fetch('https://api.mistral.ai/v1/files/' + fid + '/content', { headers: { 'Authorization': 'Bearer ' + KEY, 'Accept': 'application/octet-stream' } });
+        const dl = await fetch(url, { headers: { 'Accept': 'image/*' } });
         console.log('Download -> ' + dl.status + ' (' + (dl.headers.get('content-type') || '?') + ')');
         if (dl.ok){
           const buf = Buffer.from(await dl.arrayBuffer());

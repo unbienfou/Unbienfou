@@ -1,8 +1,12 @@
 ETAPE 1 : conversation directe avec outil image_generation, scene 1
 >> POST /v1/conversations -> 200
-IDs de fichier detectes : []
+URLs d image detectees : 1
+Download -> 200 (application/octet-stream)
+Illustration 1 sauvee : 346183 octets (png)
 ETAPE 2 : conversation directe avec outil image_generation, scene 2
 >> POST /v1/conversations -> 200
-IDs de fichier detectes : []
+URLs d image detectees : 1
+Download -> 200 (application/octet-stream)
+Illustration 2 sauvee : 248704 octets (png)
 TERMINE OK
 exit=0
