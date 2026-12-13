@@ -1,0 +1,93 @@
+name: Reseaux sociaux
+
+# Robot réseaux sociaux Un bien fou — prépare le kit du jour (visuel de marque + légendes),
+# publie sur X / LinkedIn / Instagram après le GO de Tony (commit de reseaux/GO.txt).
+# 9h05 Paris : préparation automatique du kit (aucune publication).
+on:
+  schedule:
+    - cron: "5 8 * * *"   # 9h05 Paris (heure d'hiver)
+  push:
+    paths: ['reseaux/GO.txt']
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'prepare ou publish'
+        type: choice
+        default: 'prepare'
+        options: [prepare, publish]
+
+concurrency:
+  group: reseaux
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Déterminer le mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "mode=prepare" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            echo "mode=publish" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=${{ inputs.mode || 'prepare' }}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Installer sharp
+        run: timeout 120 npm install --no-save --no-package-lock sharp || echo "sharp indisponible"
+
+      - name: Installer les polices maison (Gelasio, Archivo)
+        run: |
+          mkdir -p ~/.fonts
+          for f in reseaux/fonts/*.b64; do
+            base64 -d "$f" > ~/.fonts/"$(basename "$f" .b64)".ttf
+          done
+          fc-cache -f >/dev/null 2>&1 || true
+          fc-list | grep -i -E "gelasio|archivo" || echo "ATTENTION polices non détectées"
+
+      - name: Lancer le robot
+        env:
+          MODE: ${{ steps.mode.outputs.mode }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_AUTHOR: ${{ secrets.LINKEDIN_AUTHOR }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: node reseaux/reseaux.mjs
+
+      - name: Commit du kit / des résultats
+        if: always()
+        run: |
+          git config user.name "robot-unbienfou"
+          git config user.email "actions@github.com"
+          git add static/reseaux reseaux/kit.json reseaux/publish-log.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Rien à committer."
+            exit 0
+          fi
+          for i in 1 2 3; do
+            git commit -m "Kit reseaux du $(date +%d/%m/%Y)" \
+              && git pull --rebase origin main \
+              && git push origin main \
+              && exit 0
+            echo "Tentative $i KO (concourse ?) — nouvelle tentative."
+            sleep 20
+          done
+          echo "ECHEC push kit reseaux"
+          exit 1
