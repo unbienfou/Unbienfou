@@ -1,0 +1,40 @@
+{
+  "object": "conversation.response",
+  "conversation_id": "conv_01a26eb6d88377cb8a947aac8c417778",
+  "outputs": [
+    {
+      "object": "entry",
+      "type": "tool.execution",
+      "created_at": "2026-12-13T09:23:27.224591Z",
+      "completed_at": "2026-12-13T09:23:32.870770Z",
+      "model": "mistral-medium-latest",
+      "id": "tool_exec_01a26eb6db78719a8e13a89e4eaa4fb4",
+      "name": "image_generation",
+      "arguments": "{\"prompt\": \"A warm flat vector illustration in a cozy optimistic style. Scene: A young female swimmer, 14 years old, in a swimming pool, mid-motion in a butterfly stroke, surrounded by soft sunlight rays filtering through a poolside window. The pool has a sage green hue, and the background is a cream color (#fffaf2). The swimmer wears a coral (#e88a6a) swim cap and a peach (#f0a56a) swimsuit. The audience in the background is represented as minimal, abstract shapes in cocoa brown (#6b4a35), clapping and cheering. The illustration uses soft rounded organic shapes, minimal detail, and a landscape 16:9 format. No text, words, letters, logos, or photorealism.\"}",
+      "function": "generate_image",
+      "info": {
+        "result": "{\"url\": \"https://mistralaiblackforestprod.blob.core.windows.net/images/blackforest/fd12/2f55/-423/4-47cf-845d-b1b1294134bf/image.jpg?se=2026-12-13T10%3A23%3A32Z&sp=r&sv=2026-02-06&sr=b&skoid=8aae9820-8683-45ec-b557-e441def5aa94&sktid=4fbc1168-2984-4d17-af19-ac5138c2378e&skt=2026-12-13T09%3A23%3A32Z&ske=2026-12-13T10%3A23%3A32Z&sks=b&skv=2026-02-06&sig=yGi0Y2gv8d4D8edX1Ho6fE5wfri5i6qqMa4I%2Btaw8Lg%3D\"}"
+      }
+    },
+    {
+      "object": "entry",
+      "type": "message.output",
+      "created_at": "2026-12-13T09:23:33.019658Z",
+      "completed_at": "2026-12-13T09:23:34.535646Z",
+      "model": "mistral-medium-latest",
+      "id": "msg_01a26eb6f21b70d78233d7ce9b4b6426",
+      "role": "assistant",
+      "content": "Here is the illustration for your article:\n\n![Illustration](https://mistralaiblackforestprod.blob.core.windows.net/images/blackforest/fd12/2f55/-423/4-47cf-845d-b1b1294134bf/image.jpg?se=2026-12-13T10%3A23%3A32Z&sp=r&sv=2026-02-06&sr=b&skoid=8aae9820-8683-45ec-b557-e441def5aa94&sktid=4fbc1168-2984-4d17-af19-ac5138c2378e&skt=2026-12-13T09%3A23%3A32Z&ske=2026-12-13T10%3A23%3A32Z&sks=b&skv=2026-02-06&sig=yGi0Y2gv8d4D8edX1Ho6fE5wfri5i6qqMa4I%2Btaw88Lg%3D)\n\nThis image captures the essence of the article: a young swimmer in action, surrounded by a warm, encouraging atmosphere. The style aligns with your brand's guidelines."
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 435,
+    "completion_tokens": 511,
+    "total_tokens": 1238,
+    "connector_tokens": 292,
+    "connectors": {
+      "image_generation": 1
+    }
+  },
+  "guardrails": null
+}
