@@ -296,7 +296,11 @@ async function publierLinkedIn(kit, token, authorUrn) {
   });
   const postTxt = await post.text();
   if (!post.ok) throw new Error('LinkedIn posts ' + post.status + ' ' + postTxt.slice(0, 300));
-  return (JSON.parse(postTxt).id) || post.headers.get('x-restli-id');
+  // v2.4.2 (Tony 14/12) : 201 Created renvoie un corps VIDE — l'id du post est dans l'en-tête x-restli-id.
+  let idPost = post.headers.get('x-restli-id');
+  if (!idPost && postTxt) { try { idPost = JSON.parse(postTxt).id; } catch { idPost = null; } }
+  if (!idPost) throw new Error('LinkedIn posts ' + post.status + ' sans id (corps: ' + postTxt.slice(0, 150) + ')');
+  return idPost;
 }
 
 // ---------- Publication Instagram ----------
