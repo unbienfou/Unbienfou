@@ -263,23 +263,25 @@ async function publierLinkedIn(kit, token, authorUrn) {
     'X-Restli-Protocol-Version': '2.0.0',
     'Content-Type': 'application/json'
   };
-  const reg = await fetch('https://api.linkedin.com/rest/images?action=registerUpload', {
+  // v2.4 (Tony 14/12) : nouvelle API images 2026 — initializeUpload remplace registerUpload.
+  const reg = await fetch('https://api.linkedin.com/rest/images?action=initializeUpload', {
     method: 'POST', headers,
     body: JSON.stringify({
-      registerUploadRequest: {
-        owner: authorUrn,
-        recipes: ['urn:li:digitalmediaRecipe:feedshare-image'],
-        lifeCycleStateType: 'PERSISTENT'
+      initializeUploadRequest: {
+        owner: authorUrn
       }
     })
   });
   const regTxt = await reg.text();
-  if (!reg.ok) throw new Error('LinkedIn registerUpload ' + reg.status + ' [' + diag + '] ' + regTxt.slice(0, 300));
+  if (!reg.ok) throw new Error('LinkedIn initializeUpload ' + reg.status + ' [' + diag + '] ' + regTxt.slice(0, 300));
   const val = JSON.parse(regTxt).value || JSON.parse(regTxt);
-  const uploadUrl = val.uploadInstructions[0].uploadUrl;
-  const asset = val.asset;
+  const uploadUrl = val.uploadUrl;
+  const asset = val.image;
+  if (!uploadUrl || !asset) throw new Error('LinkedIn initializeUpload : reponse incomplete ' + regTxt.slice(0, 200));
   const up = await fetch(uploadUrl, { method: 'PUT', headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/octet-stream' }, body: jpeg });
-  if (!up.ok) throw new Error('LinkedIn upload binaire ' + up.status);
+  if (!up.ok) throw new Error('LinkedIn upload binaire ' + up.status + ' ' + (await up.text()).slice(0, 200));
+  // traitement asynchrone côté LinkedIn : petite pause avant le post
+  await new Promise(res => setTimeout(res, 8000));
   const post = await fetch('https://api.linkedin.com/rest/posts', {
     method: 'POST', headers,
     body: JSON.stringify({
