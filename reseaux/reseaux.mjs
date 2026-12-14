@@ -234,6 +234,24 @@ async function publierX(kit, creds) {
 
 // ---------- Publication LinkedIn ----------
 async function publierLinkedIn(kit, token, authorUrn) {
+  // v2.3 (Tony 14/12) : résolution automatique du member URN via userinfo.
+  // L'ancien URN du secret avait été construit avec le Client ID (erreur 404 registerUpload).
+  try {
+    const ui = await fetch('https://api.linkedin.com/v2/userinfo', {
+      headers: { Authorization: 'Bearer ' + token }
+    });
+    if (ui.ok) {
+      const u = await ui.json();
+      if (u && u.sub) {
+        console.log('userinfo OK — URN résolu automatiquement.');
+        authorUrn = 'urn:li:person:' + u.sub;
+      }
+    } else {
+      console.log('userinfo indisponible (' + ui.status + ') — URN du secret conservé.');
+    }
+  } catch (e) {
+    console.log('userinfo en échec — URN du secret conservé.');
+  }
   const jpeg = fs.readFileSync(kit.imagePath);
   const headers = {
     Authorization: 'Bearer ' + token,
