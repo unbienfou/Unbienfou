@@ -1,9 +1,21 @@
 {
-  "date": "2026-12-14T21:46:52.262Z",
-  "resultats": [],
-  "erreurs": [
-    "LinkedIn (Var : 680 pères Noël motards sillonnent les routes pour une bonne cause): Unexpected end of JSON input",
-    "LinkedIn (Batz-sur-Mer : Noël sous le signe de la solidarité et du partage): Unexpected end of JSON input",
-    "LinkedIn (Besançon : le travail des bénévoles associatifs mis à l’honneur): Unexpected end of JSON input"
-  ]
+  "date": "2026-12-14T21:50:59.022Z",
+  "resultats": [
+    {
+      "titre": "Var : 680 pères Noël motards sillonnent les routes pour une bonne cause",
+      "reseau": "linkedin",
+      "id": "urn:li:share:7538359832467189760"
+    },
+    {
+      "titre": "Batz-sur-Mer : Noël sous le signe de la solidarité et du partage",
+      "reseau": "linkedin",
+      "id": "urn:li:share:7538359871893635074"
+    },
+    {
+      "titre": "Besançon : le travail des bénévoles associatifs mis à l’honneur",
+      "reseau": "linkedin",
+      "id": "urn:li:share:7538359910737289216"
+    }
+  ],
+  "erreurs": []
 }
