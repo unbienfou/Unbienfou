@@ -236,6 +236,7 @@ async function publierX(kit, creds) {
 async function publierLinkedIn(kit, token, authorUrn) {
   // v2.3 (Tony 14/12) : résolution automatique du member URN via userinfo.
   // L'ancien URN du secret avait été construit avec le Client ID (erreur 404 registerUpload).
+  let diag = 'userinfo non appelé';
   try {
     const ui = await fetch('https://api.linkedin.com/v2/userinfo', {
       headers: { Authorization: 'Bearer ' + token }
@@ -243,13 +244,16 @@ async function publierLinkedIn(kit, token, authorUrn) {
     if (ui.ok) {
       const u = await ui.json();
       if (u && u.sub) {
+        diag = 'userinfo OK, URN resolu';
         console.log('userinfo OK — URN résolu automatiquement.');
         authorUrn = 'urn:li:person:' + u.sub;
-      }
+      } else diag = 'userinfo 2xx mais sans sub';
     } else {
+      diag = 'userinfo HTTP ' + ui.status;
       console.log('userinfo indisponible (' + ui.status + ') — URN du secret conservé.');
     }
   } catch (e) {
+    diag = 'userinfo exception';
     console.log('userinfo en échec — URN du secret conservé.');
   }
   const jpeg = fs.readFileSync(kit.imagePath);
@@ -270,7 +274,7 @@ async function publierLinkedIn(kit, token, authorUrn) {
     })
   });
   const regTxt = await reg.text();
-  if (!reg.ok) throw new Error('LinkedIn registerUpload ' + reg.status + ' ' + regTxt.slice(0, 300));
+  if (!reg.ok) throw new Error('LinkedIn registerUpload ' + reg.status + ' [' + diag + '] ' + regTxt.slice(0, 300));
   const val = JSON.parse(regTxt).value || JSON.parse(regTxt);
   const uploadUrl = val.uploadInstructions[0].uploadUrl;
   const asset = val.asset;
