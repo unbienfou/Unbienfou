@@ -1,1 +1,1 @@
-GO publication LinkedIn — 14/12/2026 14/12/2026 21:33 Paris — kit validé par Tony (retry 2, token OAuth w_member_social regenere)
+GO publication LinkedIn — 14/12/2026 14/12/2026 22:38 Paris — kit validé par Tony (v2.3, URN auto via userinfo)
