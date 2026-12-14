@@ -288,6 +288,7 @@ async function publierLinkedIn(kit, token, authorUrn) {
       author: authorUrn,
       commentary: kit.legendes.linkedin,
       visibility: 'PUBLIC',
+      distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
       lifecycleState: 'PUBLISHED',
       isReshareDisabledByAuthor: false,
       content: { media: { id: asset, altText: 'Illustration Un bien fou : ' + kit.titre } }
