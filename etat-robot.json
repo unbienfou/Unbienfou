@@ -1,57 +1,38 @@
 {
-  "date": "2026-12-14T06:37:05.016Z",
-  "edition": "7 h",
-  "fluxTotal": 120,
-  "fluxActifs": 118,
+  "date": "2026-12-14T22:22:35.992Z",
+  "edition": "17 h",
+  "fluxTotal": 128,
+  "fluxActifs": 121,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://www.fftri.com/actualite/feed/"
+    "https://www.fftri.com/actualite/feed/",
+    "https://www.directvelo.com/feed",
+    "https://trustmyscience.com/feed/",
+    "https://www.actu-environnement.com/rss/flux.xml",
+    "https://www.notre-planete.info/rss.xml",
+    "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 8,
-  "articlesTotal": 38,
-  "photosArticles": 32,
-  "illustrationsIA": 29,
+  "nouveauxArticles": 11,
+  "articlesTotal": 40,
+  "photosArticles": 40,
+  "illustrationsIA": 36,
   "gatesNiveau1": [],
-  "rubriquesVides": [
-    "insolite"
-  ],
+  "rubriquesVides": [],
   "titresEcartes": [
-    "[france] Votre linge ne sèche pas en hiver ? Cette méthode norvégienne pourrait vous aider",
-    "[france] Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
-    "[regions] L’OM « magnifique de solidarité » ou symbole de la faiblesse de notre L1 ? - 20 Minutes",
-    "[europe] “Apprendre à coiffer ma fille une bière à la main, il ne fallait pas rater ça”",
-    "[sport] Le PSG d&#xE9;roule, Lou Jeanmonnot et l'UBB se lancent... Le r&#xE9;cap sport du week-end",
-    "[sport] Jeux olympiques et paralympiques d'hiver 2026 de Milan-Cortina - TF1 Info",
-    "[innovation] Plus vaste que l&#8217;Himalaya, cette chaîne de montagnes géante aurait influencé l&#8217",
-    "[ecologie] Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les ",
-    "[ecologie] Que deviendra ce projet éolien initié en 2015 dans deux communes en Sarthe ? Une nouvelle ",
-    "[sante] Des scientifiques cartographient l'impact du design spatial sur la santé mentale des astro",
-    "[solidarite] [Quoi de neuf] « Réveillons la solidarité » avec la Fondation de France - www.lamarseillai",
-    "[solidarite] Léon XIV annonce la création de sept nouveaux cardinaux, dont l’archevêque de Paris",
-    "[culture] Quinté+ du lundi 14/12/2026 à Chantilly : Ferrari Fever est prêt à rugir - ParisTurf",
-    "[insolite] Antoine Albeau : « On aimerait aller à plus de 120 km/h pour battre le record du monde de ",
-    "[insolite] « Elle est déconnectée de la réalité »… C’est quoi ce « scandale de la salade » qui révolt"
-  ],
-  "newsletter": {
-    "envoisOk": 33,
-    "envoisTentes": 33,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Bourgogne-Franche-Comté : la région, « grande gagnante » des futurs EPR2",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "Besançon : le travail des bénévoles associatifs mis à l’honneur",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "Ariège : trois amis d’enfance à la tête d’un garage automobile grâce à la passio",
-        "commons": "",
-        "page": ""
-      }
-    ]
-  }
+    "[france] Ce que vous pourrez d&#xE9;sormais acheter ou non avec les titres-restaurant, dont l'utili",
+    "[france] Perpignan : la cr&#xE8;che XXL mise en place par la mairie est-elle l&#xE9;gale ?",
+    "[regions] Se rendre à Amsterdam pour 19 euros : une nouvelle ligne de train lancée dans le Pas-de-Ca",
+    "[europe] Yann Schrub de nouveau champion d’Europe de cross - Jogging international",
+    "[europe] Louis Tomlinson annonce de nouvelles dates en Europe - JustMusic.fr",
+    "[sport] Les Bleus du badminton veulent confirmer leur nouveau statut - equipedefrance.com",
+    "[innovation] La France n’est pas une invention, elle est une Histoire - Causeur",
+    "[innovation] Regards d’extinction",
+    "[ecologie] Pourquoi la France est un paradis fiscal",
+    "[sante] Comment notre cerveau résout-il des problèmes complexes ?",
+    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
+    "[solidarite] LEANA EN ECOSSE SUR LES TRACES DE HARRY POTTER",
+    "[culture] À Genève, ESI Ali offre son plus beau triomphe à Nayel Nassar - STUDFORLIFE.com",
+    "[culture] ENTRETIEN. \"Ils font r&#xEA;ver parce que ce sont tous des Indiana Jones\"&#xA0;: Bruno Sol",
+    "[insolite] Comment s’inscrire au bain des Givrés pour plonger dans l’océan Atlantique le 1er janvier "
+  ]
 }
