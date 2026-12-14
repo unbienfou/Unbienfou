@@ -1,36 +1,57 @@
 {
-  "date": "2026-12-13T21:47:12.864Z",
-  "edition": "17 h",
-  "fluxTotal": 129,
-  "fluxActifs": 126,
+  "date": "2026-12-14T06:37:05.016Z",
+  "edition": "7 h",
+  "fluxTotal": 120,
+  "fluxActifs": 118,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://www.fftri.com/actualite/feed/",
-    "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
+    "https://www.fftri.com/actualite/feed/"
   ],
-  "nouveauxArticles": 6,
+  "nouveauxArticles": 8,
   "articlesTotal": 38,
-  "photosArticles": 24,
-  "illustrationsIA": 20,
+  "photosArticles": 32,
+  "illustrationsIA": 29,
   "gatesNiveau1": [],
   "rubriquesVides": [
     "insolite"
   ],
   "titresEcartes": [
     "[france] Votre linge ne sèche pas en hiver ? Cette méthode norvégienne pourrait vous aider",
-    "[france] En images : Vous aimez les marchés de Noël ? Celui de Strasbourg est classique mais toujou",
-    "[regions] Strasbourg. En immersion avec les policiers anti-pickpockets au marché de Noël",
-    "[europe] Si Andreas Malm n’a plus droit de cité, c’est que quelque chose est en train de très mal t",
-    "[sport] EdFF &#8211; Les Bleues concèdent la défaite d&#8217;un but face aux Allemandes.",
-    "[sport] Handball. Après la victoire du HBC Nantes face au PSG : « Soixante minutes à prendre en ré",
-    "[innovation] Un message \"passe-muraille\"",
+    "[france] Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
+    "[regions] L’OM « magnifique de solidarité » ou symbole de la faiblesse de notre L1 ? - 20 Minutes",
+    "[europe] “Apprendre à coiffer ma fille une bière à la main, il ne fallait pas rater ça”",
+    "[sport] Le PSG d&#xE9;roule, Lou Jeanmonnot et l'UBB se lancent... Le r&#xE9;cap sport du week-end",
+    "[sport] Jeux olympiques et paralympiques d'hiver 2026 de Milan-Cortina - TF1 Info",
+    "[innovation] Plus vaste que l&#8217;Himalaya, cette chaîne de montagnes géante aurait influencé l&#8217",
     "[ecologie] Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les ",
     "[ecologie] Que deviendra ce projet éolien initié en 2015 dans deux communes en Sarthe ? Une nouvelle ",
-    "[sante] Bonne nouvelle : dans cette ville bretonne, le cabinet d’ophtalmologie a trouvé un médecin",
-    "[solidarite] Sauvetage sportif : l'AASS d'Agde file à Istres pour les championnats de France - Echo des",
-    "[solidarite] SERENA RENCONTRE JUL",
-    "[culture] “Dune 3” contre “Avengers : Doomsday” : pourquoi Dunesday est LE moment de l’année à Holly",
-    "[insolite] Frères sur France 2 : de quelle incroyable histoire vraie ce film est-il inspiré ? - Télé ",
+    "[sante] Des scientifiques cartographient l'impact du design spatial sur la santé mentale des astro",
+    "[solidarite] [Quoi de neuf] « Réveillons la solidarité » avec la Fondation de France - www.lamarseillai",
+    "[solidarite] Léon XIV annonce la création de sept nouveaux cardinaux, dont l’archevêque de Paris",
+    "[culture] Quinté+ du lundi 14/12/2026 à Chantilly : Ferrari Fever est prêt à rugir - ParisTurf",
+    "[insolite] Antoine Albeau : « On aimerait aller à plus de 120 km/h pour battre le record du monde de ",
     "[insolite] « Elle est déconnectée de la réalité »… C’est quoi ce « scandale de la salade » qui révolt"
-  ]
+  ],
+  "newsletter": {
+    "envoisOk": 33,
+    "envoisTentes": 33,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "Bourgogne-Franche-Comté : la région, « grande gagnante » des futurs EPR2",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "Besançon : le travail des bénévoles associatifs mis à l’honneur",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "Ariège : trois amis d’enfance à la tête d’un garage automobile grâce à la passio",
+        "commons": "",
+        "page": ""
+      }
+    ]
+  }
 }
