@@ -1,1 +1,1 @@
-GO publication LinkedIn — 14/12/2026 14/12/2026 22:45 Paris — kit validé par Tony (v2.4.1, distribution)
+GO publication LinkedIn — 14/12/2026 14/12/2026 22:50 Paris — kit validé par Tony (v2.4.2, lecture x-restli-id)
