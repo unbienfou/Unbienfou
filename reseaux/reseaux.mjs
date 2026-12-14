@@ -38,7 +38,8 @@ function extraireArticles() {
 // v2 (Tony 13/12 : « au moins 3 visuels ») : la une + 2 articles.
 // Règle : hero d'abord ; puis priorité aux articles vérifiés AVEC photo, en variant la rubrique.
 const NB_VISUELS = 3;
-function choisirArticles(articles) {
+function choisirArticles(articlesTous) {
+  const articles = filtrerExclusions(articlesTous);
   const pris = [];
   const rubriquesPrises = new Set();
   const hero = articles.find(a => a.hero === true) || articles[0];
@@ -50,6 +51,24 @@ function choisirArticles(articles) {
     pris.push(a); rubriquesPrises.add(a.cat);
   }
   return pris.slice(0, NB_VISUELS);
+}
+
+// ---------- Exclusions crédibilité (règle Tony 14/12 : jamais diffuser une mauvaise information) ----------
+// reseaux/exclusions.txt : 1 mot-clé par ligne (insensible à la casse, lignes # = commentaires).
+// Tout article dont le TITRE contient un mot-clé est écarté du kit, AVANT même le choix du hero.
+function chargerExclusions() {
+  try {
+    return fs.readFileSync('reseaux/exclusions.txt', 'utf8')
+      .split(/\r?\n/).map(l => l.trim())
+      .filter(l => l && !l.startsWith('#'));
+  } catch { return []; }
+}
+function filtrerExclusions(articles) {
+  const exclus = chargerExclusions();
+  if (!exclus.length) return articles;
+  const gardes = articles.filter(a => !exclus.some(k => String(a.title || '').toLowerCase().includes(k.toLowerCase())));
+  if (!gardes.length) throw new Error('Tous les articles exclus par exclusions.txt');
+  return gardes;
 }
 
 // ---------- Texte ----------
