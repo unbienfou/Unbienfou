@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1796711629163,
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNUs3alNEMFFzRHZ4U3Z6QklsZFRVMXAxLVdwckdDTm9JcG5QdU5NWlBoT21Wcl9qdC1tNFc4MDF5bmZXRzZyc3k1NjB4VzdHSC1lbU5xRUx0M0ZiUDBtSlRxaVpzTTRFVHlUVF80cnZJZHBMc1oxTThvQ1U4LUZvcWg4bkMwRUo3ZzFiZmxjbkYxNlg2VlZUdWx6dlBZMHA1UG1oeGU4OGlJSlVwd1VxV0VCS0RLUEFMUGNZU3g5VHZKZVpHd2VQX3NSWlNsXzRhekExdU50SmxMdlhVWFFKQ2xqSmZTWE1RVG5DSlhTbFFsbk16UUVNMGJvZTZrdDNVYXNLZg?oc=5",
-    "texte": "une voiture solaire à 5 € de consommation mensuelle inventée par un local Un Breton a conçu une voiture solaire dont la consommation mensuelle s’élève à seulement 5 €. Un modèle économique et écologique."
-  },
-  {
-    "ts": 1796711629163,
-    "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/mariage-au-gout-d-orange-le-film-choral-bouleversant-de-christophe-honore_8301069.html",
-    "texte": "cinéma : « Mariage au goût d’orange », le film choral bouleversant de Christophe Honoré Le nouveau film de Christophe Honoré, « Mariage au goût d’orange », est salué par la critique pour son approche poétique et humaine."
-  },
-  {
-    "ts": 1796711629163,
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMTBKYmhiUnZmXzE3OXVQZGdXMVQzdkM3WEU0aEVnZkN0d3Z6SS1nOXdXNjV0eTNVcTNHTzQ0S3Y5SURrZ3hQajNWMkNnQnhMMDNQaks1ZDJfVE9Xbm5jbUlzTTJwRnJGcjF1cTlYelFiM2JKVGFzaEktUmF0b25xNWVYWDA3cXRsSE1nMDJSUUhVWi1xMVI4dTdzV2RVM3Vxb3FrYkxpVUJOWldfUmhEajdFSFBXYzA?oc=5",
-    "texte": "Handball féminin : record historique pour Danila So Delgado L’Espagne a marqué l’histoire du handball féminin avec une performance exceptionnelle. Danila So Delgado a inscrit 22 buts lors d’un match contre son adversaire à l’Euro."
-  },
-  {
     "ts": 1796798126005,
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEk3Z0t0MkdWY1Z6Z2ZMRWxKMUxYUFJWeEw3RG1zYk1GdGZFLXlTRU5mYURlMjBlRDVZWkNpQnZXemxxR0lILTktWVRjMlJ4elNvVWpqeDhsV0R4NXl6QlNpc2RtcWhKNm5Xbm5hT0swTENta1VBYURIVnEtN2FZWW1GamFDTUJsUFg1NmVIRHhPalFiamZXZ2V3Tld1S29yRV9kZ1VUcmRwN2ZXMkEwRm9UUm9YbWtYZ29HMUdkZUoxZThSM0VpZVo5VQ?oc=5",
     "texte": "Montpellier : la start-up OùSoigner remporte le prix de l’Innovation Territoriale La start-up montpelliéraine OùSoigner a été récompensée au Salon des maires de France 2026 pour son outil d’orientation des patients vers les professionnels de santé."
@@ -103,5 +88,20 @@
     "ts": 1797230264647,
     "url": "https://www.ladepeche.fr/2026/12/13/portrait-tu-viens-tu-nas-pas-le-choix-comment-trois-amis-denfance-se-sont-retrouves-a-la-tete-dun-garage-automobile-en-ariege-13698278.php",
     "texte": "Ariège : trois amis d’enfance à la tête d’un garage automobile grâce à la passion et l’entraide Un trio d’amis a transformé leur passion en succès professionnel. Leur garage automobile est aujourd’hui une référence locale."
+  },
+  {
+    "ts": 1797316634664,
+    "url": "https://www.franceinfo.fr/environnement/crise-climatique/les-50-sites-industriels-francais-les-plus-emetteurs-ont-diminue-leurs-emissions-de-34-depuis-2019-selon-un-rapport_8329362.html",
+    "texte": "france : les 50 sites industriels les plus émetteurs réduisent leurs émissions de 34 % depuis 2019 Un rapport révèle une baisse significative des émissions de CO2 pour les sites industriels français les plus polluants. Une avancée majeure pour la transition écologique."
+  },
+  {
+    "ts": 1797316634664,
+    "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/entretien-j-aime-photographier-des-gens-de-dos-que-l-on-puisse-imaginer-comme-en-chanson-je-laisse-une-zone-a-colorier-vincent-delerm-raconte-ses-cliches-en-mode-mineur-dans-like_8321550.html",
+    "texte": "france : vincent delerm raconte ses clichés en mode mineur dans un nouvel album Le chanteur Vincent Delerm sort un nouvel album où il explore des thèmes intimes et poétiques. Une œuvre qui séduit par sa sensibilité."
+  },
+  {
+    "ts": 1797316634664,
+    "url": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261214-ligue-1-malgr%C3%A9-les-contraintes-l-om-est-au-rendez-vous",
+    "texte": "Football : l’OM maintient son niveau en Ligue 1 Le club marseillais prouve sa capacité à performer malgré les défis logistiques. Une démonstration de résilience qui rassure ses supporters."
   }
 ]

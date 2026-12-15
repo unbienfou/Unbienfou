@@ -1,38 +1,61 @@
 {
-  "date": "2026-12-14T22:22:35.992Z",
-  "edition": "17 h",
-  "fluxTotal": 128,
-  "fluxActifs": 121,
+  "date": "2026-12-15T06:36:56.364Z",
+  "edition": "7 h",
+  "fluxTotal": 122,
+  "fluxActifs": 119,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
-    "https://www.directvelo.com/feed",
-    "https://trustmyscience.com/feed/",
-    "https://www.actu-environnement.com/rss/flux.xml",
-    "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 11,
-  "articlesTotal": 40,
-  "photosArticles": 40,
-  "illustrationsIA": 36,
-  "gatesNiveau1": [],
+  "nouveauxArticles": 12,
+  "articlesTotal": 34,
+  "photosArticles": 34,
+  "illustrationsIA": 30,
+  "gatesNiveau1": [
+    {
+      "titre": "Cross-country : Yann Schrub sacré champion d’Europe",
+      "raisons": "titre sportif sans discipline nommee"
+    }
+  ],
   "rubriquesVides": [],
   "titresEcartes": [
-    "[france] Ce que vous pourrez d&#xE9;sormais acheter ou non avec les titres-restaurant, dont l'utili",
-    "[france] Perpignan : la cr&#xE8;che XXL mise en place par la mairie est-elle l&#xE9;gale ?",
-    "[regions] Se rendre à Amsterdam pour 19 euros : une nouvelle ligne de train lancée dans le Pas-de-Ca",
-    "[europe] Yann Schrub de nouveau champion d’Europe de cross - Jogging international",
-    "[europe] Louis Tomlinson annonce de nouvelles dates en Europe - JustMusic.fr",
-    "[sport] Les Bleus du badminton veulent confirmer leur nouveau statut - equipedefrance.com",
-    "[innovation] La France n’est pas une invention, elle est une Histoire - Causeur",
-    "[innovation] Regards d’extinction",
-    "[ecologie] Pourquoi la France est un paradis fiscal",
-    "[sante] Comment notre cerveau résout-il des problèmes complexes ?",
-    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
-    "[solidarite] LEANA EN ECOSSE SUR LES TRACES DE HARRY POTTER",
-    "[culture] À Genève, ESI Ali offre son plus beau triomphe à Nayel Nassar - STUDFORLIFE.com",
-    "[culture] ENTRETIEN. \"Ils font r&#xEA;ver parce que ce sont tous des Indiana Jones\"&#xA0;: Bruno Sol",
-    "[insolite] Comment s’inscrire au bain des Givrés pour plonger dans l’océan Atlantique le 1er janvier "
-  ]
+    "[france] Artichaut, oignon de Roscoff, blé noir… Ses glaces sentent bon la Bretagne et empilent les",
+    "[france] Procès Bolloré: le milliardaire s'explique sur le recrutement du demi-frère de Faure Gnass",
+    "[regions] Météo dans les Hauts-de-France pour ce mardi 15 décembre : calme mais nuageux ! - France 3",
+    "[europe] Déflagration d'une usine en Serbie : les recherches de survivants se poursuivent",
+    "[europe] Premier marathon IKEA en Angleterre : 42 km au milieu des meubles pour la bonne cause",
+    "[sport] TOUR DE LA PLANÈTE BAD – Lundi 14 décembre",
+    "[innovation] Sommeil et magnésium : cinq aliments tout simples à intégrer au dîner pour couvrir vos bes",
+    "[innovation] Qu’est-ce que la cryptographie postquantique, et pourquoi une telle panique ?",
+    "[ecologie] Au moins 62 morts dans un s&#xE9;isme en Chine",
+    "[sante] « Ma santé mentale n’allait plus très bien » : Shana Mendes, Miss France 2027, raconte sa ",
+    "[sante] VRAI OU FAUX. La carte d'invalidit&#xE9;, utilis&#xE9;e par les personnes handicap&#xE9;es",
+    "[solidarite] Victoire Nicolle succède à Ericka Cogne à la Direction générale de Télémaque",
+    "[culture] L’Arcom inflige 650 000 euros d’amende à CNews, un record pour la chaîne contrôlée par Bol",
+    "[culture] CHI de Genève : Nayel Nassar remporte le Grand Prix - rts.ch",
+    "[insolite] XV de France : “L’éviction de William Servat est brutale et surprenante”, réagit Heymans -"
+  ],
+  "newsletter": {
+    "envoisOk": 33,
+    "envoisTentes": 33,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "france : les 50 sites industriels les plus émetteurs réduisent leurs émissions d",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "france : vincent delerm raconte ses clichés en mode mineur dans un nouvel album",
+        "commons": "",
+        "page": ""
+      },
+      {
+        "article": "Football : l’OM maintient son niveau en Ligue 1",
+        "commons": "",
+        "page": ""
+      }
+    ]
+  }
 }
