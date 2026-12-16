@@ -6,8 +6,89 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:01:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:22:54 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Grand Est : des jardiniers pirates plantent des arbres fruitiers pour tous près de Strasbourg</title>
+      <description><![CDATA[Depuis plusieurs années, un collectif de jardiniers alsaciens transforme des espaces urbains en vergers accessibles à tous. Leur objectif : rendre la nature comestible et gratuite pour les habitants.]]></description>
+      <link>https://actu.fr/grand-est/schiltigheim_67447/pres-de-strasbourg-ces-jardiniers-pirates-plantent-des-arbres-et-arbustes-fruitiers-pour-tous_65189118.html</link>
+      <guid isPermaLink="true">https://actu.fr/grand-est/schiltigheim_67447/pres-de-strasbourg-ces-jardiniers-pirates-plantent-des-arbres-et-arbustes-fruitiers-pour-tous_65189118.html</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://actu.fr/grand-est/schiltigheim_67447/pres-de-strasbourg-ces-jardiniers-pirates-plantent-des-arbres-et-arbustes-fruitiers-pour-tous_65189118.html">Un bien fou (Actu.fr)</source>
+    </item>
+    <item>
+      <title>Le goudron remplacé par une roche volcanique dans le massif de l’Estérel</title>
+      <description><![CDATA[Dans le massif de l’Estérel, les routes sont progressivement recouvertes d’une roche volcanique locale, plus écologique et durable que le goudron. Une initiative qui réduit l’empreinte carbone des travaux.]]></description>
+      <link>https://www.franceinfo.fr/environnement/c-est-vraiment-l-ideal-dans-le-massif-de-l-esterel-le-goudron-est-remplace-progressivement-par-une-roche-volcanique-locale_8332107.html#xtor=RSS-3-%5Benvironnement%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/environnement/c-est-vraiment-l-ideal-dans-le-massif-de-l-esterel-le-goudron-est-remplace-progressivement-par-une-roche-volcanique-locale_8332107.html#xtor=RSS-3-%5Benvironnement%5D</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://www.franceinfo.fr/environnement/c-est-vraiment-l-ideal-dans-le-massif-de-l-esterel-le-goudron-est-remplace-progressivement-par-une-roche-volcanique-locale_8332107.html#xtor=RSS-3-%5Benvironnement%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Handball : l’équipe de France domine la Croatie et se rapproche des demi-finales de l’Euro</title>
+      <description><![CDATA[Les Bleus ont remporté une victoire décisive contre la Croatie lors du Championnat d’Europe de handball. Une performance qui relance leurs espoirs de qualification pour les demi-finales.]]></description>
+      <link>https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-domine-la-croatie-et-peut-encore-esperer-se-qualifier-pour-les-demi-finales-de-l-euro_8332341.html#xtor=RSS-3-%5Bsports%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-domine-la-croatie-et-peut-encore-esperer-se-qualifier-pour-les-demi-finales-de-l-euro_8332341.html#xtor=RSS-3-%5Bsports%5D</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Sport</category>
+      <source url="https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-domine-la-croatie-et-peut-encore-esperer-se-qualifier-pour-les-demi-finales-de-l-euro_8332341.html#xtor=RSS-3-%5Bsports%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Communication : des physiciens inventent la communication par gravité</title>
+      <description><![CDATA[Une équipe de physiciens a réussi à transmettre un message en utilisant des ondes gravitationnelles. Une première mondiale qui ouvre de nouvelles perspectives pour les communications spatiales.]]></description>
+      <link>https://www.franceinfo.fr/sciences/des-physiciens-inventent-la-communication-par-gravite_8332239.html#xtor=RSS-3-%5Bsciences%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/sciences/des-physiciens-inventent-la-communication-par-gravite_8332239.html#xtor=RSS-3-%5Bsciences%5D</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <source url="https://www.franceinfo.fr/sciences/des-physiciens-inventent-la-communication-par-gravite_8332239.html#xtor=RSS-3-%5Bsciences%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Biodiversité : en Bourgogne, des séances de cinéma sur le loup et le lynx maintenues malgré les pressions</title>
+      <description><![CDATA[Malgré des pressions locales, des associations ont réussi à maintenir des séances de cinéma sur la biodiversité en Bourgogne. Une victoire pour la sensibilisation à la protection des espèces.]]></description>
+      <link>https://vert.eco/biodiversite/cadavres-de-moutons-et-pressions-en-bourgogne-des-seances-de-cinema-sur-le-loup-et-le-lynx-annulees/</link>
+      <guid isPermaLink="true">https://vert.eco/biodiversite/cadavres-de-moutons-et-pressions-en-bourgogne-des-seances-de-cinema-sur-le-loup-et-le-lynx-annulees/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://vert.eco/biodiversite/cadavres-de-moutons-et-pressions-en-bourgogne-des-seances-de-cinema-sur-le-loup-et-le-lynx-annulees/">Un bien fou (Vert.eco)</source>
+    </item>
+    <item>
+      <title>Cinéma : Dany Boon de retour sur scène avec un nouveau spectacle après sept ans d’absence</title>
+      <description><![CDATA[Dany Boon fait son grand retour sur scène avec un nouveau spectacle, « Je retrouve ce bonheur de faire rire ». Une performance qui confirme son statut d’humoriste préféré des Français.]]></description>
+      <link>https://www.franceinfo.fr/culture/spectacles/je-retrouve-ce-bonheur-de-faire-rire-sur-scene-un-nouveau-spectacle-de-dany-boon-apres-sept-ans-d-absence_8332146.html#xtor=RSS-3-%5Bculture%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/culture/spectacles/je-retrouve-ce-bonheur-de-faire-rire-sur-scene-un-nouveau-spectacle-de-dany-boon-apres-sept-ans-d-absence_8332146.html#xtor=RSS-3-%5Bculture%5D</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.franceinfo.fr/culture/spectacles/je-retrouve-ce-bonheur-de-faire-rire-sur-scene-un-nouveau-spectacle-de-dany-boon-apres-sept-ans-d-absence_8332146.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Insolite : un python de compagnie partage le quotidien d’une enfant de 4 ans</title>
+      <description><![CDATA[Une fillette de 4 ans partage son quotidien avec un python de compagnie, un animal rare et fascinant. Une histoire qui intrigue et fascine les internautes.]]></description>
+      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWRwZ3FkQVVoMXBNMDlQLUtWT01kbXRoazQ0SzMxSUs0VnVOdkFEZFlOeEZJcXRMcEFjM0Z3S2FhTFF3eFI0NHVKREplZ25XclNqNGlDRjZPdHk1Y24xbEp2TVRfQXM3QW8zZ1R2MklQOXRFLUtwX28wdE9tU2dhVHg1YUVNczhGTXQ5UXl5eml5YW9oT0s1RmJMRC05LTc4ekkwSGR4N3dHYTBr?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWRwZ3FkQVVoMXBNMDlQLUtWT01kbXRoazQ0SzMxSUs0VnVOdkFEZFlOeEZJcXRMcEFjM0Z3S2FhTFF3eFI0NHVKREplZ25XclNqNGlDRjZPdHk1Y24xbEp2TVRfQXM3QW8zZ1R2MklQOXRFLUtwX28wdE9tU2dhVHg1YUVNczhGTXQ5UXl5eml5YW9oT0s1RmJMRC05LTc4ekkwSGR4N3dHYTBr?oc=5</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Insolite</category>
+      <source url="https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWRwZ3FkQVVoMXBNMDlQLUtWT01kbXRoazQ0SzMxSUs0VnVOdkFEZFlOeEZJcXRMcEFjM0Z3S2FhTFF3eFI0NHVKREplZ25XclNqNGlDRjZPdHk1Y24xbEp2TVRfQXM3QW8zZ1R2MklQOXRFLUtwX28wdE9tU2dhVHg1YUVNczhGTXQ5UXl5eml5YW9oT0s1RmJMRC05LTc4ekkwSGR4N3dHYTBr?oc=5">Un bien fou (20 Minutes)</source>
+    </item>
+    <item>
+      <title>L'Europe accélère sur les voitures électriques, mais les batteries restent majoritairement asiatiques</title>
+      <description><![CDATA[Les usines européennes se multiplient pour répondre à la demande croissante en véhicules électriques. Pourtant, la dépendance aux batteries produites en Asie reste un défi majeur pour le continent.]]></description>
+      <link>https://news.google.com/rss/articles/CBMikwJBVV95cUxNY2d1UHF3dnVUNGlDa3NCUjJKQWMxLW9ycWxWaERLRTNINTFLTGVtak9KYUQxWHJPS01hY0ZOLWN6WG5jUFJhVmVhb0RmZ1l6WGNMWDhVNDZiRlRRMmRLcG9ZeGdLdUN1eWlBX0ZhNno5ZmVza0MwdkViamFrajJ2Q3NNMWZiQ2lWeVZVYVp2eHlibndveWh1U2lvTW5SMXRnWklRelVfNWk5bWdnS3BWZWtXRTl0NkFqLWF1Q0x4QklnNWh0VXhUUmYwaGtKSXJCRjB4cFhLNHJQTkZlQ1pwN1FSLUJacnBUYUVQQ0hGTjRJSlktT3lSUjQydXVZMXdENFh6TWRWMVpRM0ZCT1hiVWgyRQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMikwJBVV95cUxNY2d1UHF3dnVUNGlDa3NCUjJKQWMxLW9ycWxWaERLRTNINTFLTGVtak9KYUQxWHJPS01hY0ZOLWN6WG5jUFJhVmVhb0RmZ1l6WGNMWDhVNDZiRlRRMmRLcG9ZeGdLdUN1eWlBX0ZhNno5ZmVza0MwdkViamFrajJ2Q3NNMWZiQ2lWeVZVYVp2eHlibndveWh1U2lvTW5SMXRnWklRelVfNWk5bWdnS3BWZWtXRTl0NkFqLWF1Q0x4QklnNWh0VXhUUmYwaGtKSXJCRjB4cFhLNHJQTkZlQ1pwN1FSLUJacnBUYUVQQ0hGTjRJSlktT3lSUjQydXVZMXdENFh6TWRWMVpRM0ZCT1hiVWgyRQ?oc=5</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Europe</category>
+      <source url="https://news.google.com/rss/articles/CBMikwJBVV95cUxNY2d1UHF3dnVUNGlDa3NCUjJKQWMxLW9ycWxWaERLRTNINTFLTGVtak9KYUQxWHJPS01hY0ZOLWN6WG5jUFJhVmVhb0RmZ1l6WGNMWDhVNDZiRlRRMmRLcG9ZeGdLdUN1eWlBX0ZhNno5ZmVza0MwdkViamFrajJ2Q3NNMWZiQ2lWeVZVYVp2eHlibndveWh1U2lvTW5SMXRnWklRelVfNWk5bWdnS3BWZWtXRTl0NkFqLWF1Q0x4QklnNWh0VXhUUmYwaGtKSXJCRjB4cFhLNHJQTkZlQ1pwN1FSLUJacnBUYUVQQ0hGTjRJSlktT3lSUjQydXVZMXdENFh6TWRWMVpRM0ZCT1hiVWgyRQ?oc=5">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Des images choquantes poussent à boycotter le saumon norvégien en supermarché</title>
+      <description><![CDATA[La diffusion de vidéos révélant des conditions d'élevage préoccupantes incite à repenser l'achat de ce produit. Des alternatives locales et durables émergent pour préserver la biodiversité marine.]]></description>
+      <link>https://www.franceinfo.fr/environnement/biodiversite/animaux/bien-etre-animal/foodwatch-appelle-a-retirer-le-saumon-de-norvege-des-rayons-apres-la-diffusion-d-images-chocs_8332218.html#xtor=RSS-3-%5Benvironnement%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/environnement/biodiversite/animaux/bien-etre-animal/foodwatch-appelle-a-retirer-le-saumon-de-norvege-des-rayons-apres-la-diffusion-d-images-chocs_8332218.html#xtor=RSS-3-%5Benvironnement%5D</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://www.franceinfo.fr/environnement/biodiversite/animaux/bien-etre-animal/foodwatch-appelle-a-retirer-le-saumon-de-norvege-des-rayons-apres-la-diffusion-d-images-chocs_8332218.html#xtor=RSS-3-%5Benvironnement%5D">Un bien fou (Presse francaise)</source>
+    </item>
     <item>
       <title>Charente-Maritime : l’année 2026 en images par Jean-Christophe Sounalet</title>
       <description><![CDATA[Le photographe Jean-Christophe Sounalet a capturé en images les moments forts de l’année 2026 en Charente-Maritime. Une rétrospective visuelle qui met en lumière la diversité des paysages et des événements locaux.]]></description>
@@ -88,15 +169,6 @@
       <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
       <category>Régions</category>
       <source url="https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNFoydnZBSWl4dURmTkFaNm1iSDM4RWc5UnhqUlJKMXFuTUNaNG1pRTdVcXhnMVZBQWlUOTlaUUNZcXlZWDlpZ2hhckRiQ3RrOC1NVlBIdE9vVFRWMVdZNXVYbGV1bG5Eb0hwbWxpU3A5NUQtbDFlOWo2RFBzQzdtTG5EeC1EdEUzdVJvZWxocV9uMVRIRzFOMEJ0cS1YQ2VVemt2eEQ4RkNmTFY0T0JRWUF4eUt1Xzk5ay1ERnY5TGIyd1ZqMkdSS01Wa2lXOVE1MVNWeEpYdmxrMDFDX3h4VDlSWEpOcDRUVGZobUhENA?oc=5">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Handball : l'équipe de France féminine arrache le nul face à la Suède</title>
-      <description><![CDATA[Les Bleues ont évité la défaite en égalisant dans les dernières secondes du match. Une performance encourageante avant les prochaines échéances.]]></description>
-      <link>https://www.ffhandball.fr/actualite/equipe-de-france/edff-les-bleues-se-font-peur-mais-arrachent-le-nul-face-a-la-suede/</link>
-      <guid isPermaLink="true">https://www.ffhandball.fr/actualite/equipe-de-france/edff-les-bleues-se-font-peur-mais-arrachent-le-nul-face-a-la-suede/</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://www.ffhandball.fr/actualite/equipe-de-france/edff-les-bleues-se-font-peur-mais-arrachent-le-nul-face-a-la-suede/">Un bien fou (Fédération Française de Handball)</source>
     </item>
     <item>
       <title>Basket : la NBA salue la performance exceptionnelle de Victor Wembanyama</title>
@@ -205,78 +277,6 @@
       <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
       <category>Solidarité</category>
       <source url="https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOERfSk50Z3I3MnduNXM5LTd3VzBFdmR5dWt2cGFreDFTYU5KQmtTRC1qR3V2UFR4emtnajRueGtDd3ZodGRpTDdIMmhZZVZRVkpJWHRkZTY0QVdJQTBaWGtjN0RmRnk3SGlyMGl2dG1CTVdjTkpOdEhHYWpTdjVXQTg3cllLSFduQ0tUVkNhaGZRSTBhUXNPNnJQZERWU1ppMUJoaDlOekdaRm9fQVA0ODFmaV8telVNdDMzMTNrRWs3N0RpSjRnc0Fya1g1LUs2U21DejFBOFdDSXBhY21FeFk1Ni1aY1dLdkE?oc=5">Un bien fou (Actu.fr)</source>
-    </item>
-    <item>
-      <title>Culture : un film d'animation queer, « Bouchra », séduit par sa conception composite</title>
-      <description><![CDATA[Le film « Bouchra », mêlant animation et collage, est salué pour son originalité. Une œuvre qui marque l'émergence de nouvelles formes narratives.]]></description>
-      <link>https://www.telerama.fr/cinema/bouchra-un-film-d-animation-queer-a-la-conception-composite-c-est-une-sorte-d-enorme-collage-7034362.php</link>
-      <guid isPermaLink="true">https://www.telerama.fr/cinema/bouchra-un-film-d-animation-queer-a-la-conception-composite-c-est-une-sorte-d-enorme-collage-7034362.php</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.telerama.fr/cinema/bouchra-un-film-d-animation-queer-a-la-conception-composite-c-est-une-sorte-d-enorme-collage-7034362.php">Un bien fou (Télérama)</source>
-    </item>
-    <item>
-      <title>Culture : YouTube, TikTok et Instagram augmentent leurs dépenses dans la création audiovisuelle française</title>
-      <description><![CDATA[Les plateformes numériques s'engagent à investir davantage dans les contenus français. Une avancée pour l'industrie audiovisuelle locale.]]></description>
-      <link>https://www.telerama.fr/television/youtube-tiktok-et-instagram-contraints-d-augmenter-leurs-depenses-dans-la-creation-audiovisuelle-francaise-7034360.php</link>
-      <guid isPermaLink="true">https://www.telerama.fr/television/youtube-tiktok-et-instagram-contraints-d-augmenter-leurs-depenses-dans-la-creation-audiovisuelle-francaise-7034360.php</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.telerama.fr/television/youtube-tiktok-et-instagram-contraints-d-augmenter-leurs-depenses-dans-la-creation-audiovisuelle-francaise-7034360.php">Un bien fou (Télérama)</source>
-    </item>
-    <item>
-      <title>Insolite : une salariée de Leclerc danse entre les sapins et fait un carton sur les réseaux</title>
-      <description><![CDATA[Une employée d'un magasin Leclerc a marqué les esprits en dansant entre les sapins de Noël. Une vidéo devenue virale qui a séduit des milliers de personnes.]]></description>
-      <link>https://www.20minutes.fr/arts-stars/insolite/4270220-20261215-salariee-leclerc-fait-carton-dansant-entre-sapins-magasin?at_medium=display&amp;amp;at_campaign=149</link>
-      <guid isPermaLink="true">https://www.20minutes.fr/arts-stars/insolite/4270220-20261215-salariee-leclerc-fait-carton-dansant-entre-sapins-magasin?at_medium=display&amp;amp;at_campaign=149</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Insolite</category>
-      <source url="https://www.20minutes.fr/arts-stars/insolite/4270220-20261215-salariee-leclerc-fait-carton-dansant-entre-sapins-magasin?at_medium=display&amp;amp;at_campaign=149">Un bien fou (20 Minutes)</source>
-    </item>
-    <item>
-      <title>Insolite : un homme roule dans une voiture décorée comme un sapin de Noël</title>
-      <description><![CDATA[Un automobiliste a transformé sa voiture en sapin de Noël ambulant. Une initiative qui a suscité l'enthousiasme des passants, malgré les gendarmes.]]></description>
-      <link>https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcVRTWktVVnh2TUMtcUdzMXNYN2dYdjNfeDh4MWFJZ3VHRTJnTHc3dU9wXzc4YkdHVUhQejFzTU1YaThHUHRJSVpLRjRXM1FhNTB1VlREZ0piS3NUSDV4bjVZcXdGTk9VM0ROc2xRMGtWcXpvajBDWVVCbTdobl9MOTBKb2pDd19oR29kb2lRSWh4LXNTcWoweEhEdUxyS1NjbGtrc21MOFF6NjMzdW1QSGtXTE1YZ0U4dkZ0b29JamNkaGZWaWRzblpGZ3lETTBQTU5fVEdNaUE1WUctYjRPd1pxVmktUk5EUF84UFJlckhLa3VncXJqVEptSUVXTXdmMExvazZlWnQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcVRTWktVVnh2TUMtcUdzMXNYN2dYdjNfeDh4MWFJZ3VHRTJnTHc3dU9wXzc4YkdHVUhQejFzTU1YaThHUHRJSVpLRjRXM1FhNTB1VlREZ0piS3NUSDV4bjVZcXdGTk9VM0ROc2xRMGtWcXpvajBDWVVCbTdobl9MOTBKb2pDd19oR29kb2lRSWh4LXNTcWoweEhEdUxyS1NjbGtrc21MOFF6NjMzdW1QSGtXTE1YZ0U4dkZ0b29JamNkaGZWaWRzblpGZ3lETTBQTU5fVEdNaUE1WUctYjRPd1pxVmktUk5EUF84UFJlckhLa3VncXJqVEptSUVXTXdmMExvazZlWnQ?oc=5</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Insolite</category>
-      <source url="https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcVRTWktVVnh2TUMtcUdzMXNYN2dYdjNfeDh4MWFJZ3VHRTJnTHc3dU9wXzc4YkdHVUhQejFzTU1YaThHUHRJSVpLRjRXM1FhNTB1VlREZ0piS3NUSDV4bjVZcXdGTk9VM0ROc2xRMGtWcXpvajBDWVVCbTdobl9MOTBKb2pDd19oR29kb2lRSWh4LXNTcWoweEhEdUxyS1NjbGtrc21MOFF6NjMzdW1QSGtXTE1YZ0U4dkZ0b29JamNkaGZWaWRzblpGZ3lETTBQTU5fVEdNaUE1WUctYjRPd1pxVmktUk5EUF84UFJlckhLa3VncXJqVEptSUVXTXdmMExvazZlWnQ?oc=5">Un bien fou (Centre Presse Aveyron)</source>
-    </item>
-    <item>
-      <title>Badminton : un tournoi local met en lumière le talent d'un joueur</title>
-      <description><![CDATA[Un joueur de badminton brille lors d’un tournoi régional. Sa performance confirme son statut de référence dans sa discipline.]]></description>
-      <link>https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU0ltNW41aE9HTUZZandDSkJmYUJZSGFOMkVMYjRocVRMRkdRTC00X3oxanZnVlFBbExSU3VTRjk5Y2dnR2pfWF9OTldHTHhvMGo1WE84SkRjUE85ZlRSMnMzUkdtTXVjbXQxWUVyUldlVmw1MjB2aGhYdVpfdmUtakhUV2RzV0tlU1NOM3ByV0tWdFNxVWxIdzh1emNYZnNMdWVOM1BnbTlsc1dXMTBIX2NNVXFtdUJJai1wSUpCeW9ld1d4NDFYcTJaaGd2YUl3dC15cFBLM3BrdnVDUkNNSjRUcmhOSWFlMHdRTmVab1VMWnlRaHFSZTJla3N0YnM?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU0ltNW41aE9HTUZZandDSkJmYUJZSGFOMkVMYjRocVRMRkdRTC00X3oxanZnVlFBbExSU3VTRjk5Y2dnR2pfWF9OTldHTHhvMGo1WE84SkRjUE85ZlRSMnMzUkdtTXVjbXQxWUVyUldlVmw1MjB2aGhYdVpfdmUtakhUV2RzV0tlU1NOM3ByV0tWdFNxVWxIdzh1emNYZnNMdWVOM1BnbTlsc1dXMTBIX2NNVXFtdUJJai1wSUpCeW9ld1d4NDFYcTJaaGd2YUl3dC15cFBLM3BrdnVDUkNNSjRUcmhOSWFlMHdRTmVab1VMWnlRaHFSZTJla3N0YnM?oc=5</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU0ltNW41aE9HTUZZandDSkJmYUJZSGFOMkVMYjRocVRMRkdRTC00X3oxanZnVlFBbExSU3VTRjk5Y2dnR2pfWF9OTldHTHhvMGo1WE84SkRjUE85ZlRSMnMzUkdtTXVjbXQxWUVyUldlVmw1MjB2aGhYdVpfdmUtakhUV2RzV0tlU1NOM3ByV0tWdFNxVWxIdzh1emNYZnNMdWVOM1BnbTlsc1dXMTBIX2NNVXFtdUJJai1wSUpCeW9ld1d4NDFYcTJaaGd2YUl3dC15cFBLM3BrdnVDUkNNSjRUcmhOSWFlMHdRTmVab1VMWnlRaHFSZTJla3N0YnM?oc=5">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Rester chez soi jusqu’au bout : une conviction gériatrique qui change la donne</title>
-      <description><![CDATA[Une approche médicale encourage à privilégier le maintien à domicile pour un vieillissement serein. Une perspective qui redonne espoir aux seniors et à leurs proches.]]></description>
-      <link>https://sante.lefigaro.fr/social/sante-publique/vieillissement-ma-conviction-de-geriatre-c-est-que-l-on-peut-rester-a-la-maison-jusqu-au-bout-20261216</link>
-      <guid isPermaLink="true">https://sante.lefigaro.fr/social/sante-publique/vieillissement-ma-conviction-de-geriatre-c-est-que-l-on-peut-rester-a-la-maison-jusqu-au-bout-20261216</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://sante.lefigaro.fr/social/sante-publique/vieillissement-ma-conviction-de-geriatre-c-est-que-l-on-peut-rester-a-la-maison-jusqu-au-bout-20261216">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Moselle : une maison pour malades en fin de vie unique en France ouvre à metz</title>
-      <description><![CDATA[Une structure dédiée aux patients en phase terminale a été inaugurée à Metz. Ce projet vise à offrir un accompagnement personnalisé et bienveillant.]]></description>
-      <link>https://www.republicain-lorrain.fr/sante/2026/12/15/unique-en-france-une-maison-pour-malades-en-fin-de-vie-ouvre-a-metz</link>
-      <guid isPermaLink="true">https://www.republicain-lorrain.fr/sante/2026/12/15/unique-en-france-une-maison-pour-malades-en-fin-de-vie-ouvre-a-metz</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="https://www.republicain-lorrain.fr/sante/2026/12/15/unique-en-france-une-maison-pour-malades-en-fin-de-vie-ouvre-a-metz">Un bien fou (Le Républicain Lorrain)</source>
-    </item>
-    <item>
-      <title>Des décorations de noël fabriquées soi-même pour un noël zéro déchet</title>
-      <description><![CDATA[Une centaine de tutoriels et idées pour créer des décorations de Noël sans dépenser un centime. Une initiative écologique et créative pour des fêtes plus responsables.]]></description>
-      <link>https://www.20minutes.fr/tempo/style/4269066-20261210-10-decorations-noel-fabriquer-depenser-centime?at_medium=display&amp;amp;at_campaign=149</link>
-      <guid isPermaLink="true">https://www.20minutes.fr/tempo/style/4269066-20261210-10-decorations-noel-fabriquer-depenser-centime?at_medium=display&amp;amp;at_campaign=149</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://www.20minutes.fr/tempo/style/4269066-20261210-10-decorations-noel-fabriquer-depenser-centime?at_medium=display&amp;amp;at_campaign=149">Un bien fou (20 Minutes)</source>
     </item>
   </channel>
 </rss>
