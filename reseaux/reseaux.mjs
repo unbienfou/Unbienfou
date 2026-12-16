@@ -363,7 +363,7 @@ async function preparer() {
 
 // v2 (Tony 13/12 : « dans un premier temps on va essayer sur LinkedIn ») :
 // liste blanche des réseaux actifs. X et Instagram restent codés mais inactifs.
-const RESEAUX_ACTIFS = ['linkedin'];
+const RESEAUX_ACTIFS = ['linkedin', 'instagram'];
 
 async function publier() {
   const aujourdhui = new Date().toISOString().slice(0, 10);
