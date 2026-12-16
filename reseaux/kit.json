@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "visuels": [
     {
-      "titre": "astronomie : une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial",
-      "rubrique": "innovation",
-      "source": "Futura-Sciences",
-      "imagePath": "static/reseaux/2026-12-15.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-15.jpg",
-      "altText": "Illustration Un bien fou : Astronomie : une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial",
+      "titre": "moselle : une maison pour malades en fin de vie unique en France ouvre à metz",
+      "rubrique": "regions",
+      "source": "Le Républicain Lorrain",
+      "imagePath": "static/reseaux/2026-12-16.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-16.jpg",
+      "altText": "Illustration Un bien fou : Moselle : une maison pour malades en fin de vie unique en France ouvre à metz",
       "legendes": {
-        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« Astronomie : une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial »\n\nDes astronomes découvrent un couple de trous noirs géants grâce à une loupe cosmique.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Astronomie : une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Astronomie : une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial\n\nDes astronomes découvrent un couple de trous noirs géants grâce à une loupe cosmique.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Moselle : une maison pour malades en fin de vie unique en France ouvre à metz »\n\nUne structure dédiée aux patients en phase terminale a été inaugurée à Metz.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Moselle : une maison pour malades en fin de vie unique en France ouvre à metz\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Moselle : une maison pour malades en fin de vie unique en France ouvre à metz\n\nUne structure dédiée aux patients en phase terminale a été inaugurée à Metz.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true
+      "publie": false
     },
     {
-      "titre": "médecine : un traitement par radio-isotopes irradie les cellules cancéreuses avec une précision chirurgicale",
-      "rubrique": "sante",
-      "source": "Le Figaro Santé",
-      "imagePath": "static/reseaux/2026-12-15-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-15-2.jpg",
-      "altText": "Illustration Un bien fou : Médecine : un traitement par radio-isotopes irradie les cellules cancéreuses avec une précision chirurgicale",
-      "legendes": {
-        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Médecine : un traitement par radio-isotopes irradie les cellules cancéreuses avec une précision chirurgicale »\n\nLes radio-isotopes agissent comme un cheval de Troie pour irradier les cellules cancéreuses en leur cœur.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Médecine : un traitement par radio-isotopes irradie les cellules cancéreuses avec une précision chirurgicale\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Médecine : un traitement par radio-isotopes irradie les cellules cancéreuses avec une précision chirurgicale\n\nLes radio-isotopes agissent comme un cheval de Troie pour irradier les cellules cancéreuses en leur cœur.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
-      },
-      "publie": true
-    },
-    {
-      "titre": "environnement : le site des anciennes Mines de Potasse d'Alsace produit désormais de l'énergie solaire",
+      "titre": "des décorations de noël fabriquées soi-même pour un noël zéro déchet",
       "rubrique": "ecologie",
-      "source": "Tecsol Quotidien",
-      "imagePath": "static/reseaux/2026-12-15-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-15-3.jpg",
-      "altText": "Illustration Un bien fou : Environnement : le site des anciennes Mines de Potasse d'Alsace produit désormais de l'énergie solaire",
+      "source": "20 Minutes",
+      "imagePath": "static/reseaux/2026-12-16-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-16-2.jpg",
+      "altText": "Illustration Un bien fou : Des décorations de noël fabriquées soi-même pour un noël zéro déchet",
       "legendes": {
-        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Environnement : le site des anciennes Mines de Potasse d'Alsace produit désormais de l'énergie solaire »\n\nL'ancien site des Mines de Potasse d'Alsace, à Wittenheim, est transformé en centrale solaire.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Environnement : le site des anciennes Mines de Potasse d'Alsace produit désormais de l'énergie solaire\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Environnement : le site des anciennes Mines de Potasse d'Alsace produit désormais de l'énergie solaire\n\nL'ancien site des Mines de Potasse d'Alsace, à Wittenheim, est transformé en centrale solaire.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Des décorations de noël fabriquées soi-même pour un noël zéro déchet »\n\nUne centaine de tutoriels et idées pour créer des décorations de Noël sans dépenser un centime.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Des décorations de noël fabriquées soi-même pour un noël zéro déchet\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Des décorations de noël fabriquées soi-même pour un noël zéro déchet\n\nUne centaine de tutoriels et idées pour créer des décorations de Noël sans dépenser un centime.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true
+      "publie": false
+    },
+    {
+      "titre": "france : 4 projets franciliens récompensés pour inventer l’industrie de demain",
+      "rubrique": "innovation",
+      "source": "Région Île-de-France",
+      "imagePath": "static/reseaux/2026-12-16-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-16-3.jpg",
+      "altText": "Illustration Un bien fou : France : 4 projets franciliens récompensés pour inventer l’industrie de demain",
+      "legendes": {
+        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« France : 4 projets franciliens récompensés pour inventer l’industrie de demain »\n\nLa région Île-de-France soutient des initiatives innovantes dans les secteurs de l'énergie, de la santé et de l'environnement.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "France : 4 projets franciliens récompensés pour inventer l’industrie de demain\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ France : 4 projets franciliens récompensés pour inventer l’industrie de demain\n\nLa région Île-de-France soutient des initiatives innovantes dans les secteurs de l'énergie, de la santé et de l'environnement.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+      },
+      "publie": false
     }
   ]
 }
