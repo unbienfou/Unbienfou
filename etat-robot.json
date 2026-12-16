@@ -1,56 +1,33 @@
 {
-  "date": "2026-12-16T06:37:57.558Z",
-  "edition": "7 h",
-  "fluxTotal": 118,
-  "fluxActifs": 115,
+  "date": "2026-12-16T16:01:17.788Z",
+  "edition": "17 h",
+  "fluxTotal": 129,
+  "fluxActifs": 127,
   "fluxMorts": [
     "https://www.fftri.com/actualite/feed/",
-    "https://news.google.com/rss/search?q=decouverte+medicale+OR+essai+prom",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 21,
-  "articlesTotal": 40,
+  "nouveauxArticles": 10,
+  "articlesTotal": 38,
   "photosArticles": 31,
-  "illustrationsIA": 27,
+  "illustrationsIA": 28,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Quiz Harry Potter : Connaissez-vous vraiment la saga ?",
-    "[france] TEMOIGNAGE FRANCETV. \"Je ne sais pas si ma grossesse pourra aller jusqu'au bout\", confie J",
-    "[regions] Metz. Un homme de 23 ans décède après un appel aux urgences : sa mère attend des réponses,",
-    "[europe] À partir du 1er janvier 2027, votre forfait mobile pourrait vous offrir davantage de gigas",
-    "[europe] L’Union européenne divisée sur la question des visas pour les touristes russes",
-    "[sport] Ossun. Badminton et loto Basket - ladepeche.fr",
-    "[innovation] PROPRIETE INTELECTUELLE - Brevet européen délivré : la licence sur le brevet français devi",
-    "[innovation] \"Plusieurs dizaines d'&#xE9;toiles filantes par heure\" : les G&#xE9;minides vous donnent r",
-    "[ecologie] Animaux de compagnie : un jour de cong&#xE9; &#xE0; leur m0rt ?",
-    "[sante] Ne quittez pas, votre médecin est un algorithme - UP Magazine",
-    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
-    "[solidarite] « Avengers : Doomsday » n’a jamais réussi à nous surprendre, malgré un excellent Robert Do",
-    "[culture] Prix littéraire : Sylvain Prudhomme reçoit le Goncourt des détenus pour son roman « De l’a",
-    "[culture] Avant d’aller voir “Dune : Troisième partie”, le récap des épisodes précédents",
-    "[insolite] Un voyage émouvant dans le temps au Salon du Collectionneur de Larçay, entre passions inso"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "cyclisme : Yann Schrub sacré champion d'Europe de cross",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "innovation : le système Galileo fête ses dix ans et se distingue des autres syst",
-        "commons": "",
-        "page": ""
-      },
-      {
-        "article": "solidarité : une brocante solidaire de l'Eure offre 13 000 euros à cinq associat",
-        "commons": "",
-        "page": ""
-      }
-    ]
-  }
+    "[france] Malawi : la mine de terres rares de Kangankunde débute sa production",
+    "[regions] Marine, doublement nommée aux Victoires de la musique 2027 ! - Delta FM",
+    "[europe] Arrêt sur images du 16 décembre 2026 : les attentions de Trump pour Xi Jinping",
+    "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+    "[sport] Intouchable en championnat, Voiron peut-il réaliser l'exploit contre l'ogre Landerneau ? -",
+    "[innovation] La perception de la durée d’un effort modifie la fatigue musculaire",
+    "[ecologie] La production agricole a chut&#xE9; de pr&#xE8;s de 6% en 2026 &#xE0; cause de la s&#xE9;c",
+    "[ecologie] &quot;Ce n&#039;est pas un cadeau&quot; : des associations très critiques sur l&#039;impac",
+    "[sante] Azerbaïdjan interdit les réseaux sociaux aux moins de 16 ans, une tendance mondiale",
+    "[solidarite] À Noël, mets du cœur dans ta hotte",
+    "[solidarite] LA PETITE ENFANCE AUX RESTOS DU CŒUR : ACCOMPAGNER LES PREMIERS PAS, SOUTENIR LES PARENTS",
+    "[culture] &quot;Ce marronnier, c&#039;est l&#039;âme du village&quot; : le plus bel arbre de France ",
+    "[insolite] Mariage émouvant de Stéphanie David, maire de Calignac, célébré par ses adjoints devant fa",
+    "[insolite] Découverte insolite dans un supermarché : la police lance un appel pour retrouver le propr"
+  ]
 }
