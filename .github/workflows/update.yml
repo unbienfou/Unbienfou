@@ -634,7 +634,15 @@ jobs:
             } catch (eP){ iaPorteKO++; console.log('Porte editoriale IA indisponible (' + String(eP.message || '').slice(0, 60) + ') : envoi quand meme avec les verrous existants.'); return true; }
           };
           let top3 = []; let photosNL = [];
-          for (const a of poolPhoto){ if (top3.length >= 3) break; if (!(await passePorteIA(a))) continue; const ph = await chercherPhotoCommons(a); if (ph){ top3.push(a); photosNL.push(ph); } }
+          // === v12.44 (GO Tony 16/12) : la newsletter REUTILISE la photo deja validee pour la carte du site ===
+          // (a.photo, attachee AVANT l envoi par chercherPhotoCarte / illustration IA v12.43, deja verifiee par l IA).
+          // La recherche Commons stricte v12.27 ne se lance que si l article n a AUCUNE photo. Fallback cactus inchange.
+          for (const a of poolPhoto){ if (top3.length >= 3) break; if (!(await passePorteIA(a))) continue; let ph = null;
+            if (a.photo && /^https:\/\//.test(String(a.photo || ''))){
+              if (String(a.photoLicence || '') === 'IA maison'){ ph = { url: String(a.photo), credit: 'Illustration : Un bien fou', licence: '', page: '', file: '(illustration maison)', origineSite: true }; }
+              else { ph = { url: String(a.photo), credit: String(a.photoCredit || 'Auteur inconnu').slice(0, 60), licence: String(a.photoLicence || 'CC'), page: String(a.photoPage || ''), file: '(photo site)', origineSite: true }; }
+            }
+            if (!ph) ph = await chercherPhotoCommons(a); if (ph){ top3.push(a); photosNL.push(ph); } }
           // Secours (GO Tony 17/11) : si moins de 3 photos, completer par les prioritaires puis le pool — cactus assume, alerte garde NL_PHOTOS. Porte editoriale appliquee aussi ici.
           for (const a of prisNL){ if (top3.length >= 3) break; if (!top3.includes(a)){ if (!(await passePorteIA(a))) continue; top3.push(a); photosNL.push(null); } }
           for (const a of poolPhoto){ if (top3.length >= 3) break; if (!top3.includes(a)){ if (!(await passePorteIA(a))) continue; top3.push(a); photosNL.push(null); } }
@@ -793,7 +801,10 @@ jobs:
           const carteArticle = (a, i) => {
           const ph = photosNL[i];
           const vignette = '<img src="' + (ph ? ph.url : CACTUS_URL) + '" alt="' + String(a.title || 'illustration').slice(0, 80).replace(/"/g, '&quot;') + '" width="92" height="92" style="display:block;width:92px;height:92px;object-fit:cover;border-radius:10px;border:1px solid #f0dfc2;" />';
-          const credit = ph ? '<p style="font-size:10px;color:#a08b78;margin:6px 0 0;font-family:Arial,sans-serif;">Photo : <a href="' + ph.page + '" style="color:#a08b78;">' + ph.credit + '</a> · ' + ph.licence + ' (Wikimedia Commons)</p>'
+          const credit = ph
+          ? (ph.page
+            ? '<p style="font-size:10px;color:#a08b78;margin:6px 0 0;font-family:Arial,sans-serif;">Photo : <a href="' + ph.page + '" style="color:#a08b78;">' + ph.credit + '</a> · ' + ph.licence + (ph.origineSite ? '' : ' (Wikimedia Commons)') + '</p>'
+            : '<p style="font-size:10px;color:#a08b78;margin:6px 0 0;font-family:Arial,sans-serif;">' + String(ph.credit || 'Illustration : Un bien fou') + '</p>')
           : '<p style="font-size:10px;color:#a08b78;margin:6px 0 0;font-family:Arial,sans-serif;">Illustration : Un bien fou</p>';
           return '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 auto 16px;"><tr>'
           + '<td width="108" valign="top" style="padding-right:14px;">' + vignette + '</td>'
