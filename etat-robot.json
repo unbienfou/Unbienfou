@@ -1,58 +1,53 @@
 {
-  "date": "2026-12-15T06:36:56.364Z",
+  "date": "2026-12-16T06:37:57.558Z",
   "edition": "7 h",
-  "fluxTotal": 122,
-  "fluxActifs": 119,
+  "fluxTotal": 118,
+  "fluxActifs": 115,
   "fluxMorts": [
-    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
+    "https://news.google.com/rss/search?q=decouverte+medicale+OR+essai+prom",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 12,
-  "articlesTotal": 34,
-  "photosArticles": 34,
-  "illustrationsIA": 30,
-  "gatesNiveau1": [
-    {
-      "titre": "Cross-country : Yann Schrub sacré champion d’Europe",
-      "raisons": "titre sportif sans discipline nommee"
-    }
-  ],
+  "nouveauxArticles": 21,
+  "articlesTotal": 40,
+  "photosArticles": 31,
+  "illustrationsIA": 27,
+  "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
-    "[france] Artichaut, oignon de Roscoff, blé noir… Ses glaces sentent bon la Bretagne et empilent les",
-    "[france] Procès Bolloré: le milliardaire s'explique sur le recrutement du demi-frère de Faure Gnass",
-    "[regions] Météo dans les Hauts-de-France pour ce mardi 15 décembre : calme mais nuageux ! - France 3",
-    "[europe] Déflagration d'une usine en Serbie : les recherches de survivants se poursuivent",
-    "[europe] Premier marathon IKEA en Angleterre : 42 km au milieu des meubles pour la bonne cause",
-    "[sport] TOUR DE LA PLANÈTE BAD – Lundi 14 décembre",
-    "[innovation] Sommeil et magnésium : cinq aliments tout simples à intégrer au dîner pour couvrir vos bes",
-    "[innovation] Qu’est-ce que la cryptographie postquantique, et pourquoi une telle panique ?",
-    "[ecologie] Au moins 62 morts dans un s&#xE9;isme en Chine",
-    "[sante] « Ma santé mentale n’allait plus très bien » : Shana Mendes, Miss France 2027, raconte sa ",
-    "[sante] VRAI OU FAUX. La carte d'invalidit&#xE9;, utilis&#xE9;e par les personnes handicap&#xE9;es",
-    "[solidarite] Victoire Nicolle succède à Ericka Cogne à la Direction générale de Télémaque",
-    "[culture] L’Arcom inflige 650 000 euros d’amende à CNews, un record pour la chaîne contrôlée par Bol",
-    "[culture] CHI de Genève : Nayel Nassar remporte le Grand Prix - rts.ch",
-    "[insolite] XV de France : “L’éviction de William Servat est brutale et surprenante”, réagit Heymans -"
+    "[france] Quiz Harry Potter : Connaissez-vous vraiment la saga ?",
+    "[france] TEMOIGNAGE FRANCETV. \"Je ne sais pas si ma grossesse pourra aller jusqu'au bout\", confie J",
+    "[regions] Metz. Un homme de 23 ans décède après un appel aux urgences : sa mère attend des réponses,",
+    "[europe] À partir du 1er janvier 2027, votre forfait mobile pourrait vous offrir davantage de gigas",
+    "[europe] L’Union européenne divisée sur la question des visas pour les touristes russes",
+    "[sport] Ossun. Badminton et loto Basket - ladepeche.fr",
+    "[innovation] PROPRIETE INTELECTUELLE - Brevet européen délivré : la licence sur le brevet français devi",
+    "[innovation] \"Plusieurs dizaines d'&#xE9;toiles filantes par heure\" : les G&#xE9;minides vous donnent r",
+    "[ecologie] Animaux de compagnie : un jour de cong&#xE9; &#xE0; leur m0rt ?",
+    "[sante] Ne quittez pas, votre médecin est un algorithme - UP Magazine",
+    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
+    "[solidarite] « Avengers : Doomsday » n’a jamais réussi à nous surprendre, malgré un excellent Robert Do",
+    "[culture] Prix littéraire : Sylvain Prudhomme reçoit le Goncourt des détenus pour son roman « De l’a",
+    "[culture] Avant d’aller voir “Dune : Troisième partie”, le récap des épisodes précédents",
+    "[insolite] Un voyage émouvant dans le temps au Salon du Collectionneur de Larçay, entre passions inso"
   ],
   "newsletter": {
-    "envoisOk": 33,
-    "envoisTentes": 33,
+    "envoisOk": 34,
+    "envoisTentes": 34,
     "erreurs": [],
     "vignettes": [
       {
-        "article": "france : les 50 sites industriels les plus émetteurs réduisent leurs émissions d",
+        "article": "cyclisme : Yann Schrub sacré champion d'Europe de cross",
         "commons": "",
         "page": ""
       },
       {
-        "article": "france : vincent delerm raconte ses clichés en mode mineur dans un nouvel album",
+        "article": "innovation : le système Galileo fête ses dix ans et se distingue des autres syst",
         "commons": "",
         "page": ""
       },
       {
-        "article": "Football : l’OM maintient son niveau en Ligue 1",
+        "article": "solidarité : une brocante solidaire de l'Eure offre 13 000 euros à cinq associat",
         "commons": "",
         "page": ""
       }
