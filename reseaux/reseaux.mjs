@@ -378,9 +378,19 @@ async function publier() {
   const resultats = [];
   const erreurs = [];
   for (const v of kit.visuels) {
-    if (v.publie) { console.log('Déjà publié :', v.titre); continue; }
+    // v2.5 (Tony 17/12) : suivi de publication PAR RÉSEAU (kit.publieReseaux) — un échec Instagram
+    // ne verrouille plus le visuel après un succès LinkedIn ; un re-GO rattrape le réseau manqué.
+    // Compatibilité : ancien kit avec publie=true (tout publié) → tous les réseaux marqués faits.
+    const faits = Array.isArray(v.publieReseaux) ? v.publieReseaux.slice()
+      : (v.publie ? ['x', 'linkedin', 'instagram'] : []);
+    if (RESEAUX_ACTIFS.every(r => faits.includes(r))) { console.log('Déjà publié :', v.titre); continue; }
+    const regler = reseau => {
+      faits.push(reseau);
+      v.publieReseaux = faits;
+      v.publie = RESEAUX_ACTIFS.every(r => faits.includes(r));
+    };
     // X (inactif v2 : RESEAUX_ACTIFS ne contient pas 'x')
-    if (RESEAUX_ACTIFS.includes('x') && process.env.X_API_KEY && process.env.X_ACCESS_TOKEN) {
+    if (RESEAUX_ACTIFS.includes('x') && !faits.includes('x') && process.env.X_API_KEY && process.env.X_ACCESS_TOKEN) {
       try {
         const id = await publierX(v, {
           key: process.env.X_API_KEY, secret: process.env.X_API_SECRET,
@@ -389,21 +399,21 @@ async function publier() {
         resultats.push({ titre: v.titre, reseau: 'x', id }); console.log('X OK —', id);
       } catch (e) { erreurs.push('X (' + v.titre + '): ' + e.message); }
     }
-    // LinkedIn (seul réseau actif v2)
-    if (RESEAUX_ACTIFS.includes('linkedin') && process.env.LINKEDIN_ACCESS_TOKEN && process.env.LINKEDIN_AUTHOR) {
+    // LinkedIn (actif, suivi par réseau v2.5)
+    if (RESEAUX_ACTIFS.includes('linkedin') && !faits.includes('linkedin') && process.env.LINKEDIN_ACCESS_TOKEN && process.env.LINKEDIN_AUTHOR) {
       try {
         const id = await publierLinkedIn(v, process.env.LINKEDIN_ACCESS_TOKEN, process.env.LINKEDIN_AUTHOR);
-        v.publie = true;
+        regler('linkedin');
         resultats.push({ titre: v.titre, reseau: 'linkedin', id }); console.log('LinkedIn OK —', id);
       } catch (e) { erreurs.push('LinkedIn (' + v.titre + '): ' + e.message); }
-    } else if (RESEAUX_ACTIFS.includes('linkedin')) {
+    } else if (RESEAUX_ACTIFS.includes('linkedin') && !faits.includes('linkedin')) {
       console.log('LinkedIn : secrets absents, ignoré.');
     }
-    // Instagram (inactif v2)
-    if (RESEAUX_ACTIFS.includes('instagram') && process.env.IG_USER_ID && process.env.IG_TOKEN) {
+    // Instagram (actif, suivi par réseau v2.5)
+    if (RESEAUX_ACTIFS.includes('instagram') && !faits.includes('instagram') && process.env.IG_USER_ID && process.env.IG_TOKEN) {
       try {
         const id = await publierInstagram(v, process.env.IG_USER_ID, process.env.IG_TOKEN);
-        v.publie = true;
+        regler('instagram');
         resultats.push({ titre: v.titre, reseau: 'instagram', id }); console.log('Instagram OK —', id);
       } catch (e) { erreurs.push('Instagram (' + v.titre + '): ' + e.message); }
     }
