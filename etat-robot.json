@@ -1,59 +1,34 @@
 {
-  "date": "2026-12-17T06:38:14.645Z",
-  "edition": "7 h",
-  "fluxTotal": 125,
-  "fluxActifs": 119,
+  "date": "2026-12-17T13:14:08.128Z",
+  "edition": "17 h",
+  "fluxTotal": 129,
+  "fluxActifs": 126,
   "fluxMorts": [
     "https://www.fftri.com/actualite/feed/",
-    "https://www.directvelo.com/feed",
-    "https://trustmyscience.com/feed/",
-    "https://www.actu-environnement.com/rss/flux.xml",
     "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 14,
+  "nouveauxArticles": 0,
   "articlesTotal": 40,
   "photosArticles": 37,
-  "illustrationsIA": 34,
-  "gatesNiveau1": [],
   "rubriquesVides": [],
+  "gatesNiveau1": [],
   "titresEcartes": [
-    "[france] Quiz Harry Potter : Connaissez-vous vraiment la saga ?",
+    "[france] Noël : Que servir avec votre viande pour changer des traditionnelles pommes dauphines ?",
     "[france] « Le prix d’un vin ne reflète pas seulement sa qualité »… À Noël, peut-on servir un bon vi",
-    "[regions] Dans ce lycée de Vire Normandie, on mange du bon et du local et la Région Normandie le rem",
-    "[europe] Banksy confirme une nouvelle fresque sur la façade d’un magasin au pays de Galles",
-    "[europe] Deux morts et plus de vingt blessés dans l’accident d’un FlixBus à destination de Paris : ",
-    "[sport] Euro 2026 de handball : les Bleues qualifiées pour les demi-finales grâce à la victoire de",
-    "[innovation] Lombalgie : les femmes confrontées à un fardeau d’invalidité plus important, les chiffres ",
-    "[innovation] Tigre Mk III : pourquoi le nouvel hélicoptère de combat français risque d’être vite dépass",
-    "[ecologie] Loi de finances pour 2027 (1/2) : ce qui a été voté en matière d'environnement - Actu-Envi",
-    "[sante] Info éco - Bilans de santé dopés à l'IA : le nouvel eldorado de la tech - France 24",
-    "[sante] Ils filment leurs proches âgés malades, mais pourquoi ?",
-    "[solidarite] 18 décembre 2026 : Journée internationale pour la dignité et les droits des migrant·es et ",
-    "[culture] On a classé tous les films de Denis Villeneuve, du cahier de brouillon au chef-d’œuvre dys",
-    "[culture] Les films au cinéma cette semaine : faut-il voir (ou pas) Avengers - Doomsday, Dune ou La ",
-    "[insolite] La France a un incroyable talent 2026 : qui sont les finalistes de la saison sur M6 ? - TV"
+    "[regions] Pas-de-Calais. Bonne nouvelle, les salariés de Klégé/Delcroix vont pouvoir reprendre leur ",
+    "[europe] France: Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence ",
+    "[sport] Basket: deux nouvelles franchises devraient intégrer la NBA",
+    "[sport] Basket-ball - Coupe de France. Le Pays Voironnais passe tout proche de l'exploit face à La",
+    "[innovation] En Afrique, des chauves-souris sont prélevées pour des collections scientifiques : des ann",
+    "[ecologie] M&#xE9;t&#xE9;o France 2 du Jeudi 17 d&#xE9;cembre 2026 &#xE0; 13h40",
+    "[ecologie] L’association Banlieues climat contrainte par la mairie de quitter ses locaux à Saint-Ouen",
+    "[sante] Vieillissement : «Ma conviction de gériatre, c’est que l’on peut rester à la maison jusqu’",
+    "[solidarite] Une soixantaine de légionnaires vont défiler dans cette commune du Tarn après la cérémonie",
+    "[solidarite] Les bénévoles associatifs à l'honneur - martinique.franceantilles.fr",
+    "[culture] Décidé à sauver son audiovisuel public, le Royaume-Uni opte pour une redevance universelle",
+    "[culture] Dans “La bola negra”, il joue et compose : Guitarricadelafuente, la pop star espagnole pro",
+    "[insolite] Versailles oubliée, cocasse ou nostalgique : une exposition vous emmène sur les traces de "
   ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "innovation : une application mobile primée pour aider les lycéens indécis sur Pa",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "culture : les stars d'\"Emily in Paris\" entrent au Musée Grévin",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+  "raison": "IA sans article exploitable (265 titres collectes)"
 }
