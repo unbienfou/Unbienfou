@@ -321,12 +321,22 @@ async function publierInstagram(kit, igUserId, igToken) {
   const t = await r.text();
   if (!r.ok) throw new Error('IG container ' + r.status + ' ' + t.slice(0, 300));
   const creationId = JSON.parse(t).id;
-  const r2 = await fetch(`https://graph.facebook.com/v21.0/${igUserId}/media_publish`, {
-    method: 'POST', body: new URLSearchParams({ creation_id: creationId, access_token: igToken })
-  });
-  const t2 = await r2.text();
-  if (!r2.ok) throw new Error('IG publish ' + r2.status + ' ' + t2.slice(0, 300));
-  return JSON.parse(t2).id;
+  // v2.6 (Tony 17/12) : « Media ID is not available » (code 9007) = conteneur pas prêt — retry 3x avec pause.
+  let idPublie = null, derniereErreur = '';
+  for (let essai = 1; essai <= 3 && !idPublie; essai++) {
+    await new Promise(res => setTimeout(res, essai === 1 ? 20000 : 30000));
+    const r2 = await fetch(`https://graph.facebook.com/v21.0/${igUserId}/media_publish`, {
+      method: 'POST', body: new URLSearchParams({ creation_id: creationId, access_token: igToken })
+    });
+    const t2 = await r2.text();
+    if (r2.ok) { idPublie = JSON.parse(t2).id; }
+    else {
+      derniereErreur = 'IG publish ' + r2.status + ' ' + t2.slice(0, 300);
+      if (!t2.includes('"code":9007')) break;
+    }
+  }
+  if (!idPublie) throw new Error(derniereErreur);
+  return idPublie;
 }
 
 // ---------- Orchestration ----------
@@ -355,6 +365,23 @@ async function preparer() {
     console.log('KIT VISUEL ' + (i + 1) + '/' + choisis.length + ' —', a.title);
     console.log('Image:', visuels[i].imageUrl);
   }
+  // v2.6 (Tony 17/12) : une réédition du jour (ex. 16h) régénère le kit — on PRÉSERVE l'état de
+  // publication des visuels déjà envoyés (comparaison par titre) pour éviter tout doublon LinkedIn/Instagram.
+  try {
+    if (fs.existsSync('reseaux/kit.json')) {
+      const ancien = JSON.parse(fs.readFileSync('reseaux/kit.json', 'utf8'));
+      if (ancien && ancien.date === cejour && Array.isArray(ancien.visuels)) {
+        const deja = new Map(ancien.visuels.map(x => [x.titre, x]));
+        for (const nv of visuels) {
+          const av = deja.get(nv.titre);
+          if (av) {
+            nv.publie = !!av.publie;
+            if (Array.isArray(av.publieReseaux)) nv.publieReseaux = av.publieReseaux;
+          }
+        }
+      }
+    }
+  } catch {}
   const kit = { date: cejour, visuels };
   fs.mkdirSync('reseaux', { recursive: true });
   fs.writeFileSync('reseaux/kit.json', JSON.stringify(kit, null, 2));
