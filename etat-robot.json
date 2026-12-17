@@ -1,33 +1,59 @@
 {
-  "date": "2026-12-16T17:22:54.049Z",
-  "edition": "17 h",
-  "fluxTotal": 129,
-  "fluxActifs": 127,
+  "date": "2026-12-17T06:38:14.645Z",
+  "edition": "7 h",
+  "fluxTotal": 125,
+  "fluxActifs": 119,
   "fluxMorts": [
     "https://www.fftri.com/actualite/feed/",
+    "https://www.directvelo.com/feed",
+    "https://trustmyscience.com/feed/",
+    "https://www.actu-environnement.com/rss/flux.xml",
+    "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 9,
-  "articlesTotal": 38,
-  "photosArticles": 34,
-  "illustrationsIA": 30,
+  "nouveauxArticles": 14,
+  "articlesTotal": 40,
+  "photosArticles": 37,
+  "illustrationsIA": 34,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Quiz Harry Potter : Connaissez-vous vraiment la saga ?",
-    "[france] Record du monde en Allemagne : un homme installe 650 sapins décorés à son domicile",
-    "[regions] Cherbourg-en-Cotentin. Une année 2026 réussie pour l'association Les Nounous ont du cœur -",
-    "[europe] Faites de l’international ! 2026 : une soirée pour célébrer l’ambition et la réussite à l’",
+    "[france] « Le prix d’un vin ne reflète pas seulement sa qualité »… À Noël, peut-on servir un bon vi",
+    "[regions] Dans ce lycée de Vire Normandie, on mange du bon et du local et la Région Normandie le rem",
+    "[europe] Banksy confirme une nouvelle fresque sur la façade d’un magasin au pays de Galles",
     "[europe] Deux morts et plus de vingt blessés dans l’accident d’un FlixBus à destination de Paris : ",
-    "[sport] Les Bleus du badminton veulent confirmer leur nouveau statut - equipedefrance.com",
-    "[innovation] Epica Awards 2026 : BETC décroche le Grand Prix Innovation avec La Poste - Stratégies",
-    "[innovation] Histoire du permis de conduire : dates clés de 1893 à 2025 - Ornikar",
-    "[ecologie] Intransigeante avec HugoDécrypte, aveugle face à CNews&#160;: le pluralisme à deux vitesse",
-    "[sante] Comment les virus tropicaux prennent pied en Suisse",
-    "[sante] Comment notre cerveau résout-il des problèmes complexes ?",
-    "[solidarite] Sauvetage sportif : les jeunes de l'AASS Agde décrochent quatre podiums aux championnats d",
-    "[culture] Avengers Doomsday : un déluge de super-héros pour magnifier le Docteur Doom",
-    "[insolite] Mariage émouvant de Stéphanie David, maire de Calignac, célébré par ses adjoints devant fa",
-    "[insolite] Un Noël insolite dans ce lieu insolite - Ouest-France"
-  ]
+    "[sport] Euro 2026 de handball : les Bleues qualifiées pour les demi-finales grâce à la victoire de",
+    "[innovation] Lombalgie : les femmes confrontées à un fardeau d’invalidité plus important, les chiffres ",
+    "[innovation] Tigre Mk III : pourquoi le nouvel hélicoptère de combat français risque d’être vite dépass",
+    "[ecologie] Loi de finances pour 2027 (1/2) : ce qui a été voté en matière d'environnement - Actu-Envi",
+    "[sante] Info éco - Bilans de santé dopés à l'IA : le nouvel eldorado de la tech - France 24",
+    "[sante] Ils filment leurs proches âgés malades, mais pourquoi ?",
+    "[solidarite] 18 décembre 2026 : Journée internationale pour la dignité et les droits des migrant·es et ",
+    "[culture] On a classé tous les films de Denis Villeneuve, du cahier de brouillon au chef-d’œuvre dys",
+    "[culture] Les films au cinéma cette semaine : faut-il voir (ou pas) Avengers - Doomsday, Dune ou La ",
+    "[insolite] La France a un incroyable talent 2026 : qui sont les finalistes de la saison sur M6 ? - TV"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "innovation : une application mobile primée pour aider les lycéens indécis sur Pa",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "culture : les stars d'\"Emily in Paris\" entrent au Musée Grévin",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }

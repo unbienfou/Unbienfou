@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1796884455119,
-    "url": "https://www.huffingtonpost.fr/culture/article/orelsan-a-l-accor-arena-on-a-assiste-au-premier-des-15-concerts-du-rappeur-et-c-etait-impressionnant_372000.html",
-    "texte": "musique : Orelsan à l’Accor Arena, un concert qui marque les esprits Orelsan a donné le premier de ses quinze concerts à l’Accor Arena. Le rappeur a livré une performance impressionnante, saluée par la critique et le public. Une soirée mémorable pour ses fans."
-  },
-  {
-    "ts": 1796884455119,
-    "url": "https://la1ere.franceinfo.fr/martinique/cyclisme-en-martinique-le-madinina-bikers-et-le-vcd-s-arment-pour-un-duel-au-sommet-1765847.html",
-    "texte": "Cyclisme : un duel intense entre le Madinina Bikers et le VCD en Martinique Une rencontre sportive qui promet d'être spectaculaire. Deux équipes locales s'affrontent dans une compétition cycliste intense."
-  },
-  {
-    "ts": 1796884455119,
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM05SRXNKUHN5Z2Fad09UcEMtSjFWYWhZREVuTEVPOHc0aDhtUWRoZVVhNkp1WF9mUF9vTjdBd0wtenFPbUZzY3k5cmJlVWlFY1V5WUtPbENCNkZQMU1yQ0F1NGZxRURQcFh0aU5uamFvY1M3YmZpSTNlMnVKNzdCc01wUzN0cFpCc1FXWmIzRk9JSEJOdE51WmRkTWRIc2lKcVA3SA?oc=5",
-    "texte": "Sauvetage en mer : 95 personnes secourues en Méditerranée Une opération de sauvetage a permis de porter assistance à 95 migrants en situation de détresse. Les autorités maritimes saluent la réactivité des équipes engagées."
-  },
-  {
     "ts": 1796970829239,
     "url": "https://www.20minutes.fr/arts-stars/insolite/4269251-20261210-harry-potter-lionel-messi-met-quidditch-jeune-sorcier-comme-coequipier-promouvoir-serie?at_medium=display&amp;at_campaign=149",
     "texte": "insolite : Lionel Messi joue au quidditch avec un jeune sorcier dans une pub Harry Potter Pour promouvoir la série Harry Potter, Lionel Messi s’est prêté à une séance de quidditch aux côtés d’un jeune acteur. Une collaboration inattendue entre sport et magie."
@@ -103,5 +88,20 @@
     "ts": 1797403097992,
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOERfSk50Z3I3MnduNXM5LTd3VzBFdmR5dWt2cGFreDFTYU5KQmtTRC1qR3V2UFR4emtnajRueGtDd3ZodGRpTDdIMmhZZVZRVkpJWHRkZTY0QVdJQTBaWGtjN0RmRnk3SGlyMGl2dG1CTVdjTkpOdEhHYWpTdjVXQTg3cllLSFduQ0tUVkNhaGZRSTBhUXNPNnJQZERWU1ppMUJoaDlOekdaRm9fQVA0ODFmaV8telVNdDMzMTNrRWs3N0RpSjRnc0Fya1g1LUs2U21DejFBOFdDSXBhY21FeFk1Ni1aY1dLdkE?oc=5",
     "texte": "solidarité : une brocante solidaire de l'Eure offre 13 000 euros à cinq associations Une brocante organisée dans l'Eure a permis de récolter 13 000 euros pour soutenir des projets locaux. Une belle preuve de générosité collective."
+  },
+  {
+    "ts": 1797489498652,
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ3AwanBYY3hNenlTbnhCX21wQkFvUWt5d21UaE9CRS1abHpBSlNscTVMTWUtaDVsaDd6djNyVHVWdXBMeFp4MlI3RzdfVWJxZ0taTHJ4QU5GNHlVbFZWN3RpYWZUbDFQRXVMMjh0bHR2R3pWbDZ4RGpRWEVZdDM4QTJ2c1JlZzZacnE1dXlkbm1EeVFoMzN1dVZiTElVNVpPTEhYZHk0UjJ0Xy00Q2pCWHFJLWxZWU5keUVLWlZEQXVlQTU0LWlTNDlLUnl4eUJodFFDZTVwbk40LV81LTJCQjJMOFYxY2l2VGhmRGFPWQ?oc=5",
+    "texte": "innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup Une école de la Nièvre a remporté 10 000 € pour le développement d'une application aidant les lycéens à choisir leur orientation."
+  },
+  {
+    "ts": 1797489498652,
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUUxbkRWNm9rQUNNZ05uSGlKZ1pkOHFtendfMkxhUHliVFNvTXBMWDhnbkU2VE9JMFNaa1dSNnJUSXdvelpYYmZZNkJ0ZVBBMWFpTDVrczhrc3VSOWw3NFVSNWN6Q3dGRE5WendlbndQMU1rVmpQRk9wN0xONGpxeXd1NFBiMjR4d1RaV0xlN3dVanFLTTdoZ1FVRzRhX2xja2ZadVpTVzk0NUxpNzRiT2ZWSjlveEs1U0ZKd1RIMnV6N3plNEpnYWI0OEI?oc=5",
+    "texte": "santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse Une équipe médicale française a mis au point un traitement révolutionnaire contre le cancer de la grossesse."
+  },
+  {
+    "ts": 1797489498652,
+    "url": "https://www.franceinfo.fr/culture/series/les-stars-d-emily-in-paris-entrent-au-musee-grevin_8332422.html",
+    "texte": "culture : les stars d'\"Emily in Paris\" entrent au Musée Grévin Les personnages emblématiques de la série \"Emily in Paris\" sont désormais immortalisés au Musée Grévin."
   }
 ]
