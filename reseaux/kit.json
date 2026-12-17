@@ -13,7 +13,10 @@
         "x": "Football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine\n\nLe Paris Saint-Germain a battu la Juventus en match aller-retour.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": false,
+      "publieReseaux": [
+        "linkedin"
+      ]
     },
     {
       "titre": "innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup",
@@ -27,7 +30,11 @@
         "x": "Innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup\n\nUne école de la Nièvre a remporté 10 000 € pour le développement d'une application aidant les lycéens à choisir leur orientation.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse",
@@ -41,7 +48,11 @@
         "x": "Santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse\n\nUne équipe médicale française a mis au point un traitement révolutionnaire contre le cancer de la grossesse.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
