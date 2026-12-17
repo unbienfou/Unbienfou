@@ -1,25 +1,9 @@
 {
-  "date": "2026-12-17T10:40:02.174Z",
-  "resultats": [
-    {
-      "titre": "football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine",
-      "reseau": "linkedin",
-      "id": "urn:li:share:7539273596993466368"
-    },
-    {
-      "titre": "innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup",
-      "reseau": "linkedin",
-      "id": "urn:li:share:7539275153688674305"
-    },
-    {
-      "titre": "santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse",
-      "reseau": "linkedin",
-      "id": "urn:li:share:7539276708500361216"
-    }
-  ],
+  "date": "2026-12-17T11:19:46.083Z",
+  "resultats": [],
   "erreurs": [
-    "Instagram (football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine): URL image pas encore en ligne après 360s : https://www.unbienfou.fr/static/reseaux/2026-12-17.jpg",
-    "Instagram (innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup): URL image pas encore en ligne après 360s : https://www.unbienfou.fr/static/reseaux/2026-12-17-2.jpg",
-    "Instagram (santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse): URL image pas encore en ligne après 360s : https://www.unbienfou.fr/static/reseaux/2026-12-17-3.jpg"
+    "Instagram (football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine): IG container 400 {\"error\":{\"message\":\"Malformed access token\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkSAdLDvb_UALGcLa_d2ZV6\"}}",
+    "Instagram (innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup): IG container 400 {\"error\":{\"message\":\"Malformed access token\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8sp-DlOZLvrGCA6aWO8iRM\"}}",
+    "Instagram (santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse): IG container 400 {\"error\":{\"message\":\"Malformed access token\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2ROcO4AT7uRYY-FemPAev0\"}}"
   ]
 }
