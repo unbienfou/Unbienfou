@@ -6,8 +6,98 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:14:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:45:05 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Guadeloupe : un test sanguin révolutionnaire pour détecter plusieurs cancers à la fois</title>
+      <description><![CDATA[Un nouveau test sanguin, approuvé par la FDA américaine, permet désormais de dépister jusqu'à 50 types de cancers simultanément. Une innovation qui pourrait transformer le dépistage précoce en Guadeloupe.]]></description>
+      <link>https://www.guadeloupe.franceantilles.fr/actualite/sante/etats-unis-la-fda-approuve-galleri-le-tout-premier-test-sanguin-de-depistage-multi-cancer-1103436.php</link>
+      <guid isPermaLink="true">https://www.guadeloupe.franceantilles.fr/actualite/sante/etats-unis-la-fda-approuve-galleri-le-tout-premier-test-sanguin-de-depistage-multi-cancer-1103436.php</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://www.guadeloupe.franceantilles.fr/actualite/sante/etats-unis-la-fda-approuve-galleri-le-tout-premier-test-sanguin-de-depistage-multi-cancer-1103436.php">Un bien fou (Guadeloupe France-Antilles)</source>
+    </item>
+    <item>
+      <title>Normandie : une école primaire de Caen primée pour sa rénovation énergétique</title>
+      <description><![CDATA[Un chef d'entreprise normand a été récompensé pour avoir transformé une école primaire en un modèle d'efficacité énergétique. Le projet, qui a coûté 200 000 euros, réduit désormais la facture de chauffage de 60 %.]]></description>
+      <link>https://france3-regions.franceinfo.fr/hauts-de-france/oise/on-a-pense-au-bien-etre-des-eleves-un-chef-d-entreprise-prime-pour-son-projet-de-renovation-energetique-d-ecole-3466709.html</link>
+      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/hauts-de-france/oise/on-a-pense-au-bien-etre-des-eleves-un-chef-d-entreprise-prime-pour-son-projet-de-renovation-energetique-d-ecole-3466709.html</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://france3-regions.franceinfo.fr/hauts-de-france/oise/on-a-pense-au-bien-etre-des-eleves-un-chef-d-entreprise-prime-pour-son-projet-de-renovation-energetique-d-ecole-3466709.html">Un bien fou (France 3 Régions)</source>
+    </item>
+    <item>
+      <title>Portugal : l'école portugaise réinventée pour l'ère de l'intelligence artificielle</title>
+      <description><![CDATA[Le Portugal lance une réforme ambitieuse de son système éducatif pour préparer les élèves aux défis de l'IA. Objectif : former 100 % des enseignants d'ici 2028 et intégrer des cours de programmation dès le primaire.]]></description>
+      <link>https://www.courrierinternational.com/article/education-a-l-heure-de-l-intelligence-artificielle-le-portugal-veut-reinventer-son-ecole_296171</link>
+      <guid isPermaLink="true">https://www.courrierinternational.com/article/education-a-l-heure-de-l-intelligence-artificielle-le-portugal-veut-reinventer-son-ecole_296171</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Europe</category>
+      <source url="https://www.courrierinternational.com/article/education-a-l-heure-de-l-intelligence-artificielle-le-portugal-veut-reinventer-son-ecole_296171">Un bien fou (Courrier International)</source>
+    </item>
+    <item>
+      <title>NASA : la première vidéo 3D du vent solaire, une avancée majeure pour la physique spatiale</title>
+      <description><![CDATA[La NASA a capturé pour la première fois en 3D le vent solaire s'échappant du Soleil. Une découverte qui pourrait aider à mieux comprendre les tempêtes solaires et leurs impacts sur la Terre.]]></description>
+      <link>https://www.futura-sciences.com/sciences/actualites/soleil-cest-comme-oursin-pointes-partent-toutes-directions-nasa-filme-premiere-fois-3d-vent-echappe-soleil-140273/#xtor%3DRSS-8</link>
+      <guid isPermaLink="true">https://www.futura-sciences.com/sciences/actualites/soleil-cest-comme-oursin-pointes-partent-toutes-directions-nasa-filme-premiere-fois-3d-vent-echappe-soleil-140273/#xtor%3DRSS-8</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <source url="https://www.futura-sciences.com/sciences/actualites/soleil-cest-comme-oursin-pointes-partent-toutes-directions-nasa-filme-premiere-fois-3d-vent-echappe-soleil-140273/#xtor%3DRSS-8">Un bien fou (Futura-Sciences)</source>
+    </item>
+    <item>
+      <title>France : la vaccination contre la bronchiolite réduit la pression sur les urgences pédiatriques</title>
+      <description><![CDATA[La campagne de vaccination contre la bronchiolite a permis de réduire significativement le nombre d'hospitalisations chez les nourrissons. Une avancée majeure pour le système de santé.]]></description>
+      <link>https://sante.lefigaro.fr/medecine/la-vaccination-contre-la-bronchiolite-nous-a-change-la-vie-plongee-dans-des-urgences-pediatriques-un-peu-moins-sous-pression-20261217</link>
+      <guid isPermaLink="true">https://sante.lefigaro.fr/medecine/la-vaccination-contre-la-bronchiolite-nous-a-change-la-vie-plongee-dans-des-urgences-pediatriques-un-peu-moins-sous-pression-20261217</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://sante.lefigaro.fr/medecine/la-vaccination-contre-la-bronchiolite-nous-a-change-la-vie-plongee-dans-des-urgences-pediatriques-un-peu-moins-sous-pression-20261217">Un bien fou (Le Figaro Santé)</source>
+    </item>
+    <item>
+      <title>France : une brocante solidaire de l'Eure reverse 13 000 euros à cinq associations</title>
+      <description><![CDATA[Une brocante organisée dans l'Eure a permis de collecter 13 000 euros, reversés à cinq associations locales. Une initiative qui montre la force du tissu associatif normand.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOERfSk50Z3I3MnduNXM5LTd3VzBFdmR5dWt2cGFreDFTYU5KQmtTRC1qR3V2UFR4emtnajRueGtDd3ZodGRpTDdIMmhZZVZRVkpJWHRkZTY0QVdJQTBaWGtjN0RmRnk3SGlyMGl2dG1CTVdjTkpOdEhHYWpTdjVXQTg3cllLSFduQ0tUVkNhaGZRSTBhUXNPNnJQZERWU1ppMUJoaDlOekdaRm9fQVA0ODFmaV8telVNdDMzMTNrRWs3N0RpSjRnc0Fya1g1LUs2U21DejFBOFdDSXBhY21FeFk1Ni1aY1dLdkE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOERfSk50Z3I3MnduNXM5LTd3VzBFdmR5dWt2cGFreDFTYU5KQmtTRC1qR3V2UFR4emtnajRueGtDd3ZodGRpTDdIMmhZZVZRVkpJWHRkZTY0QVdJQTBaWGtjN0RmRnk3SGlyMGl2dG1CTVdjTkpOdEhHYWpTdjVXQTg3cllLSFduQ0tUVkNhaGZRSTBhUXNPNnJQZERWU1ppMUJoaDlOekdaRm9fQVA0ODFmaV8telVNdDMzMTNrRWs3N0RpSjRnc0Fya1g1LUs2U21DejFBOFdDSXBhY21FeFk1Ni1aY1dLdkE?oc=5</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Solidarité</category>
+      <source url="https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOERfSk50Z3I3MnduNXM5LTd3VzBFdmR5dWt2cGFreDFTYU5KQmtTRC1qR3V2UFR4emtnajRueGtDd3ZodGRpTDdIMmhZZVZRVkpJWHRkZTY0QVdJQTBaWGtjN0RmRnk3SGlyMGl2dG1CTVdjTkpOdEhHYWpTdjVXQTg3cllLSFduQ0tUVkNhaGZRSTBhUXNPNnJQZERWU1ppMUJoaDlOekdaRm9fQVA0ODFmaV8telVNdDMzMTNrRWs3N0RpSjRnc0Fya1g1LUs2U21DejFBOFdDSXBhY21FeFk1Ni1aY1dLdkE?oc=5">Un bien fou (Actu.fr)</source>
+    </item>
+    <item>
+      <title>France : Lucie Rico, romancière perpignanaise, remporte le prix du Roman des étudiants France Culture</title>
+      <description><![CDATA[Lucie Rico, autrice perpignanaise, a été récompensée pour son roman lors de la cérémonie du prix du Roman des étudiants France Culture. Une consécration pour la littérature régionale.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMmlTWTNNeUZCVEJoclo5enFzdXBmME9DbjFmTnhtb0ROQktTTFFBZ0k0QXJfTmY2OFN1QTQzV0dfRV9SWG5Ma3pkQ2JfUFV0bjZGT0JsdUdHV3dmQVNQSlgybmw5MDdjSFRHUFVRa2k0SE5SSnFBWVNkS2gtUkZ5eHZldFBqVWxGT1ZJWUdvLXhhX2tfd2pjOENlN3RWclFMWlFPOW04d2ZJNlBtcmdqNGlOajVfMzF0Q2lkaWhmbEZyczk0aXBoZDR6bVc2aTllYzZpTWtkNlpsVDRCSmlTaU9yenNWMGtXTkE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMmlTWTNNeUZCVEJoclo5enFzdXBmME9DbjFmTnhtb0ROQktTTFFBZ0k0QXJfTmY2OFN1QTQzV0dfRV9SWG5Ma3pkQ2JfUFV0bjZGT0JsdUdHV3dmQVNQSlgybmw5MDdjSFRHUFVRa2k0SE5SSnFBWVNkS2gtUkZ5eHZldFBqVWxGT1ZJWUdvLXhhX2tfd2pjOENlN3RWclFMWlFPOW04d2ZJNlBtcmdqNGlOajVfMzF0Q2lkaWhmbEZyczk0aXBoZDR6bVc2aTllYzZpTWtkNlpsVDRCSmlTaU9yenNWMGtXTkE?oc=5</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMmlTWTNNeUZCVEJoclo5enFzdXBmME9DbjFmTnhtb0ROQktTTFFBZ0k0QXJfTmY2OFN1QTQzV0dfRV9SWG5Ma3pkQ2JfUFV0bjZGT0JsdUdHV3dmQVNQSlgybmw5MDdjSFRHUFVRa2k0SE5SSnFBWVNkS2gtUkZ5eHZldFBqVWxGT1ZJWUdvLXhhX2tfd2pjOENlN3RWclFMWlFPOW04d2ZJNlBtcmdqNGlOajVfMzF0Q2lkaWhmbEZyczk0aXBoZDR6bVc2aTllYzZpTWtkNlpsVDRCSmlTaU9yenNWMGtXTkE?oc=5">Un bien fou (Ici.fr)</source>
+    </item>
+    <item>
+      <title>Basketball : les nouvelles franchises de Las Vegas et Seattle attribuées</title>
+      <description><![CDATA[Les nouvelles franchises de la NBA à Las Vegas et Seattle ont trouvé leurs propriétaires. Une expansion qui promet de dynamiser le basket américain.]]></description>
+      <link>https://rmcsport.bfmtv.com/basket/nba/nba-ca-se-precise-un-peu-plus-pour-la-creation-des-nouvelles-franchises-a-las-vegas-et-seattle_AV-202612170378.html</link>
+      <guid isPermaLink="true">https://rmcsport.bfmtv.com/basket/nba/nba-ca-se-precise-un-peu-plus-pour-la-creation-des-nouvelles-franchises-a-las-vegas-et-seattle_AV-202612170378.html</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Sport</category>
+      <source url="https://rmcsport.bfmtv.com/basket/nba/nba-ca-se-precise-un-peu-plus-pour-la-creation-des-nouvelles-franchises-a-las-vegas-et-seattle_AV-202612170378.html">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Badminton : Thomas Vendramini brille lors du tournoi des Accros à Niort</title>
+      <description><![CDATA[Thomas Vendramini s'est illustré lors du tournoi des Accros à Niort. Une performance remarquée dans sa région natale.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU0ltNW41aE9HTUZZandDSkJmYUJZSGFOMkVMYjRocVRMRkdRTC00X3oxanZnVlFBbExSU3VTRjk5Y2dnR2pfWF9OTldHTHhvMGo1WE84SkRjUE85ZlRSMnMzUkdtTXVjbXQxWUVyUldlVmw1MjB2aGhYdVpfdmUtakhUV2RzV0tlU1NOM3ByV0tWdFNxVWxIdzh1emNYZnNMdWVOM1BnbTlsc1dXMTBIX2NNVXFtdUJJai1wSUpCeW9ld1d4NDFYcTJaaGd2YUl3dC15cFBLM3BrdnVDUkNNSjRUcmhOSWFlMHdRTmVab1VMWnlRaHFSZTJla3N0YnM?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU0ltNW41aE9HTUZZandDSkJmYUJZSGFOMkVMYjRocVRMRkdRTC00X3oxanZnVlFBbExSU3VTRjk5Y2dnR2pfWF9OTldHTHhvMGo1WE84SkRjUE85ZlRSMnMzUkdtTXVjbXQxWUVyUldlVmw1MjB2aGhYdVpfdmUtakhUV2RzV0tlU1NOM3ByV0tWdFNxVWxIdzh1emNYZnNMdWVOM1BnbTlsc1dXMTBIX2NNVXFtdUJJai1wSUpCeW9ld1d4NDFYcTJaaGd2YUl3dC15cFBLM3BrdnVDUkNNSjRUcmhOSWFlMHdRTmVab1VMWnlRaHFSZTJla3N0YnM?oc=5</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Sport</category>
+      <source url="https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU0ltNW41aE9HTUZZandDSkJmYUJZSGFOMkVMYjRocVRMRkdRTC00X3oxanZnVlFBbExSU3VTRjk5Y2dnR2pfWF9OTldHTHhvMGo1WE84SkRjUE85ZlRSMnMzUkdtTXVjbXQxWUVyUldlVmw1MjB2aGhYdVpfdmUtakhUV2RzV0tlU1NOM3ByV0tWdFNxVWxIdzh1emNYZnNMdWVOM1BnbTlsc1dXMTBIX2NNVXFtdUJJai1wSUpCeW9ld1d4NDFYcTJaaGd2YUl3dC15cFBLM3BrdnVDUkNNSjRUcmhOSWFlMHdRTmVab1VMWnlRaHFSZTJla3N0YnM?oc=5">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Stockage de déchets : une victoire judiciaire pour deux communes</title>
+      <description><![CDATA[Une entreprise spécialisée dans le stockage de déchets a vu son projet pour le Grand Paris rejeté en appel. Les deux villes concernées saluent une décision qui préserve leur environnement.]]></description>
+      <link>https://france3-regions.franceinfo.fr/hauts-de-france/oise/beauvais/c-est-une-victoire-pour-nos-deux-villes-l-entreprise-bonnevie-et-son-projet-de-stockage-de-dechets-du-grand-paris-deboutes-en-appel-3467189.html</link>
+      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/hauts-de-france/oise/beauvais/c-est-une-victoire-pour-nos-deux-villes-l-entreprise-bonnevie-et-son-projet-de-stockage-de-dechets-du-grand-paris-deboutes-en-appel-3467189.html</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://france3-regions.franceinfo.fr/hauts-de-france/oise/beauvais/c-est-une-victoire-pour-nos-deux-villes-l-entreprise-bonnevie-et-son-projet-de-stockage-de-dechets-du-grand-paris-deboutes-en-appel-3467189.html">Un bien fou (Presse francaise)</source>
+    </item>
     <item>
       <title>Football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine</title>
       <description><![CDATA[Le Paris Saint-Germain a battu la Juventus en match aller-retour. Le Paris FC a éliminé le Servette Genève.]]></description>
@@ -126,15 +216,6 @@
       <source url="https://rmcsport.bfmtv.com/tennis/tennis-moise-kouame-recoit-une-invitation-pour-l-open-d-australie_AD-202612140499.html">Un bien fou (Presse francaise)</source>
     </item>
     <item>
-      <title>L’Europe trace sa voie vers un avenir plus serein</title>
-      <description><![CDATA[Alors que les défis mondiaux s’accumulent, le continent européen choisit de cultiver l’espoir. Une ambition collective émerge, portée par des initiatives concrètes et une vision d’avenir.]]></description>
-      <link>https://www.courrierinternational.com/article/billet-face-au-vacarme-du-monde-il-est-bon-d-oser-rever-a-de-jours-meilleurs_291457</link>
-      <guid isPermaLink="true">https://www.courrierinternational.com/article/billet-face-au-vacarme-du-monde-il-est-bon-d-oser-rever-a-de-jours-meilleurs_291457</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Europe</category>
-      <source url="https://www.courrierinternational.com/article/billet-face-au-vacarme-du-monde-il-est-bon-d-oser-rever-a-de-jours-meilleurs_291457">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
       <title>Grand Est : des jardiniers pirates plantent des arbres fruitiers pour tous près de Strasbourg</title>
       <description><![CDATA[Depuis plusieurs années, un collectif de jardiniers alsaciens transforme des espaces urbains en vergers accessibles à tous. Leur objectif : rendre la nature comestible et gratuite pour les habitants.]]></description>
       <link>https://actu.fr/grand-est/schiltigheim_67447/pres-de-strasbourg-ces-jardiniers-pirates-plantent-des-arbres-et-arbustes-fruitiers-pour-tous_65189118.html</link>
@@ -196,87 +277,6 @@
       <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
       <category>Insolite</category>
       <source url="https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWRwZ3FkQVVoMXBNMDlQLUtWT01kbXRoazQ0SzMxSUs0VnVOdkFEZFlOeEZJcXRMcEFjM0Z3S2FhTFF3eFI0NHVKREplZ25XclNqNGlDRjZPdHk1Y24xbEp2TVRfQXM3QW8zZ1R2MklQOXRFLUtwX28wdE9tU2dhVHg1YUVNczhGTXQ5UXl5eml5YW9oT0s1RmJMRC05LTc4ekkwSGR4N3dHYTBr?oc=5">Un bien fou (20 Minutes)</source>
-    </item>
-    <item>
-      <title>L'Europe accélère sur les voitures électriques, mais les batteries restent majoritairement asiatiques</title>
-      <description><![CDATA[Les usines européennes se multiplient pour répondre à la demande croissante en véhicules électriques. Pourtant, la dépendance aux batteries produites en Asie reste un défi majeur pour le continent.]]></description>
-      <link>https://news.google.com/rss/articles/CBMikwJBVV95cUxNY2d1UHF3dnVUNGlDa3NCUjJKQWMxLW9ycWxWaERLRTNINTFLTGVtak9KYUQxWHJPS01hY0ZOLWN6WG5jUFJhVmVhb0RmZ1l6WGNMWDhVNDZiRlRRMmRLcG9ZeGdLdUN1eWlBX0ZhNno5ZmVza0MwdkViamFrajJ2Q3NNMWZiQ2lWeVZVYVp2eHlibndveWh1U2lvTW5SMXRnWklRelVfNWk5bWdnS3BWZWtXRTl0NkFqLWF1Q0x4QklnNWh0VXhUUmYwaGtKSXJCRjB4cFhLNHJQTkZlQ1pwN1FSLUJacnBUYUVQQ0hGTjRJSlktT3lSUjQydXVZMXdENFh6TWRWMVpRM0ZCT1hiVWgyRQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMikwJBVV95cUxNY2d1UHF3dnVUNGlDa3NCUjJKQWMxLW9ycWxWaERLRTNINTFLTGVtak9KYUQxWHJPS01hY0ZOLWN6WG5jUFJhVmVhb0RmZ1l6WGNMWDhVNDZiRlRRMmRLcG9ZeGdLdUN1eWlBX0ZhNno5ZmVza0MwdkViamFrajJ2Q3NNMWZiQ2lWeVZVYVp2eHlibndveWh1U2lvTW5SMXRnWklRelVfNWk5bWdnS3BWZWtXRTl0NkFqLWF1Q0x4QklnNWh0VXhUUmYwaGtKSXJCRjB4cFhLNHJQTkZlQ1pwN1FSLUJacnBUYUVQQ0hGTjRJSlktT3lSUjQydXVZMXdENFh6TWRWMVpRM0ZCT1hiVWgyRQ?oc=5</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Europe</category>
-      <source url="https://news.google.com/rss/articles/CBMikwJBVV95cUxNY2d1UHF3dnVUNGlDa3NCUjJKQWMxLW9ycWxWaERLRTNINTFLTGVtak9KYUQxWHJPS01hY0ZOLWN6WG5jUFJhVmVhb0RmZ1l6WGNMWDhVNDZiRlRRMmRLcG9ZeGdLdUN1eWlBX0ZhNno5ZmVza0MwdkViamFrajJ2Q3NNMWZiQ2lWeVZVYVp2eHlibndveWh1U2lvTW5SMXRnWklRelVfNWk5bWdnS3BWZWtXRTl0NkFqLWF1Q0x4QklnNWh0VXhUUmYwaGtKSXJCRjB4cFhLNHJQTkZlQ1pwN1FSLUJacnBUYUVQQ0hGTjRJSlktT3lSUjQydXVZMXdENFh6TWRWMVpRM0ZCT1hiVWgyRQ?oc=5">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Des images choquantes poussent à boycotter le saumon norvégien en supermarché</title>
-      <description><![CDATA[La diffusion de vidéos révélant des conditions d'élevage préoccupantes incite à repenser l'achat de ce produit. Des alternatives locales et durables émergent pour préserver la biodiversité marine.]]></description>
-      <link>https://www.franceinfo.fr/environnement/biodiversite/animaux/bien-etre-animal/foodwatch-appelle-a-retirer-le-saumon-de-norvege-des-rayons-apres-la-diffusion-d-images-chocs_8332218.html#xtor=RSS-3-%5Benvironnement%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/environnement/biodiversite/animaux/bien-etre-animal/foodwatch-appelle-a-retirer-le-saumon-de-norvege-des-rayons-apres-la-diffusion-d-images-chocs_8332218.html#xtor=RSS-3-%5Benvironnement%5D</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://www.franceinfo.fr/environnement/biodiversite/animaux/bien-etre-animal/foodwatch-appelle-a-retirer-le-saumon-de-norvege-des-rayons-apres-la-diffusion-d-images-chocs_8332218.html#xtor=RSS-3-%5Benvironnement%5D">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Charente-Maritime : l’année 2026 en images par Jean-Christophe Sounalet</title>
-      <description><![CDATA[Le photographe Jean-Christophe Sounalet a capturé en images les moments forts de l’année 2026 en Charente-Maritime. Une rétrospective visuelle qui met en lumière la diversité des paysages et des événements locaux.]]></description>
-      <link>https://www.sudouest.fr/redaction/rendez-vous-sud-ouest/charente-maritime-l-annee-2026-en-images-par-jean-christophe-sounalet-31939891.php</link>
-      <guid isPermaLink="true">https://www.sudouest.fr/redaction/rendez-vous-sud-ouest/charente-maritime-l-annee-2026-en-images-par-jean-christophe-sounalet-31939891.php</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="https://www.sudouest.fr/redaction/rendez-vous-sud-ouest/charente-maritime-l-annee-2026-en-images-par-jean-christophe-sounalet-31939891.php">Un bien fou (Sud Ouest)</source>
-    </item>
-    <item>
-      <title>Cinq millions d’euros pour moderniser la Maison de la Région à Troyes</title>
-      <description><![CDATA[La Région Grand Est investit cinq millions d’euros pour rénover la Maison de la Région à Troyes. Un projet qui vise à moderniser les locaux et à améliorer l’accueil du public.]]></description>
-      <link>http://www.lunion.fr/id846996/article/2026-12-16/cinq-millions-deuros-et-une-touche-contemporaine-pour-la-maison-de-la-region</link>
-      <guid isPermaLink="true">http://www.lunion.fr/id846996/article/2026-12-16/cinq-millions-deuros-et-une-touche-contemporaine-pour-la-maison-de-la-region</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="http://www.lunion.fr/id846996/article/2026-12-16/cinq-millions-deuros-et-une-touche-contemporaine-pour-la-maison-de-la-region">Un bien fou (L'Union)</source>
-    </item>
-    <item>
-      <title>Australie : la vaccination massive contre le papillomavirus éradique presque le cancer de l’utérus</title>
-      <description><![CDATA[Grâce à une campagne de vaccination massive contre le papillomavirus, l’Australie est en passe d’éradiquer le cancer de l’utérus. Une avancée majeure pour la santé publique.]]></description>
-      <link>https://www.franceinfo.fr/sante/cancer/l-australie-est-en-passe-d-eradiquer-le-cancer-de-l-uterus-grace-a-sa-campagne-de-vaccination-massive-contre-le-papillomavirus_8331906.html#xtor=RSS-3-%5Bsante%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/sante/cancer/l-australie-est-en-passe-d-eradiquer-le-cancer-de-l-uterus-grace-a-sa-campagne-de-vaccination-massive-contre-le-papillomavirus_8331906.html#xtor=RSS-3-%5Bsante%5D</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://www.franceinfo.fr/sante/cancer/l-australie-est-en-passe-d-eradiquer-le-cancer-de-l-uterus-grace-a-sa-campagne-de-vaccination-massive-contre-le-papillomavirus_8331906.html#xtor=RSS-3-%5Bsante%5D">Un bien fou (France Info)</source>
-    </item>
-    <item>
-      <title>France : la part nantaise de René Laennec, l’inventeur du stéthoscope</title>
-      <description><![CDATA[La ville de Nantes met en avant la part de René Laennec, inventeur du stéthoscope, dans son patrimoine médical. Une reconnaissance pour un pionnier de la médecine.]]></description>
-      <link>https://news.google.com/rss/articles/CBMihAJBVV95cUxNczg0UENFSUNia0R3YU9SNDg4b1lEWVVOeldfaVhDQm10QzJMM1cyRzdUZ1lMR1U1ZjE3WTFOWVdLNzBqT01RSFl0SDRkY0VZbTVidndSWEg5QWNvM0F2ZkRXNTRyQmdmakMwa2EtdEoyY1Fmc3JKNWxjTVlpYlBNdXROekdsbmJqYnpNVmZITlVNUktLMW9wVlVFRG40MVpBMHhYZnQ3a3lTRmY1MGtCSFRIQkdpR1QyR21jQ19DZnJmT1NrSzB0dTU0eGt6eEs1VFo2aVY0b1VZVVlLT0sxRHJmZWVPSTJFbnN3T3RnY1Q3SVF1LVQtdWI2bmdsaW1hSi1oeg?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMihAJBVV95cUxNczg0UENFSUNia0R3YU9SNDg4b1lEWVVOeldfaVhDQm10QzJMM1cyRzdUZ1lMR1U1ZjE3WTFOWVdLNzBqT01RSFl0SDRkY0VZbTVidndSWEg5QWNvM0F2ZkRXNTRyQmdmakMwa2EtdEoyY1Fmc3JKNWxjTVlpYlBNdXROekdsbmJqYnpNVmZITlVNUktLMW9wVlVFRG40MVpBMHhYZnQ3a3lTRmY1MGtCSFRIQkdpR1QyR21jQ19DZnJmT1NrSzB0dTU0eGt6eEs1VFo2aVY0b1VZVVlLT0sxRHJmZWVPSTJFbnN3T3RnY1Q3SVF1LVQtdWI2bmdsaW1hSi1oeg?oc=5</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <source url="https://news.google.com/rss/articles/CBMihAJBVV95cUxNczg0UENFSUNia0R3YU9SNDg4b1lEWVVOeldfaVhDQm10QzJMM1cyRzdUZ1lMR1U1ZjE3WTFOWVdLNzBqT01RSFl0SDRkY0VZbTVidndSWEg5QWNvM0F2ZkRXNTRyQmdmakMwa2EtdEoyY1Fmc3JKNWxjTVlpYlBNdXROekdsbmJqYnpNVmZITlVNUktLMW9wVlVFRG40MVpBMHhYZnQ3a3lTRmY1MGtCSFRIQkdpR1QyR21jQ19DZnJmT1NrSzB0dTU0eGt6eEs1VFo2aVY0b1VZVVlLT0sxRHJmZWVPSTJFbnN3T3RnY1Q3SVF1LVQtdWI2bmdsaW1hSi1oeg?oc=5">Un bien fou (Ouest-France)</source>
-    </item>
-    <item>
-      <title>France : les émissions de carbone liées aux incendies au plus bas depuis le début des relevés</title>
-      <description><![CDATA[Selon Copernicus, les émissions de carbone liées aux incendies sont au plus bas dans le monde depuis le début des relevés. Une bonne nouvelle pour le climat.]]></description>
-      <link>https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/incendies-et-feux-de-foret/les-emissions-de-carbone-liees-aux-incendies-au-plus-bas-dans-le-monde-depuis-le-debut-des-releves-selon-copernicus_8331282.html#xtor=RSS-3-%5Benvironnement%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/incendies-et-feux-de-foret/les-emissions-de-carbone-liees-aux-incendies-au-plus-bas-dans-le-monde-depuis-le-debut-des-releves-selon-copernicus_8331282.html#xtor=RSS-3-%5Benvironnement%5D</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/incendies-et-feux-de-foret/les-emissions-de-carbone-liees-aux-incendies-au-plus-bas-dans-le-monde-depuis-le-debut-des-releves-selon-copernicus_8331282.html#xtor=RSS-3-%5Benvironnement%5D">Un bien fou (France Info)</source>
-    </item>
-    <item>
-      <title>France : Sylvain Prudhomme reçoit le Goncourt des détenus pour son roman « De l’autre côté du lac »</title>
-      <description><![CDATA[Sylvain Prudhomme a reçu le Goncourt des détenus pour son roman « De l’autre côté du lac ». Une reconnaissance pour un auteur qui touche un public varié.]]></description>
-      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNR2JwOURsem5hREptVUdPYjMySlNSLXpiMXBfNlRJS2w2T2tpd190dUNqb0xtYkEzWFFBR1RjMDhqMlFzSVprSDM2clg3MWdfbzY2dkd5eTRtb3BjQ1VGOFdwQmxaSFdLQ3NEa2d3QnBSMUFjWXNMb0FISGdYYVFLSFJrcldWQUZ0Nk1zUTdWR0lZaVNoSkE?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMilgFBVV95cUxNR2JwOURsem5hREptVUdPYjMySlNSLXpiMXBfNlRJS2w2T2tpd190dUNqb0xtYkEzWFFBR1RjMDhqMlFzSVprSDM2clg3MWdfbzY2dkd5eTRtb3BjQ1VGOFdwQmxaSFdLQ3NEa2d3QnBSMUFjWXNMb0FISGdYYVFLSFJrcldWQUZ0Nk1zUTdWR0lZaVNoSkE?oc=5</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://news.google.com/rss/articles/CBMilgFBVV95cUxNR2JwOURsem5hREptVUdPYjMySlNSLXpiMXBfNlRJS2w2T2tpd190dUNqb0xtYkEzWFFBR1RjMDhqMlFzSVprSDM2clg3MWdfbzY2dkd5eTRtb3BjQ1VGOFdwQmxaSFdLQ3NEa2d3QnBSMUFjWXNMb0FISGdYYVFLSFJrcldWQUZ0Nk1zUTdWR0lZaVNoSkE?oc=5">Un bien fou (Yahoo Actualités)</source>
-    </item>
-    <item>
-      <title>France : « Des pièces exceptionnelles comme le casque d’Iron Man » au musée du cinéma de Lyon</title>
-      <description><![CDATA[Le musée du cinéma de Lyon enrichit sa collection avec des pièces exceptionnelles, dont le casque d’Iron Man. Une exposition qui séduit les fans de cinéma.]]></description>
-      <link>https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/des-pieces-exceptionnelles-comme-le-casque-d-iron-man-ce-musee-du-cinema-et-de-la-miniature-a-lyon-enrichit-sa-collection-3467228.html</link>
-      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/des-pieces-exceptionnelles-comme-le-casque-d-iron-man-ce-musee-du-cinema-et-de-la-miniature-a-lyon-enrichit-sa-collection-3467228.html</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/des-pieces-exceptionnelles-comme-le-casque-d-iron-man-ce-musee-du-cinema-et-de-la-miniature-a-lyon-enrichit-sa-collection-3467228.html">Un bien fou (France 3 Régions)</source>
     </item>
   </channel>
 </rss>
