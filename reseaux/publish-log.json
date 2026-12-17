@@ -1,33 +1,11 @@
 {
-  "date": "2026-12-17T16:16:21.994Z",
+  "date": "2026-12-17T16:33:47.316Z",
   "resultats": [
     {
       "titre": "football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine",
-      "reseau": "linkedin",
-      "id": "urn:li:share:7539362691576950784"
-    },
-    {
-      "titre": "innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup",
-      "reseau": "linkedin",
-      "id": "urn:li:share:7539362757297569792"
-    },
-    {
-      "titre": "innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup",
       "reseau": "instagram",
-      "id": "18129532234928396"
-    },
-    {
-      "titre": "santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse",
-      "reseau": "linkedin",
-      "id": "urn:li:share:7539362830136033280"
-    },
-    {
-      "titre": "santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse",
-      "reseau": "instagram",
-      "id": "18084426107392372"
+      "id": "17963469288017723"
     }
   ],
-  "erreurs": [
-    "Instagram (football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine): IG publish 400 {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Le contenu n’est pas prêt à être publié, patientez un peu\",\"error_user_title\":\"Impossible de publier\",\"fbtrace_id\":\"AQZT6WeSXnlfno4EUuu4a2i\"}}"
-  ]
+  "erreurs": []
 }
