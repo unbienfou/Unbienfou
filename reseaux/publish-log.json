@@ -1,21 +1,25 @@
 {
-  "date": "2026-12-16T08:25:11.101Z",
+  "date": "2026-12-17T10:40:02.174Z",
   "resultats": [
     {
-      "titre": "moselle : une maison pour malades en fin de vie unique en France ouvre à metz",
+      "titre": "football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine",
       "reseau": "linkedin",
-      "id": "urn:li:share:7538881823888560128"
+      "id": "urn:li:share:7539273596993466368"
     },
     {
-      "titre": "des décorations de noël fabriquées soi-même pour un noël zéro déchet",
+      "titre": "innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup",
       "reseau": "linkedin",
-      "id": "urn:li:share:7538881862870609920"
+      "id": "urn:li:share:7539275153688674305"
     },
     {
-      "titre": "france : 4 projets franciliens récompensés pour inventer l’industrie de demain",
+      "titre": "santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse",
       "reseau": "linkedin",
-      "id": "urn:li:share:7538881900803690497"
+      "id": "urn:li:share:7539276708500361216"
     }
   ],
-  "erreurs": []
+  "erreurs": [
+    "Instagram (football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine): URL image pas encore en ligne après 360s : https://www.unbienfou.fr/static/reseaux/2026-12-17.jpg",
+    "Instagram (innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup): URL image pas encore en ligne après 360s : https://www.unbienfou.fr/static/reseaux/2026-12-17-2.jpg",
+    "Instagram (santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse): URL image pas encore en ligne après 360s : https://www.unbienfou.fr/static/reseaux/2026-12-17-3.jpg"
+  ]
 }
