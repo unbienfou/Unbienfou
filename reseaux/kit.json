@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "visuels": [
     {
-      "titre": "football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine",
-      "rubrique": "sport",
-      "source": "France Info",
-      "imagePath": "static/reseaux/2026-12-17.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-17.jpg",
-      "altText": "Illustration Un bien fou : Football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine",
+      "titre": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères",
+      "rubrique": "culture",
+      "source": "France 3 Régions",
+      "imagePath": "static/reseaux/2026-12-18.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-18.jpg",
+      "altText": "Illustration Un bien fou : Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères",
       "legendes": {
-        "linkedin": "☀️ Sport — une bonne nouvelle vérifiée.\n\n« Football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine »\n\nLe Paris Saint-Germain a battu la Juventus en match aller-retour.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine\n\nLe Paris Saint-Germain a battu la Juventus en match aller-retour.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Culture — une bonne nouvelle vérifiée.\n\n« Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères »\n\nPour la première fois, des œuvres de street art issues de la rue sont proposées aux enchères à Nancy.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères\n\nPour la première fois, des œuvres de street art issues de la rue sont proposées aux enchères à Nancy.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup",
-      "rubrique": "innovation",
-      "source": "Le Journal du Centre",
-      "imagePath": "static/reseaux/2026-12-17-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-17-2.jpg",
-      "altText": "Illustration Un bien fou : Innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup",
+      "titre": "Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny",
+      "rubrique": "regions",
+      "source": "La Montagne",
+      "imagePath": "static/reseaux/2026-12-18-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-18-2.jpg",
+      "altText": "Illustration Un bien fou : Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny",
       "legendes": {
-        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« Innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup »\n\nUne école de la Nièvre a remporté 10 000 € pour le développement d'une application aidant les lycéens à choisir leur orientation.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup\n\nUne école de la Nièvre a remporté 10 000 € pour le développement d'une application aidant les lycéens à choisir leur orientation.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny »\n\nLa commune de Valigny, dans l’Allier, accueille une réunion pour présenter le projet d’une école alternative bilingue.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny\n\nLa commune de Valigny, dans l’Allier, accueille une réunion pour présenter le projet d’une école alternative bilingue.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse",
-      "rubrique": "sante",
-      "source": "Marie Claire",
-      "imagePath": "static/reseaux/2026-12-17-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-17-3.jpg",
-      "altText": "Illustration Un bien fou : Santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse",
+      "titre": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain",
+      "rubrique": "regions",
+      "source": "La 1ère France Info (Guadeloupe)",
+      "imagePath": "static/reseaux/2026-12-18-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-18-3.jpg",
+      "altText": "Illustration Un bien fou : Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain",
       "legendes": {
-        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse »\n\nUne équipe médicale française a mis au point un traitement révolutionnaire contre le cancer de la grossesse.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse\n\nUne équipe médicale française a mis au point un traitement révolutionnaire contre le cancer de la grossesse.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain »\n\nAmandine Pinto, cheffe d’entreprise martiniquaise, a choisi Dakar pour développer son activité dans le secteur du luxe africain.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain\n\nAmandine Pinto, cheffe d’entreprise martiniquaise, a choisi Dakar pour développer son activité dans le secteur du luxe africain.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
