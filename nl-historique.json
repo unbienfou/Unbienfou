@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1796970829239,
-    "url": "https://www.20minutes.fr/arts-stars/insolite/4269251-20261210-harry-potter-lionel-messi-met-quidditch-jeune-sorcier-comme-coequipier-promouvoir-serie?at_medium=display&amp;at_campaign=149",
-    "texte": "insolite : Lionel Messi joue au quidditch avec un jeune sorcier dans une pub Harry Potter Pour promouvoir la série Harry Potter, Lionel Messi s’est prêté à une séance de quidditch aux côtés d’un jeune acteur. Une collaboration inattendue entre sport et magie."
-  },
-  {
-    "ts": 1796970829239,
-    "url": "https://www.futura-sciences.com/tech/actualites/mobilite-futur-il-peut-monter-escaliers-rouler-pres-40-km-h-redresser-son-utilisateur-voici-fauteuil-roulant-imagine-bmw-140079/",
-    "texte": "mobilité : un fauteuil roulant imaginé avec BMW peut monter les escaliers et rouler à près de 40 km/h BMW a collaboré avec des ingénieurs pour créer un fauteuil roulant révolutionnaire. Ce dispositif, capable de monter les escaliers et d’atteindre près de 40 km/h, offre une autonomie inédite aux utilisateurs."
-  },
-  {
-    "ts": 1796970829239,
-    "url": "https://la1ere.franceinfo.fr/guyane/maurice-ng-kon-tia-dernier-hommage-a-une-figure-du-commerce-guyanais-1766249.html",
-    "texte": "Outre-mer : Maurice Ng Kon Tia, hommage à une figure du commerce guyanais Des centaines de personnes ont rendu un dernier hommage à Maurice Ng Kon Tia, une personnalité emblématique du commerce en Guyane."
-  },
-  {
     "ts": 1797057233606,
     "url": "https://www.20minutes.fr/societe/4269454-20261212-peux-etre-veux-marseille-concours-miss-cagole-nomade-antipodes-miss-france?at_medium=display&amp;at_campaign=149",
     "texte": "Un concours qui célèbre la diversité et l’audace : le défi Miss Cagole Nomade Un événement original et inclusif met en lumière la liberté de s’affirmer sans stéréotypes. Une initiative qui bouscule les codes traditionnels de la beauté."
@@ -103,5 +88,20 @@
     "ts": 1797489498652,
     "url": "https://www.franceinfo.fr/culture/series/les-stars-d-emily-in-paris-entrent-au-musee-grevin_8332422.html",
     "texte": "culture : les stars d'\"Emily in Paris\" entrent au Musée Grévin Les personnages emblématiques de la série \"Emily in Paris\" sont désormais immortalisés au Musée Grévin."
+  },
+  {
+    "ts": 1797575815531,
+    "url": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/de-la-rue-aux-salles-des-ventes-a-nancy-le-street-art-s-invite-pour-la-premiere-fois-aux-encheres-3468047.html",
+    "texte": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères Pour la première fois, des œuvres de street art issues de la rue sont proposées aux enchères à Nancy. Une initiative qui valorise l’art urbain et soutient les artistes locaux."
+  },
+  {
+    "ts": 1797575815531,
+    "url": "https://la1ere.franceinfo.fr/a-dakar-la-cheffe-d-entreprise-martiniquaise-amandine-pinto-inscrit-son-activite-dans-le-secteur-du-luxe-africain-1766492.html",
+    "texte": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain Amandine Pinto, cheffe d’entreprise martiniquaise, a choisi Dakar pour développer son activité dans le secteur du luxe africain. Une réussite qui illustre l’attractivité du continent et la diversité des talents francophones."
+  },
+  {
+    "ts": 1797575815531,
+    "url": "https://www.telemaque.org/2026/12/17/financement-fse-hauts-de-france-telemaque/",
+    "texte": "éducation : Télémaque étend son soutien aux Hauts-de-France Le programme Télémaque, qui accompagne des jeunes issus de milieux modestes, étend son action aux Hauts-de-France. Une initiative qui renforce l’égalité des chances."
   }
 ]

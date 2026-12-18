@@ -1,33 +1,58 @@
 {
-  "date": "2026-12-17T19:45:05.051Z",
-  "edition": "17 h",
-  "fluxTotal": 129,
-  "fluxActifs": 127,
+  "date": "2026-12-18T06:36:52.219Z",
+  "edition": "7 h",
+  "fluxTotal": 122,
+  "fluxActifs": 117,
   "fluxMorts": [
+    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
+    "https://www.directvelo.com/feed",
+    "https://trustmyscience.com/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 11,
-  "articlesTotal": 37,
+  "nouveauxArticles": 13,
+  "articlesTotal": 38,
   "photosArticles": 36,
   "illustrationsIA": 33,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] « La Gen Z a imprimé davantage de photos l’an passé que les boomers »… L’impression photo ",
-    "[france] Dérobées hivernales : trouver la meilleure association légumineuse céréale",
-    "[regions] Un ascenseur pour rendre la mairie de Cayenne accessible à tous",
-    "[europe] L’Europe se lance dans un programme de vols spatiaux habités : “une nécessité”",
-    "[europe] L’Europe veut déployer l’IA dans ses usines, mais la certification est-elle prête ? - Yaho",
-    "[sport] EDFF – EHF EURO 2026 – Présentation de Norvège / France - Fédération Française de Handball",
-    "[innovation] Airbags Takata : d’où viennent les éclats d’acier qui peuvent frapper le conducteur au vis",
-    "[innovation] Puces pour l’IA : les restrictions américaines, une épée de Damoclès qui plane sur les Pay",
-    "[ecologie] &quot;Je ne ferai pas la campagne de LFI&quot; : pourquoi Stéphane Baly prend ses distance",
-    "[sante] Villecresnes : la nouvelle Maison médicale fait le plein de docteurs juniors - Citoyens.co",
-    "[solidarite] À Noël, mets du cœur dans ta hotte",
-    "[solidarite] LEANA EN ECOSSE SUR LES TRACES DE HARRY POTTER",
+    "[france] Pourquoi les délais de calcul des pensions de retraite sont-ils plus longs ?",
+    "[regions] Toulon : sur Instagram, Guillaume tend son micro aux bonnes nouvelles - mesinfos",
+    "[europe] Intercepteur endo-atmosphérique : MBDA salue la réussite du consortium HYDIS2dp - Mer et M",
+    "[europe] Affaire Epstein : quasi unanime, le Congrès passe outre le veto de Trump et lui inflige un",
+    "[sport] France - Norvège. À quelle heure et sur quelle chaîne TV suivre la demi-finale de l’Euro f",
+    "[innovation] Session de l'innovation Radio France : Comment l’innovation et la recherche façonnent-elle",
+    "[innovation] Comprendre les séquelles induites sur le colon par la radiothérapie",
+    "[ecologie] Intransigeante avec HugoDécrypte, aveugle face à CNews&#160;: le pluralisme à deux vitesse",
+    "[sante] Les anarchistes du bien-être, des punks qui défient les fanatiques de l’ascèse sportive",
+    "[solidarite] Football. L’ES Thaon vit la Coupe de France avec ses bénévoles et la ferveur de la Blue Ar",
+    "[solidarite] Victoire Nicolle succède à Ericka Cogne à la Direction générale de Télémaque",
     "[culture] Calendrier de l’Avent, jour 17 : on regarde quoi en attendant Noël ?",
-    "[culture] Bernard Moitessier, navigateur hypersensible, revit grâce à des archives inédites",
-    "[insolite] Les toulousains de Voxoria en finale de « la France a un incroyable talent » - Toulouse7.c"
-  ]
+    "[insolite] « Des scènes insolites et festives » : une entreprise du bâtiment fait des vidéos amusante",
+    "[insolite] Australie : Elle a fait boire une pinte de bière à un renne, une dirigeante d’extrême droi"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères",
+        "commons": "(photo site)",
+        "page": "https://commons.wikimedia.org/wiki/File%3AArchitectural_Detail_-_Nancy_-_Grand_Est_-_France_-_02_(52160544516).jpg"
+      },
+      {
+        "article": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe afric",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "éducation : Télémaque étend son soutien aux Hauts-de-France",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }
