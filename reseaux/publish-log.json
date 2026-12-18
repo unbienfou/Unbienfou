@@ -1,10 +1,35 @@
 {
-  "date": "2026-12-17T16:33:47.316Z",
+  "date": "2026-12-18T10:03:17.499Z",
   "resultats": [
     {
-      "titre": "football : le Paris Saint-Germain et le Paris FC se qualifient pour les barrages de la Ligue des champions féminine",
+      "titre": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères",
+      "reseau": "linkedin",
+      "id": "urn:li:share:7539630886305054720"
+    },
+    {
+      "titre": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères",
       "reseau": "instagram",
-      "id": "17963469288017723"
+      "id": "18080125238604423"
+    },
+    {
+      "titre": "Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny",
+      "reseau": "linkedin",
+      "id": "urn:li:share:7539631046926032896"
+    },
+    {
+      "titre": "Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny",
+      "reseau": "instagram",
+      "id": "18108651422551178"
+    },
+    {
+      "titre": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain",
+      "reseau": "linkedin",
+      "id": "urn:li:share:7539631209283362816"
+    },
+    {
+      "titre": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain",
+      "reseau": "instagram",
+      "id": "18140743330709499"
     }
   ],
   "erreurs": []

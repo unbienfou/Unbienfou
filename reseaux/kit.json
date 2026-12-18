@@ -13,7 +13,11 @@
         "x": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères\n\nPour la première fois, des œuvres de street art issues de la rue sont proposées aux enchères à Nancy.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny",
@@ -27,7 +31,11 @@
         "x": "Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny\n\nLa commune de Valigny, dans l’Allier, accueille une réunion pour présenter le projet d’une école alternative bilingue.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain",
@@ -41,7 +49,11 @@
         "x": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain\n\nAmandine Pinto, cheffe d’entreprise martiniquaise, a choisi Dakar pour développer son activité dans le secteur du luxe africain.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
