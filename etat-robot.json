@@ -1,58 +1,34 @@
 {
-  "date": "2026-12-18T06:36:52.219Z",
-  "edition": "7 h",
-  "fluxTotal": 122,
-  "fluxActifs": 117,
+  "date": "2026-12-18T19:43:32.156Z",
+  "edition": "17 h",
+  "fluxTotal": 129,
+  "fluxActifs": 126,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
-    "https://www.directvelo.com/feed",
-    "https://trustmyscience.com/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
   "nouveauxArticles": 13,
-  "articlesTotal": 38,
+  "articlesTotal": 40,
   "photosArticles": 36,
   "illustrationsIA": 33,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] « La Gen Z a imprimé davantage de photos l’an passé que les boomers »… L’impression photo ",
-    "[france] Pourquoi les délais de calcul des pensions de retraite sont-ils plus longs ?",
-    "[regions] Toulon : sur Instagram, Guillaume tend son micro aux bonnes nouvelles - mesinfos",
-    "[europe] Intercepteur endo-atmosphérique : MBDA salue la réussite du consortium HYDIS2dp - Mer et M",
-    "[europe] Affaire Epstein : quasi unanime, le Congrès passe outre le veto de Trump et lui inflige un",
-    "[sport] France - Norvège. À quelle heure et sur quelle chaîne TV suivre la demi-finale de l’Euro f",
-    "[innovation] Session de l'innovation Radio France : Comment l’innovation et la recherche façonnent-elle",
-    "[innovation] Comprendre les séquelles induites sur le colon par la radiothérapie",
-    "[ecologie] Intransigeante avec HugoDécrypte, aveugle face à CNews&#160;: le pluralisme à deux vitesse",
-    "[sante] Les anarchistes du bien-être, des punks qui défient les fanatiques de l’ascèse sportive",
-    "[solidarite] Football. L’ES Thaon vit la Coupe de France avec ses bénévoles et la ferveur de la Blue Ar",
-    "[solidarite] Victoire Nicolle succède à Ericka Cogne à la Direction générale de Télémaque",
-    "[culture] Calendrier de l’Avent, jour 17 : on regarde quoi en attendant Noël ?",
-    "[insolite] « Des scènes insolites et festives » : une entreprise du bâtiment fait des vidéos amusante",
-    "[insolite] Australie : Elle a fait boire une pinte de bière à un renne, une dirigeante d’extrême droi"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères",
-        "commons": "(photo site)",
-        "page": "https://commons.wikimedia.org/wiki/File%3AArchitectural_Detail_-_Nancy_-_Grand_Est_-_France_-_02_(52160544516).jpg"
-      },
-      {
-        "article": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe afric",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "éducation : Télémaque étend son soutien aux Hauts-de-France",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[france] Les pompiers venaient pour leur calendrier, ils sauvent la retrait&#xE9;e",
+    "[regions] Les élus du GPS&amp;O saluent les avancées du projet de ligne nouvelle Paris Normandie... ",
+    "[europe] Mise en pause d’usines Stellantis : “une solution de fortune” qui ne résout pas la crise",
+    "[europe] Italie : huit femmes et sept enfants migrants morts lors d'un naufrage à Lampedusa",
+    "[sport] Vidéos contre Vidéos, le 32e de finale de Coupe de France entre Milizac et le Paris-SG ser",
+    "[innovation] L’Airbus d’Air Caraïbes a décollé avec 361 passagers et atterri à Orly avec un de plus",
+    "[innovation] Museum Connections 2027 : l’intelligence artificielle s’invite dans l’expérience muséale -",
+    "[ecologie] Charbon : la consommation mondiale atteint un nouveau record en 2026 - RFI",
+    "[sante] 6 astuces pour survire au marathon des f&#xEA;tes",
+    "[sante] Plus de 12 tonnes de protoxyde d'azote saisies pr&#xE8;s de Douai, dans le Nord, trois hom",
+    "[solidarite] « Nous travaillons ensemble au service de la sécurité de tous »: à Dives-sur-Mer, la Socié",
+    "[culture] Les romans les plus attendus de la rentrée littéraire de janvier 2027 - L'Éclaireur Fnac",
+    "[culture] Succès du marché de Noël à Allègre : nouveautés et animations au centre George-Sand - L’Év",
+    "[insolite] Versailles oubliée, cocasse ou nostalgique : une exposition vous emmène sur les traces de "
+  ]
 }
