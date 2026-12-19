@@ -1,56 +1,34 @@
 {
-  "date": "2026-12-19T06:35:14.580Z",
-  "edition": "7 h",
-  "fluxTotal": 120,
-  "fluxActifs": 117,
+  "date": "2026-12-19T12:17:25.706Z",
+  "edition": "17 h",
+  "fluxTotal": 129,
+  "fluxActifs": 126,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 8,
-  "articlesTotal": 36,
-  "photosArticles": 36,
-  "illustrationsIA": 31,
+  "nouveauxArticles": 9,
+  "articlesTotal": 40,
+  "photosArticles": 40,
+  "illustrationsIA": 36,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] « La Gen Z a imprimé davantage de photos l’an passé que les boomers »… L’impression photo ",
-    "[france] Cours de couture : un loisir... et des &#xE9;conomies",
-    "[regions] Dans ce petit village du Gard, cette taxe payée par tous les propriétaires et locataires v",
-    "[europe] Allemagne, Italie et Liban : les informations de la nuit",
-    "[europe] Bart De Wever a-t-il éloigné la Belgique de son rôle de médiateur en Europe? - L'Echo",
-    "[sport] Les Bleus du badminton veulent confirmer leur nouveau statut - equipedefrance.com",
-    "[innovation] L’Airbus d’Air Caraïbes a décollé avec 361 passagers et atterri à Orly avec un de plus",
-    "[innovation] En Chine, le boom des secteurs de pointe ne compense pas l’inquiétant déclin du reste de l",
-    "[ecologie] Les 14 000 salari&#xE9;s de TotalEnergies vont b&#xE9;n&#xE9;ficier d'une hausse de salair",
-    "[sante] Comment retrouver l’espoir dans un monde incertain ?",
-    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
-    "[solidarite] Saverdun. Sauvetage : Alana et Margot en finale des championnats de France - ladepeche.fr",
-    "[culture] De Napoléon III aux stars du cinéma : à Vichy, l’Aletti Palace cache une histoire fascinan",
-    "[culture] Le Français Sébastien Vaniček, qui a signé Evil Dead Burn, réalisera le prochain film Alie",
-    "[insolite] 66 minutes : grand format - Programme TV Ouest-France"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël",
-        "commons": "(photo site)",
-        "page": "https://commons.wikimedia.org/wiki/File%3AStrasbourg_capitale_de_No%C3%ABl_grand_sapin_2014_01.jpg"
-      },
-      {
-        "article": "handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[france] Washington autorise pr&#xE8;s de 7&#xA0;milliards de dollars de vente d'armes &#xE0; Isra&",
+    "[regions] Les travaux du système d’endiguement du quartier Madagascar sont attendus pour février 202",
+    "[regions] L’OGC Nice qualifié pour les 16es de finale de la Coupe de France après son succès contre ",
+    "[europe] Banques, achats en ligne, réseaux sociaux… l'UE lutte contre les arnaques",
+    "[sport] \"Ma vie s’est effondrée en quelques fractions de seconde\": l’athlète Julia Chérot diagnost",
+    "[innovation] Les bois des rennes, porteurs d'espoirs",
+    "[innovation] L&#8217;étoile de Bethléem n&#8217;aurait jamais existé : cette étude remet en cause le ré",
+    "[ecologie] Budget 2027 : 155&#xA0;000 propri&#xE9;taires de panneaux solaires affect&#xE9;s par la r&",
+    "[sante] Comment passer de bonnes f&#xEA;tes&#xA0;?",
+    "[sante] La rougeole de retour en Bulgarie : “Les non-vaccinés ne font l’objet d’aucun suivi”",
+    "[solidarite] Pourquoi la première de « Dune 3 » a été annulée à la dernière minute en Chine",
+    "[culture] EN CHIFFRES : Les incroyables records détenus par Hamilton à l’approche de son 400e Grand ",
+    "[culture] Dix (très) bons films à voir gratuitement avant qu’ils ne quittent France.tv",
+    "[insolite] Espagne : 53 heures la main collée à une Fiat 500, un défi hors du commun (et stupide) pou"
+  ]
 }
