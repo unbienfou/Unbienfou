@@ -13,7 +13,11 @@
         "x": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël\n\nLes marchés de Noël alsaciens brillent de mille feux.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro",
@@ -27,7 +31,11 @@
         "x": "Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro\n\nLes Françaises battent la Norvège 33 à 32 dans les dernières secondes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers",
@@ -41,7 +49,11 @@
         "x": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers\n\nUne startup française produit des œufs sans poule, à base de protéines végétales.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
