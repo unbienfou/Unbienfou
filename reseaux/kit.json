@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "visuels": [
     {
-      "titre": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères",
-      "rubrique": "culture",
-      "source": "France 3 Régions",
-      "imagePath": "static/reseaux/2026-12-18.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-18.jpg",
-      "altText": "Illustration Un bien fou : Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères",
+      "titre": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël",
+      "rubrique": "regions",
+      "source": "France Info",
+      "imagePath": "static/reseaux/2026-12-19.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-19.jpg",
+      "altText": "Illustration Un bien fou : Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël",
       "legendes": {
-        "linkedin": "☀️ Culture — une bonne nouvelle vérifiée.\n\n« Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères »\n\nPour la première fois, des œuvres de street art issues de la rue sont proposées aux enchères à Nancy.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères\n\nPour la première fois, des œuvres de street art issues de la rue sont proposées aux enchères à Nancy.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël »\n\nLes marchés de Noël alsaciens brillent de mille feux.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël\n\nLes marchés de Noël alsaciens brillent de mille feux.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny",
-      "rubrique": "regions",
-      "source": "La Montagne",
-      "imagePath": "static/reseaux/2026-12-18-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-18-2.jpg",
-      "altText": "Illustration Un bien fou : Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny",
+      "titre": "handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro",
+      "rubrique": "sport",
+      "source": "RFI",
+      "imagePath": "static/reseaux/2026-12-19-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-19-2.jpg",
+      "altText": "Illustration Un bien fou : Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro",
       "legendes": {
-        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny »\n\nLa commune de Valigny, dans l’Allier, accueille une réunion pour présenter le projet d’une école alternative bilingue.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Auvergne-Rhône-Alpes : un projet d’école alternative bilingue voit le jour à Valigny\n\nLa commune de Valigny, dans l’Allier, accueille une réunion pour présenter le projet d’une école alternative bilingue.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Sport — une bonne nouvelle vérifiée.\n\n« Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro »\n\nLes Françaises battent la Norvège 33 à 32 dans les dernières secondes.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro\n\nLes Françaises battent la Norvège 33 à 32 dans les dernières secondes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain",
-      "rubrique": "regions",
-      "source": "La 1ère France Info (Guadeloupe)",
-      "imagePath": "static/reseaux/2026-12-18-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-18-3.jpg",
-      "altText": "Illustration Un bien fou : Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain",
+      "titre": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers",
+      "rubrique": "innovation",
+      "source": "Le Parisien",
+      "imagePath": "static/reseaux/2026-12-19-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-19-3.jpg",
+      "altText": "Illustration Un bien fou : France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers",
       "legendes": {
-        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain »\n\nAmandine Pinto, cheffe d’entreprise martiniquaise, a choisi Dakar pour développer son activité dans le secteur du luxe africain.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain\n\nAmandine Pinto, cheffe d’entreprise martiniquaise, a choisi Dakar pour développer son activité dans le secteur du luxe africain.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers »\n\nUne startup française produit des œufs sans poule, à base de protéines végétales.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers\n\nUne startup française produit des œufs sans poule, à base de protéines végétales.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
