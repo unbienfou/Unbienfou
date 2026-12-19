@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1797057233606,
-    "url": "https://www.20minutes.fr/societe/4269454-20261212-peux-etre-veux-marseille-concours-miss-cagole-nomade-antipodes-miss-france?at_medium=display&amp;at_campaign=149",
-    "texte": "Un concours qui célèbre la diversité et l’audace : le défi Miss Cagole Nomade Un événement original et inclusif met en lumière la liberté de s’affirmer sans stéréotypes. Une initiative qui bouscule les codes traditionnels de la beauté."
-  },
-  {
-    "ts": 1797057233606,
-    "url": "https://sciencepost.fr/a-taipei-les-camions-poubelles-jouent-fur-elise-mais-c-est-le-sac-payant-qui-a-fait-chuter-les-dechets-de-65/",
-    "texte": "écologie : des camions-poubelles à Taipei jouent Für Elise pour réduire les déchets de 65 % À Taipei, les camions-poubelles jouent une mélodie classique pour inciter les habitants à trier leurs déchets. Une initiative qui a permis une baisse spectaculaire des ordures."
-  },
-  {
-    "ts": 1797057233606,
-    "url": "https://www.pourlascience.fr/sd/science-des-materiaux/cellules-photovoltaique-une-astuce-permet-d-utiliser-une-couche-de-silicium-ultramince-29838.php",
-    "texte": "énergie : des cellules photovoltaïques utilisent une couche de silicium ultramince pour plus d’efficacité Des chercheurs ont mis au point des cellules photovoltaïques avec une couche de silicium ultramince, permettant d’augmenter leur rendement. Une innovation prometteuse pour l’énergie solaire."
-  },
-  {
     "ts": 1797143755009,
     "url": "https://www.franceinfo.fr/environnement/plus-de-3-000-kilometres-en-80-jours-tractes-par-la-force-du-vent-une-incroyable-expedition-propre-et-durable-a-travers-l-antarctique_8325972.html",
     "texte": "mobilité : plus de 3 000 kilomètres en 80 jours, une expédition « propre et durable » à travers l’Antarctique Une équipe internationale a réalisé un exploit sportif et écologique en traversant l’Antarctique sans carburant, uniquement grâce à la force du vent."
@@ -103,5 +88,20 @@
     "ts": 1797575815531,
     "url": "https://www.telemaque.org/2026/12/17/financement-fse-hauts-de-france-telemaque/",
     "texte": "éducation : Télémaque étend son soutien aux Hauts-de-France Le programme Télémaque, qui accompagne des jeunes issus de milieux modestes, étend son action aux Hauts-de-France. Une initiative qui renforce l’égalité des chances."
+  },
+  {
+    "ts": 1797662117195,
+    "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/villages-illumines-balades-a-la-lanterne-gourmandises-un-noel-en-alsace_8335491.html",
+    "texte": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël Les marchés de Noël alsaciens brillent de mille feux. Les villages se parent de guirlandes et de sapins géants."
+  },
+  {
+    "ts": 1797662117195,
+    "url": "https://www.rfi.fr/fr/sports/20261218-euro-de-hand-h%C3%A9ro%C3%AFques-les-bleues-s-offrent-la-norv%C3%A8ge-et-une-place-en-finale",
+    "texte": "handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro Les Françaises battent la Norvège 33 à 32 dans les dernières secondes. Une qualification historique pour la finale."
+  },
+  {
+    "ts": 1797662117195,
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmY1bktRaXM2dVMtZHZwaHpfTHRvbVBodk53SWVSb2UxaFlHekZKdHIzTU1aeV9zOE0xcko1b1RIVzlhZUJuQml5U0g2VEUtT1NkQ1FMRUFfZ0VSV1ZWU1dVNmxxRDl4a0staE55WkVHMF80YzJ1TVI0WUZfQzNIR1ZPS1BlTmlob2JsX1c5bmFaSmdTajN3UUhOWFdnX1pKZFh5RXV5Y0p5QnhsTHktZG1ZWkZxdkt2NWdqRW8xNV9RRURUQ2lsZkZJaVlaQ1NkS1d4MDBvMWJlVVZEblpV?oc=5",
+    "texte": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers Une startup française produit des œufs sans poule, à base de protéines végétales. Une alternative durable pour l’industrie agroalimentaire."
   }
 ]

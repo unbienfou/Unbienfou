@@ -1,34 +1,56 @@
 {
-  "date": "2026-12-18T19:43:32.156Z",
-  "edition": "17 h",
-  "fluxTotal": 129,
-  "fluxActifs": 126,
+  "date": "2026-12-19T06:35:14.580Z",
+  "edition": "7 h",
+  "fluxTotal": 120,
+  "fluxActifs": 117,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 13,
-  "articlesTotal": 40,
+  "nouveauxArticles": 8,
+  "articlesTotal": 36,
   "photosArticles": 36,
-  "illustrationsIA": 33,
+  "illustrationsIA": 31,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] « La Gen Z a imprimé davantage de photos l’an passé que les boomers »… L’impression photo ",
-    "[france] Les pompiers venaient pour leur calendrier, ils sauvent la retrait&#xE9;e",
-    "[regions] Les élus du GPS&amp;O saluent les avancées du projet de ligne nouvelle Paris Normandie... ",
-    "[europe] Mise en pause d’usines Stellantis : “une solution de fortune” qui ne résout pas la crise",
-    "[europe] Italie : huit femmes et sept enfants migrants morts lors d'un naufrage à Lampedusa",
-    "[sport] Vidéos contre Vidéos, le 32e de finale de Coupe de France entre Milizac et le Paris-SG ser",
+    "[france] Cours de couture : un loisir... et des &#xE9;conomies",
+    "[regions] Dans ce petit village du Gard, cette taxe payée par tous les propriétaires et locataires v",
+    "[europe] Allemagne, Italie et Liban : les informations de la nuit",
+    "[europe] Bart De Wever a-t-il éloigné la Belgique de son rôle de médiateur en Europe? - L'Echo",
+    "[sport] Les Bleus du badminton veulent confirmer leur nouveau statut - equipedefrance.com",
     "[innovation] L’Airbus d’Air Caraïbes a décollé avec 361 passagers et atterri à Orly avec un de plus",
-    "[innovation] Museum Connections 2027 : l’intelligence artificielle s’invite dans l’expérience muséale -",
-    "[ecologie] Charbon : la consommation mondiale atteint un nouveau record en 2026 - RFI",
-    "[sante] 6 astuces pour survire au marathon des f&#xEA;tes",
-    "[sante] Plus de 12 tonnes de protoxyde d'azote saisies pr&#xE8;s de Douai, dans le Nord, trois hom",
-    "[solidarite] « Nous travaillons ensemble au service de la sécurité de tous »: à Dives-sur-Mer, la Socié",
-    "[culture] Les romans les plus attendus de la rentrée littéraire de janvier 2027 - L'Éclaireur Fnac",
-    "[culture] Succès du marché de Noël à Allègre : nouveautés et animations au centre George-Sand - L’Év",
-    "[insolite] Versailles oubliée, cocasse ou nostalgique : une exposition vous emmène sur les traces de "
-  ]
+    "[innovation] En Chine, le boom des secteurs de pointe ne compense pas l’inquiétant déclin du reste de l",
+    "[ecologie] Les 14 000 salari&#xE9;s de TotalEnergies vont b&#xE9;n&#xE9;ficier d'une hausse de salair",
+    "[sante] Comment retrouver l’espoir dans un monde incertain ?",
+    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
+    "[solidarite] Saverdun. Sauvetage : Alana et Margot en finale des championnats de France - ladepeche.fr",
+    "[culture] De Napoléon III aux stars du cinéma : à Vichy, l’Aletti Palace cache une histoire fascinan",
+    "[culture] Le Français Sébastien Vaniček, qui a signé Evil Dead Burn, réalisera le prochain film Alie",
+    "[insolite] 66 minutes : grand format - Programme TV Ouest-France"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël",
+        "commons": "(photo site)",
+        "page": "https://commons.wikimedia.org/wiki/File%3AStrasbourg_capitale_de_No%C3%ABl_grand_sapin_2014_01.jpg"
+      },
+      {
+        "article": "handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }

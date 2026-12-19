@@ -6,16 +6,70 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:43:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:35:22 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Guyane : la soupe populaire de Tatie Léodate reprend vie grâce à ses enfants</title>
-      <description><![CDATA[Les enfants de Tatie Léodate, une figure locale connue pour son engagement social, relancent la soupe populaire qui avait fermé ses portes. Une initiative solidaire qui redonne espoir aux plus démunis.]]></description>
-      <link>https://la1ere.franceinfo.fr/guyane/la-soupe-populaire-de-tatie-leodate-reprend-vie-grace-a-ses-enfants-1768703.html</link>
-      <guid isPermaLink="true">https://la1ere.franceinfo.fr/guyane/la-soupe-populaire-de-tatie-leodate-reprend-vie-grace-a-ses-enfants-1768703.html</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
+      <title>Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël</title>
+      <description><![CDATA[Les marchés de Noël alsaciens brillent de mille feux. Les villages se parent de guirlandes et de sapins géants.]]></description>
+      <link>https://www.franceinfo.fr/replay-jt/france-2/13-heures/villages-illumines-balades-a-la-lanterne-gourmandises-un-noel-en-alsace_8335491.html#xtor=RSS-3-%5Bfrance%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/replay-jt/france-2/13-heures/villages-illumines-balades-a-la-lanterne-gourmandises-un-noel-en-alsace_8335491.html#xtor=RSS-3-%5Bfrance%5D</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
       <category>Régions</category>
-      <source url="https://la1ere.franceinfo.fr/guyane/la-soupe-populaire-de-tatie-leodate-reprend-vie-grace-a-ses-enfants-1768703.html">Un bien fou (La 1ère France Info Guyane)</source>
+      <source url="https://www.franceinfo.fr/replay-jt/france-2/13-heures/villages-illumines-balades-a-la-lanterne-gourmandises-un-noel-en-alsace_8335491.html#xtor=RSS-3-%5Bfrance%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro</title>
+      <description><![CDATA[Les Françaises battent la Norvège 33 à 32 dans les dernières secondes. Une qualification historique pour la finale.]]></description>
+      <link>https://www.rfi.fr/fr/sports/20261218-euro-de-hand-h%C3%A9ro%C3%AFques-les-bleues-s-offrent-la-norv%C3%A8ge-et-une-place-en-finale</link>
+      <guid isPermaLink="true">https://www.rfi.fr/fr/sports/20261218-euro-de-hand-h%C3%A9ro%C3%AFques-les-bleues-s-offrent-la-norv%C3%A8ge-et-une-place-en-finale</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Sport</category>
+      <source url="https://www.rfi.fr/fr/sports/20261218-euro-de-hand-h%C3%A9ro%C3%AFques-les-bleues-s-offrent-la-norv%C3%A8ge-et-une-place-en-finale">Un bien fou (RFI)</source>
+    </item>
+    <item>
+      <title>France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers</title>
+      <description><![CDATA[Une startup française produit des œufs sans poule, à base de protéines végétales. Une alternative durable pour l’industrie agroalimentaire.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmY1bktRaXM2dVMtZHZwaHpfTHRvbVBodk53SWVSb2UxaFlHekZKdHIzTU1aeV9zOE0xcko1b1RIVzlhZUJuQml5U0g2VEUtT1NkQ1FMRUFfZ0VSV1ZWU1dVNmxxRDl4a0staE55WkVHMF80YzJ1TVI0WUZfQzNIR1ZPS1BlTmlob2JsX1c5bmFaSmdTajN3UUhOWFdnX1pKZFh5RXV5Y0p5QnhsTHktZG1ZWkZxdkt2NWdqRW8xNV9RRURUQ2lsZkZJaVlaQ1NkS1d4MDBvMWJlVVZEblpV?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmY1bktRaXM2dVMtZHZwaHpfTHRvbVBodk53SWVSb2UxaFlHekZKdHIzTU1aeV9zOE0xcko1b1RIVzlhZUJuQml5U0g2VEUtT1NkQ1FMRUFfZ0VSV1ZWU1dVNmxxRDl4a0staE55WkVHMF80YzJ1TVI0WUZfQzNIR1ZPS1BlTmlob2JsX1c5bmFaSmdTajN3UUhOWFdnX1pKZFh5RXV5Y0p5QnhsTHktZG1ZWkZxdkt2NWdqRW8xNV9RRURUQ2lsZkZJaVlaQ1NkS1d4MDBvMWJlVVZEblpV?oc=5</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <source url="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmY1bktRaXM2dVMtZHZwaHpfTHRvbVBodk53SWVSb2UxaFlHekZKdHIzTU1aeV9zOE0xcko1b1RIVzlhZUJuQml5U0g2VEUtT1NkQ1FMRUFfZ0VSV1ZWU1dVNmxxRDl4a0staE55WkVHMF80YzJ1TVI0WUZfQzNIR1ZPS1BlTmlob2JsX1c5bmFaSmdTajN3UUhOWFdnX1pKZFh5RXV5Y0p5QnhsTHktZG1ZWkZxdkt2NWdqRW8xNV9RRURUQ2lsZkZJaVlaQ1NkS1d4MDBvMWJlVVZEblpV?oc=5">Un bien fou (Le Parisien)</source>
+    </item>
+    <item>
+      <title>Cyclisme : Paul Seixas attendu sur le Tour de France 2027</title>
+      <description><![CDATA[Le cyclisme français se réjouit de l'émergence d'un nouveau talent. Paul Seixas pourrait bientôt briller sur la plus grande course cycliste au monde.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaWxGZ01XSDdIOE9KSjhWdHJRMGVsVFg2N2FkSVYtN2s3T0FqN00yRlRWdXlRSHgxZDFXODQ3dktnYnp5eGxyUjRqTEt2N3hJREFKTW9GZGF5OHJ4eVZudkxQaFI1THNVSWlPTVY4djdXOVJWejNCTEliRTF2QTBTbjJ1alJ4a2hhUy05dkFzQWMxanRSVkJkVS0zMDhvZUVNdjVNZ3dZZXlMS0hQemExaFpQazVXRUZ4Qzd2NW1Md3ZEbDJsdGRUa0oyRDhLaVB0TDFEUm1tZDJRRDJFVDMzVTJOYlp1b1FzOW1sTDhuSFFnTmdkcXpkRmYtQVIwQnc?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaWxGZ01XSDdIOE9KSjhWdHJRMGVsVFg2N2FkSVYtN2s3T0FqN00yRlRWdXlRSHgxZDFXODQ3dktnYnp5eGxyUjRqTEt2N3hJREFKTW9GZGF5OHJ4eVZudkxQaFI1THNVSWlPTVY4djdXOVJWejNCTEliRTF2QTBTbjJ1alJ4a2hhUy05dkFzQWMxanRSVkJkVS0zMDhvZUVNdjVNZ3dZZXlMS0hQemExaFpQazVXRUZ4Qzd2NW1Md3ZEbDJsdGRUa0oyRDhLaVB0TDFEUm1tZDJRRDJFVDMzVTJOYlp1b1FzOW1sTDhuSFFnTmdkcXpkRmYtQVIwQnc?oc=5</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Sport</category>
+      <source url="https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaWxGZ01XSDdIOE9KSjhWdHJRMGVsVFg2N2FkSVYtN2s3T0FqN00yRlRWdXlRSHgxZDFXODQ3dktnYnp5eGxyUjRqTEt2N3hJREFKTW9GZGF5OHJ4eVZudkxQaFI1THNVSWlPTVY4djdXOVJWejNCTEliRTF2QTBTbjJ1alJ4a2hhUy05dkFzQWMxanRSVkJkVS0zMDhvZUVNdjVNZ3dZZXlMS0hQemExaFpQazVXRUZ4Qzd2NW1Md3ZEbDJsdGRUa0oyRDhLaVB0TDFEUm1tZDJRRDJFVDMzVTJOYlp1b1FzOW1sTDhuSFFnTmdkcXpkRmYtQVIwQnc?oc=5">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Basketball : Victor Wembanyama, une pépite française sous les projecteurs</title>
+      <description><![CDATA[Le basketball français compte sur l'un de ses plus grands talents actuels. Victor Wembanyama continue de faire parler de lui sur la scène internationale.]]></description>
+      <link>https://rmcsport.bfmtv.com/basket/victor-wembanyama_DN-202212290189.html</link>
+      <guid isPermaLink="true">https://rmcsport.bfmtv.com/basket/victor-wembanyama_DN-202212290189.html</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Sport</category>
+      <source url="https://rmcsport.bfmtv.com/basket/victor-wembanyama_DN-202212290189.html">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Un outil visuel et pédagogique pour contrer les idées reçues sur le climat</title>
+      <description><![CDATA[Face à la désinformation, un média spécialisé propose une infographie claire et accessible. Son objectif : apporter des arguments scientifiques à ceux qui doutent encore.]]></description>
+      <link>https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/</link>
+      <guid isPermaLink="true">https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Les champignons, nouvelle star des assiettes grâce à une reconversion audacieuse</title>
+      <description><![CDATA[Une initiative locale transforme des écuries abandonnées en un lieu de production innovant. Les convives découvrent des saveurs uniques, cultivées avec passion et respect de l’environnement.]]></description>
+      <link>https://france3-regions.franceinfo.fr/occitanie/gard/nimes/les-champignons-rencontrent-un-franc-succes-au-restaurant-une-jeune-camarguaise-cultive-une-champignonniere-dans-d-anciennes-ecuries-3467492.html</link>
+      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/occitanie/gard/nimes/les-champignons-rencontrent-un-franc-succes-au-restaurant-une-jeune-camarguaise-cultive-une-champignonniere-dans-d-anciennes-ecuries-3467492.html</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://france3-regions.franceinfo.fr/occitanie/gard/nimes/les-champignons-rencontrent-un-franc-succes-au-restaurant-une-jeune-camarguaise-cultive-une-champignonniere-dans-d-anciennes-ecuries-3467492.html">Un bien fou (Presse francaise)</source>
     </item>
     <item>
       <title>Bourgogne-Franche-Comté : un Franc-comtois brille en finale des Meilleurs jeunes boulangers de France</title>
@@ -144,15 +198,6 @@
       <source url="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMUE2bWJJWlV5ZnNySTdabGYyTEdaa0N6T3hOR09ycTd6M3F1QTA5RjhMRnBMX1o4cVYzUjVnM1BFR3EydGxiYno2d1FtbjN1TUJYajJLTVNWM1FWbmljcl9EWUU2ZGE0Nl9hVW5rRENWMGpQbEo0MkhheVRUbzhkYWJyVkdWeFR4cHhOaWRrcU1Cd2d5Y0VqcUZCUTBFd2xWclQ3NkU2QUhpSlpzNGVReGVrS09kNnBDcVZmdE9XaTBQOHhtdWNGYWptVVNqWlZiQ0hqRzdueGExTXFsaERuT0FUeXE0bkpmVzFlMllHYlY?oc=5">Un bien fou (La Montagne)</source>
     </item>
     <item>
-      <title>Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain</title>
-      <description><![CDATA[Amandine Pinto, cheffe d’entreprise martiniquaise, a choisi Dakar pour développer son activité dans le secteur du luxe africain. Une réussite qui illustre l’attractivité du continent et la diversité des talents francophones.]]></description>
-      <link>https://la1ere.franceinfo.fr/a-dakar-la-cheffe-d-entreprise-martiniquaise-amandine-pinto-inscrit-son-activite-dans-le-secteur-du-luxe-africain-1766492.html</link>
-      <guid isPermaLink="true">https://la1ere.franceinfo.fr/a-dakar-la-cheffe-d-entreprise-martiniquaise-amandine-pinto-inscrit-son-activite-dans-le-secteur-du-luxe-africain-1766492.html</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="https://la1ere.franceinfo.fr/a-dakar-la-cheffe-d-entreprise-martiniquaise-amandine-pinto-inscrit-son-activite-dans-le-secteur-du-luxe-africain-1766492.html">Un bien fou (La 1ère France Info (Guadeloupe))</source>
-    </item>
-    <item>
       <title>Biologie marine : un chercheur brestois distingué pour une solution d’oméga-3 durable</title>
       <description><![CDATA[Philippe Soudant, biologiste marin à Brest, reçoit une distinction du CNRS pour sa solution de production locale et durable d’oméga-3. Une avancée majeure pour la santé et l’environnement.]]></description>
       <link>https://news.google.com/rss/articles/CBMimgJBVV95cUxQQk5QOXd5T2FpZkxLX2VLODJQRDMwdzRCNGc1Rm13cTB6bFVqZ2VDbDA5X3dLT2NpRzVrcTV0MWs3eDl3RUc3eVNEa09Xbng3UTg5RVcwVnlGZlQ4MXg3YjNESy12dkZrSmZsVUIzMUx0azQ0VFA5V2RYMHZFVjN4Wmw4WTl4SFAzNzd3NFJfejV2VmN2eHFiYmVRSmZXV1hHdnNFSkNXWWxzY3lySXVBaE95SkVCUHdubVVScUI4NnI0WmhaQmVIWW9qNlZTZm51bUk4QlNIclBQc1hrejFrWWVkRG1rbzFFOEdQZmtHV1NLY3MzN2V5aEZDUmhReUtZQ2lYMjloeDVQR3lwRzZBeGl0eFlFM0lpNHc?oc=5</link>
@@ -232,51 +277,6 @@
       <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
       <category>Culture</category>
       <source url="https://france3-regions.franceinfo.fr/occitanie/herault/beziers/la-chapelle-de-la-vierge-prend-l-eau-un-appel-aux-dons-lance-pour-la-restauration-ce-monument-historique-fragilise-par-des-infiltrations-3467522.html">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Guadeloupe : un test sanguin révolutionnaire pour détecter plusieurs cancers à la fois</title>
-      <description><![CDATA[Un nouveau test sanguin, approuvé par la FDA américaine, permet désormais de dépister jusqu'à 50 types de cancers simultanément. Une innovation qui pourrait transformer le dépistage précoce en Guadeloupe.]]></description>
-      <link>https://www.guadeloupe.franceantilles.fr/actualite/sante/etats-unis-la-fda-approuve-galleri-le-tout-premier-test-sanguin-de-depistage-multi-cancer-1103436.php</link>
-      <guid isPermaLink="true">https://www.guadeloupe.franceantilles.fr/actualite/sante/etats-unis-la-fda-approuve-galleri-le-tout-premier-test-sanguin-de-depistage-multi-cancer-1103436.php</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="https://www.guadeloupe.franceantilles.fr/actualite/sante/etats-unis-la-fda-approuve-galleri-le-tout-premier-test-sanguin-de-depistage-multi-cancer-1103436.php">Un bien fou (Guadeloupe France-Antilles)</source>
-    </item>
-    <item>
-      <title>Normandie : une école primaire de Caen primée pour sa rénovation énergétique</title>
-      <description><![CDATA[Un chef d'entreprise normand a été récompensé pour avoir transformé une école primaire en un modèle d'efficacité énergétique. Le projet, qui a coûté 200 000 euros, réduit désormais la facture de chauffage de 60 %.]]></description>
-      <link>https://france3-regions.franceinfo.fr/hauts-de-france/oise/on-a-pense-au-bien-etre-des-eleves-un-chef-d-entreprise-prime-pour-son-projet-de-renovation-energetique-d-ecole-3466709.html</link>
-      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/hauts-de-france/oise/on-a-pense-au-bien-etre-des-eleves-un-chef-d-entreprise-prime-pour-son-projet-de-renovation-energetique-d-ecole-3466709.html</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://france3-regions.franceinfo.fr/hauts-de-france/oise/on-a-pense-au-bien-etre-des-eleves-un-chef-d-entreprise-prime-pour-son-projet-de-renovation-energetique-d-ecole-3466709.html">Un bien fou (France 3 Régions)</source>
-    </item>
-    <item>
-      <title>Portugal : l'école portugaise réinventée pour l'ère de l'intelligence artificielle</title>
-      <description><![CDATA[Le Portugal lance une réforme ambitieuse de son système éducatif pour préparer les élèves aux défis de l'IA. Objectif : former 100 % des enseignants d'ici 2028 et intégrer des cours de programmation dès le primaire.]]></description>
-      <link>https://www.courrierinternational.com/article/education-a-l-heure-de-l-intelligence-artificielle-le-portugal-veut-reinventer-son-ecole_296171</link>
-      <guid isPermaLink="true">https://www.courrierinternational.com/article/education-a-l-heure-de-l-intelligence-artificielle-le-portugal-veut-reinventer-son-ecole_296171</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Europe</category>
-      <source url="https://www.courrierinternational.com/article/education-a-l-heure-de-l-intelligence-artificielle-le-portugal-veut-reinventer-son-ecole_296171">Un bien fou (Courrier International)</source>
-    </item>
-    <item>
-      <title>NASA : la première vidéo 3D du vent solaire, une avancée majeure pour la physique spatiale</title>
-      <description><![CDATA[La NASA a capturé pour la première fois en 3D le vent solaire s'échappant du Soleil. Une découverte qui pourrait aider à mieux comprendre les tempêtes solaires et leurs impacts sur la Terre.]]></description>
-      <link>https://www.futura-sciences.com/sciences/actualites/soleil-cest-comme-oursin-pointes-partent-toutes-directions-nasa-filme-premiere-fois-3d-vent-echappe-soleil-140273/#xtor%3DRSS-8</link>
-      <guid isPermaLink="true">https://www.futura-sciences.com/sciences/actualites/soleil-cest-comme-oursin-pointes-partent-toutes-directions-nasa-filme-premiere-fois-3d-vent-echappe-soleil-140273/#xtor%3DRSS-8</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <source url="https://www.futura-sciences.com/sciences/actualites/soleil-cest-comme-oursin-pointes-partent-toutes-directions-nasa-filme-premiere-fois-3d-vent-echappe-soleil-140273/#xtor%3DRSS-8">Un bien fou (Futura-Sciences)</source>
-    </item>
-    <item>
-      <title>France : la vaccination contre la bronchiolite réduit la pression sur les urgences pédiatriques</title>
-      <description><![CDATA[La campagne de vaccination contre la bronchiolite a permis de réduire significativement le nombre d'hospitalisations chez les nourrissons. Une avancée majeure pour le système de santé.]]></description>
-      <link>https://sante.lefigaro.fr/medecine/la-vaccination-contre-la-bronchiolite-nous-a-change-la-vie-plongee-dans-des-urgences-pediatriques-un-peu-moins-sous-pression-20261217</link>
-      <guid isPermaLink="true">https://sante.lefigaro.fr/medecine/la-vaccination-contre-la-bronchiolite-nous-a-change-la-vie-plongee-dans-des-urgences-pediatriques-un-peu-moins-sous-pression-20261217</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://sante.lefigaro.fr/medecine/la-vaccination-contre-la-bronchiolite-nous-a-change-la-vie-plongee-dans-des-urgences-pediatriques-un-peu-moins-sous-pression-20261217">Un bien fou (Le Figaro Santé)</source>
     </item>
   </channel>
 </rss>
