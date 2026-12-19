@@ -1,11 +1,13 @@
 name: Reseaux sociaux
 
 # Robot réseaux sociaux Un bien fou — prépare le kit du jour (visuel de marque + légendes),
-# publie sur X / LinkedIn / Instagram après le GO de Tony (commit de reseaux/GO.txt).
-# 9h05 Paris : préparation automatique du kit (aucune publication).
+# publie sur LinkedIn / Instagram automatiquement à 10h35 Paris (publication 100% auto depuis le 19/12/2026),
+# ou en rattrapage manuel via le commit de reseaux/GO.txt.
+# 9h05 Paris : préparation automatique du kit. 10h35 Paris : publication automatique.
 on:
   schedule:
-    - cron: "5 8 * * *"   # 9h05 Paris (heure d'hiver)
+    - cron: "5 8 * * *"   # 9h05 Paris — préparation du kit (heure d'hiver)
+    - cron: "35 9 * * *"  # 10h35 Paris — publication automatique
   push:
     paths: ['reseaux/GO.txt']
   workflow_dispatch:
@@ -38,8 +40,10 @@ jobs:
       - name: Déterminer le mode
         id: mode
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "5 8 * * *" ]; then
             echo "mode=prepare" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "mode=publish" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" = "push" ]; then
             echo "mode=publish" >> "$GITHUB_OUTPUT"
           else
