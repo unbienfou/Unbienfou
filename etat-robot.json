@@ -1,56 +1,37 @@
 {
-  "date": "2026-12-19T06:35:14.580Z",
-  "edition": "7 h",
-  "fluxTotal": 120,
-  "fluxActifs": 117,
+  "date": "2026-12-19T19:08:54.817Z",
+  "edition": "17 h",
+  "fluxTotal": 129,
+  "fluxActifs": 125,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
+    "https://www.estrepublicain.fr/rss",
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 8,
-  "articlesTotal": 36,
-  "photosArticles": 36,
+  "nouveauxArticles": 14,
+  "articlesTotal": 39,
+  "photosArticles": 35,
   "illustrationsIA": 31,
   "gatesNiveau1": [],
-  "rubriquesVides": [],
+  "rubriquesVides": [
+    "insolite"
+  ],
   "titresEcartes": [
     "[france] « La Gen Z a imprimé davantage de photos l’an passé que les boomers »… L’impression photo ",
-    "[france] Cours de couture : un loisir... et des &#xE9;conomies",
-    "[regions] Dans ce petit village du Gard, cette taxe payée par tous les propriétaires et locataires v",
-    "[europe] Allemagne, Italie et Liban : les informations de la nuit",
-    "[europe] Bart De Wever a-t-il éloigné la Belgique de son rôle de médiateur en Europe? - L'Echo",
-    "[sport] Les Bleus du badminton veulent confirmer leur nouveau statut - equipedefrance.com",
-    "[innovation] L’Airbus d’Air Caraïbes a décollé avec 361 passagers et atterri à Orly avec un de plus",
-    "[innovation] En Chine, le boom des secteurs de pointe ne compense pas l’inquiétant déclin du reste de l",
-    "[ecologie] Les 14 000 salari&#xE9;s de TotalEnergies vont b&#xE9;n&#xE9;ficier d'une hausse de salair",
-    "[sante] Comment retrouver l’espoir dans un monde incertain ?",
-    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
-    "[solidarite] Saverdun. Sauvetage : Alana et Margot en finale des championnats de France - ladepeche.fr",
-    "[culture] De Napoléon III aux stars du cinéma : à Vichy, l’Aletti Palace cache une histoire fascinan",
-    "[culture] Le Français Sébastien Vaniček, qui a signé Evil Dead Burn, réalisera le prochain film Alie",
-    "[insolite] 66 minutes : grand format - Programme TV Ouest-France"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël",
-        "commons": "(photo site)",
-        "page": "https://commons.wikimedia.org/wiki/File%3AStrasbourg_capitale_de_No%C3%ABl_grand_sapin_2014_01.jpg"
-      },
-      {
-        "article": "handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[france] Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
+    "[regions] « Ça fait 26 ans qu’on n’y touche pas » : pourquoi la ville de Toulon n’augmentera pas ses",
+    "[europe] Ces travailleurs indiens qui ont remplacé les esclaves en Guadeloupe",
+    "[europe] Record historique pour la maison de vente Sotheby’s France - Cult News",
+    "[sport] Badminton. TOP 12 : Rostrenen va défier des géants - Ouest-France",
+    "[innovation] Vidéo La remorque Maxicargo, l’invention aux 10 brevets made in Morbihan, se met aussi à l",
+    "[ecologie] 14 à 24 milliards d’euros perdus chaque année&#160;: comment les multinationales évitent l",
+    "[ecologie] &quot;Face au risque de l&#039;extrême droite, on ne transige pas&quot; : les Écologistes ",
+    "[sante] Azerbaïdjan interdit les réseaux sociaux aux moins de 16 ans, une tendance mondiale",
+    "[solidarite] À Noël, mets du cœur dans ta hotte",
+    "[solidarite] Après l’attaque de trois navires marchands en mer Noire, Emmanuel Macron blâme la Russie",
+    "[culture] L'acteur Fran&#xE7;ois Civil contre l'interpr&#xE8;te de John Snow dans \"Le conte de deux ",
+    "[insolite] INSOLITE. L'hommage des footballeurs aux champions de France 1967 de l'USM - ladepeche.fr",
+    "[insolite] La salariée d’un Leclerc fait un carton en dansant entre les sapins du magasin"
+  ]
 }
