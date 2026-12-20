@@ -52,14 +52,14 @@ jobs:
           set -o pipefail
           cd render/inputs
           printf '%s\n' \
-            "0b70874a2027d62f06f175b28c50b073  planche1-cover.jpg" \
-            "7dc04e9061d68ba94f5e9b76a89ac439  planche2-gaspard.jpg" \
-            "81833d71a756bd9a8da7299f5ca7d544  planche3-cactus.jpg" \
-            "df82d824e49c9a1a187872c582f65115  planche4-sante.jpg" \
-            "4f269605186d14256cadb84498d7117b  planche5-europe.jpg" \
-            "0594630c891a847ebaa52ba2decf64e5  planche6-insolite.jpg" \
-            "f05ed817a526aa59c50d07b7d5fa624e  planche7-endcard.jpg" \
-            "7437110bcbd8c81cca11cb746491e915  planche8-abonnement.jpg" \
+            "a31c8b40ce3a265ba9059cec839cbb35  planche1-cover.jpg" \
+            "ef8e67122ef987357b22195540d8d2c9  planche2-gaspard.jpg" \
+            "8a6ea540749ed26742d7023259497828  planche3-cactus.jpg" \
+            "0b56f9b63d9107162ffb4a5312745f2f  planche4-sante.jpg" \
+            "5fcdb50144a1995e3f3290bc986eb752  planche5-europe.jpg" \
+            "8bb13b89ae31eb57b613674a95b93837  planche6-insolite.jpg" \
+            "1bab793ef22743e108de03fa6e3b93ee  planche7-endcard.jpg" \
+            "e1f8a815df4e2ce1f6f56e187aacd950  planche8-abonnement.jpg" \
             "651c5a805a7cca496ff271af59739fab  musique.wav" > attendus.md5
           md5sum -c attendus.md5 2>&1 | tee -a /tmp/render.log
 
