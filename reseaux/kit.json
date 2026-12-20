@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "visuels": [
     {
-      "titre": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël",
+      "titre": "Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël",
       "rubrique": "regions",
-      "source": "France Info",
-      "imagePath": "static/reseaux/2026-12-19.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-19.jpg",
-      "altText": "Illustration Un bien fou : Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël",
+      "source": "Franceinfo",
+      "imagePath": "static/reseaux/2026-12-20.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-20.jpg",
+      "altText": "Illustration Un bien fou : Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël",
       "legendes": {
-        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël »\n\nLes marchés de Noël alsaciens brillent de mille feux.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël\n\nLes marchés de Noël alsaciens brillent de mille feux.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël »\n\nLes agriculteurs de Capesterre-Belle-Eau célèbrent une récolte record d’ignames jaunes, un tubercule traditionnel des fêtes.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël\n\nLes agriculteurs de Capesterre-Belle-Eau célèbrent une récolte record d’ignames jaunes, un tubercule traditionnel des fêtes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro",
-      "rubrique": "sport",
-      "source": "RFI",
-      "imagePath": "static/reseaux/2026-12-19-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-19-2.jpg",
-      "altText": "Illustration Un bien fou : Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro",
+      "titre": "Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires",
+      "rubrique": "sante",
+      "source": "Ouest-France",
+      "imagePath": "static/reseaux/2026-12-20-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-20-2.jpg",
+      "altText": "Illustration Un bien fou : Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires",
       "legendes": {
-        "linkedin": "☀️ Sport — une bonne nouvelle vérifiée.\n\n« Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro »\n\nLes Françaises battent la Norvège 33 à 32 dans les dernières secondes.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro\n\nLes Françaises battent la Norvège 33 à 32 dans les dernières secondes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires »\n\nFace au désert médical, ce généraliste de Saône-et-Loire plaide pour une généralisation des maisons de santé.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires\n\nFace au désert médical, ce généraliste de Saône-et-Loire plaide pour une généralisation des maisons de santé.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers",
-      "rubrique": "innovation",
-      "source": "Le Parisien",
-      "imagePath": "static/reseaux/2026-12-19-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-19-3.jpg",
-      "altText": "Illustration Un bien fou : France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers",
+      "titre": "médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques",
+      "rubrique": "sante",
+      "source": "Franceinfo",
+      "imagePath": "static/reseaux/2026-12-20-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-20-3.jpg",
+      "altText": "Illustration Un bien fou : Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques",
       "legendes": {
-        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers »\n\nUne startup française produit des œufs sans poule, à base de protéines végétales.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers\n\nUne startup française produit des œufs sans poule, à base de protéines végétales.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques »\n\nDes chercheurs français ont découvert que les bois de rennes, renouvelables chaque année, pourraient avoir des applications médicales majeures.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques\n\nDes chercheurs français ont découvert que les bois de rennes, renouvelables chaque année, pourraient avoir des applications médicales majeures.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
