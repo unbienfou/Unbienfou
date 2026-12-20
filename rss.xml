@@ -6,8 +6,125 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:08:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:37:20 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël</title>
+      <description><![CDATA[Les agriculteurs de Capesterre-Belle-Eau célèbrent une récolte record d’ignames jaunes, un tubercule traditionnel des fêtes. Cette année, les rendements dépassent les attentes grâce à des conditions climatiques favorables.]]></description>
+      <link>https://la1ere.franceinfo.fr/guadeloupe/a-capesterre-belle-eau-une-exceptionnelle-recolte-d-ignames-jaunes-a-l-approche-de-noel-1768940.html</link>
+      <guid isPermaLink="true">https://la1ere.franceinfo.fr/guadeloupe/a-capesterre-belle-eau-une-exceptionnelle-recolte-d-ignames-jaunes-a-l-approche-de-noel-1768940.html</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://la1ere.franceinfo.fr/guadeloupe/a-capesterre-belle-eau-une-exceptionnelle-recolte-d-ignames-jaunes-a-l-approche-de-noel-1768940.html">Un bien fou (Franceinfo)</source>
+    </item>
+    <item>
+      <title>Normandie : le renouveau d’un centre commercial près de Rouen entre dans sa phase finale</title>
+      <description><![CDATA[Après des mois de travaux, le centre commercial de Cléon, près de Rouen, rouvre ses portes avec une nouvelle identité. Les commerçants locaux se réjouissent de l’arrivée de nouveaux locataires et de l’amélioration des infrastructures.]]></description>
+      <link>https://actu.fr/normandie/cleon_76178/le-renouveau-de-ce-centre-commercial-pres-de-rouen-entre-dans-sa-phase-finale_65201809.html</link>
+      <guid isPermaLink="true">https://actu.fr/normandie/cleon_76178/le-renouveau-de-ce-centre-commercial-pres-de-rouen-entre-dans-sa-phase-finale_65201809.html</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://actu.fr/normandie/cleon_76178/le-renouveau-de-ce-centre-commercial-pres-de-rouen-entre-dans-sa-phase-finale_65201809.html">Un bien fou (Actu.fr)</source>
+    </item>
+    <item>
+      <title>Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires</title>
+      <description><![CDATA[Face au désert médical, ce généraliste de Saône-et-Loire plaide pour une généralisation des maisons de santé. Son combat : offrir des soins accessibles à tous, surtout dans les zones rurales.]]></description>
+      <link>https://sante.ouest-france.fr/medecins/desert-medical/un-medecin-qui-sinstalle-seul-cest-une-aberration-a-76-ans-ce-medecin-generaliste-plaide-pour-la-generalisation-des-centres-de-sante-f9b8fc40-fad1-11f1-ac39-07ca3283b1bc</link>
+      <guid isPermaLink="true">https://sante.ouest-france.fr/medecins/desert-medical/un-medecin-qui-sinstalle-seul-cest-une-aberration-a-76-ans-ce-medecin-generaliste-plaide-pour-la-generalisation-des-centres-de-sante-f9b8fc40-fad1-11f1-ac39-07ca3283b1bc</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://sante.ouest-france.fr/medecins/desert-medical/un-medecin-qui-sinstalle-seul-cest-une-aberration-a-76-ans-ce-medecin-generaliste-plaide-pour-la-generalisation-des-centres-de-sante-f9b8fc40-fad1-11f1-ac39-07ca3283b1bc">Un bien fou (Ouest-France)</source>
+    </item>
+    <item>
+      <title>Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques</title>
+      <description><![CDATA[Des chercheurs français ont découvert que les bois de rennes, renouvelables chaque année, pourraient avoir des applications médicales majeures. Une piste prometteuse pour soigner certaines maladies.]]></description>
+      <link>https://www.franceinfo.fr/sciences/les-bois-de-rennes-un-tresor-incroyable-pour-la-medecine_8335386.html</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/sciences/les-bois-de-rennes-un-tresor-incroyable-pour-la-medecine_8335386.html</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://www.franceinfo.fr/sciences/les-bois-de-rennes-un-tresor-incroyable-pour-la-medecine_8335386.html">Un bien fou (Franceinfo)</source>
+    </item>
+    <item>
+      <title>Technologie : la remorque Maxicargo, 10 brevets bretons, passe à l’électrique</title>
+      <description><![CDATA[Une entreprise bretonne a transformé sa remorque Maxicargo, déjà primée, en version électrique. Une innovation qui séduit les professionnels du transport et réduit l’empreinte carbone.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVEU2eFUwYVpNck11Zms3M2trOS1CUlN1T3pSaXc1MzZMR0ZpdnlYTjhhRlEtR0taZWRnMUFOQ1UtV2hhdzdTRFZQWHluTUhBNnBSRkQxbUlIcnRkUUdMWU9CeW1XbmZPVjdTTFhKZU0zd2RFNTRMTm5pOUlNMzcySmp1bFZDaWd4OFBlaE40U1VXTnZHZ08zYjRKaXhGcmE4bzMwQlRyMEZ3elpGTlAtaGc3b1V4SnJsT3FuNnJ5NE1sRndrUm1pSzRHajFaUVB6TU9JRDVhNGV3VFZTWHc?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVEU2eFUwYVpNck11Zms3M2trOS1CUlN1T3pSaXc1MzZMR0ZpdnlYTjhhRlEtR0taZWRnMUFOQ1UtV2hhdzdTRFZQWHluTUhBNnBSRkQxbUlIcnRkUUdMWU9CeW1XbmZPVjdTTFhKZU0zd2RFNTRMTm5pOUlNMzcySmp1bFZDaWd4OFBlaE40U1VXTnZHZ08zYjRKaXhGcmE4bzMwQlRyMEZ3elpGTlAtaGc3b1V4SnJsT3FuNnJ5NE1sRndrUm1pSzRHajFaUVB6TU9JRDVhNGV3VFZTWHc?oc=5</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <source url="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVEU2eFUwYVpNck11Zms3M2trOS1CUlN1T3pSaXc1MzZMR0ZpdnlYTjhhRlEtR0taZWRnMUFOQ1UtV2hhdzdTRFZQWHluTUhBNnBSRkQxbUlIcnRkUUdMWU9CeW1XbmZPVjdTTFhKZU0zd2RFNTRMTm5pOUlNMzcySmp1bFZDaWd4OFBlaE40U1VXTnZHZ08zYjRKaXhGcmE4bzMwQlRyMEZ3elpGTlAtaGc3b1V4SnJsT3FuNnJ5NE1sRndrUm1pSzRHajFaUVB6TU9JRDVhNGV3VFZTWHc?oc=5">Un bien fou (Actu.fr)</source>
+    </item>
+    <item>
+      <title>Biodiversité : hausse record du nombre de loups en France</title>
+      <description><![CDATA[Le dernier recensement révèle une augmentation significative de la population de loups en France. Une tendance qui montre les effets positifs des mesures de protection.]]></description>
+      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3ZVaHl2bGJWZmZkXzV3eWlfVW14OVREem04cVltdmlrcjdnV294ekpZbkQ0RDktMXl5V2NybXdFcjVxZjVkNGp2cGtqNU1PQnF1a1pkczE4M0VuZWZNYUxZYVV0ZlJsdEN4UDZpQXdQS1MyS0lGdzhjZ3NvWG9ES0twSFZubVp6Z0podA?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3ZVaHl2bGJWZmZkXzV3eWlfVW14OVREem04cVltdmlrcjdnV294ekpZbkQ0RDktMXl5V2NybXdFcjVxZjVkNGp2cGtqNU1PQnF1a1pkczE4M0VuZWZNYUxZYVV0ZlJsdEN4UDZpQXdQS1MyS0lGdzhjZ3NvWG9ES0twSFZubVp6Z0podA?oc=5</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3ZVaHl2bGJWZmZkXzV3eWlfVW14OVREem04cVltdmlrcjdnV294ekpZbkQ0RDktMXl5V2NybXdFcjVxZjVkNGp2cGtqNU1PQnF1a1pkczE4M0VuZWZNYUxZYVV0ZlJsdEN4UDZpQXdQS1MyS0lGdzhjZ3NvWG9ES0twSFZubVp6Z0podA?oc=5">Un bien fou (Paysans de Loire)</source>
+    </item>
+    <item>
+      <title>Cancer : des Français révolutionnent la lutte contre les tumeurs agressives</title>
+      <description><![CDATA[Plusieurs équipes françaises développent des traitements sur mesure et de nouveaux vaccins contre le cancer. Une course contre la montre pour sauver des vies.]]></description>
+      <link>https://sante.lefigaro.fr/traitements-sur-mesure-nouveaux-vaccins-guerison-des-tumeurs-les-plus-agressives-ces-francais-qui-revolutionnent-la-lutte-contre-le-cancer-20261219</link>
+      <guid isPermaLink="true">https://sante.lefigaro.fr/traitements-sur-mesure-nouveaux-vaccins-guerison-des-tumeurs-les-plus-agressives-ces-francais-qui-revolutionnent-la-lutte-contre-le-cancer-20261219</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://sante.lefigaro.fr/traitements-sur-mesure-nouveaux-vaccins-guerison-des-tumeurs-les-plus-agressives-ces-francais-qui-revolutionnent-la-lutte-contre-le-cancer-20261219">Un bien fou (Le Figaro Santé)</source>
+    </item>
+    <item>
+      <title>Commerce : 50 boîtes solidaires distribuées à Val d’Europe pour réchauffer les familles avant Noël</title>
+      <description><![CDATA[L’Oasis de Val d’Europe a préparé 50 boîtes solidaires remplies de denrées et de produits de première nécessité. Une initiative qui touche plusieurs dizaines de familles dans le besoin.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeHN3TFllRW9jc0FhYWpsQmFPRnlxcVhpLWllNnY0Wi0yWWJYZF9HeFNkS2llR21CVTlXR2txbHhPRUtQNHRacFk1TURWZHAwRDUyd2ZnWUFpQXpHbHJKc2lCcFJJaUJBMkFYcVdmRkdWazc1VDdvRDNaUEswR0dxb29ZR1lHYXhPZ1RsTHluZTZ1dFBSMHA4dFRpWV9uWUs0TzNYRVFpZ0xFdDVBSnNMTmE3WkhrMXNWYm9lc192ZmxJXzh3RzIxVDRGZzkzQjlSQ3ZfRkFrTzVIMXZDazVlTlBwZWhGQ3p0LTc4?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeHN3TFllRW9jc0FhYWpsQmFPRnlxcVhpLWllNnY0Wi0yWWJYZF9HeFNkS2llR21CVTlXR2txbHhPRUtQNHRacFk1TURWZHAwRDUyd2ZnWUFpQXpHbHJKc2lCcFJJaUJBMkFYcVdmRkdWazc1VDdvRDNaUEswR0dxb29ZR1lHYXhPZ1RsTHluZTZ1dFBSMHA4dFRpWV9uWUs0TzNYRVFpZ0xFdDVBSnNMTmE3WkhrMXNWYm9lc192ZmxJXzh3RzIxVDRGZzkzQjlSQ3ZfRkFrTzVIMXZDazVlTlBwZWhGQ3p0LTc4?oc=5</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Solidarité</category>
+      <source url="https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeHN3TFllRW9jc0FhYWpsQmFPRnlxcVhpLWllNnY0Wi0yWWJYZF9HeFNkS2llR21CVTlXR2txbHhPRUtQNHRacFk1TURWZHAwRDUyd2ZnWUFpQXpHbHJKc2lCcFJJaUJBMkFYcVdmRkdWazc1VDdvRDNaUEswR0dxb29ZR1lHYXhPZ1RsTHluZTZ1dFBSMHA4dFRpWV9uWUs0TzNYRVFpZ0xFdDVBSnNMTmE3WkhrMXNWYm9lc192ZmxJXzh3RzIxVDRGZzkzQjlSQ3ZfRkFrTzVIMXZDazVlTlBwZWhGQ3p0LTc4?oc=5">Un bien fou (Actu.fr)</source>
+    </item>
+    <item>
+      <title>Culture : 15 000 ouvrages vendus à 0,50 € pour les 10 ans de la Bouquine Rit</title>
+      <description><![CDATA[La librairie Bouquine Rit de Saint-Martin-d’Auxigny a fêté ses 10 ans en vendant 15 000 ouvrages à 0,50 €. Une opération qui a permis de démocratiser l’accès à la lecture.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi-gFBVV95cUxObEdEM3BWT05aSW5yd1dIeWZWUGNXVG5rY1lDRUYwZ3Z1bVQ1Y050eVpxN2FZXzU0SVRlZ0o5cXZYNlcwdVBJN0ZSR3NsZnpvVUdocGZJbUUzZkNYQ1hfQ1BRLWVFZUlxUXNCaU1icTVseDFTUEJ0MVNtZklkdTlKeVdLTXZ1eUpTVnFiUEo3N2JWNEpVc1IyaE5NS3VER0hXX2tJUk9ETVc2N1poTXZjY2gxQ2lta0Y4YVV4RmkybVRhNnZnak9ZN0FGYkxwS2ZRcUZTc2ZrRV91MlFQMklBRXg5aUVlWDA1bnZYNkVtSVIxSUhIV1NMRnN3?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi-gFBVV95cUxObEdEM3BWT05aSW5yd1dIeWZWUGNXVG5rY1lDRUYwZ3Z1bVQ1Y050eVpxN2FZXzU0SVRlZ0o5cXZYNlcwdVBJN0ZSR3NsZnpvVUdocGZJbUUzZkNYQ1hfQ1BRLWVFZUlxUXNCaU1icTVseDFTUEJ0MVNtZklkdTlKeVdLTXZ1eUpTVnFiUEo3N2JWNEpVc1IyaE5NS3VER0hXX2tJUk9ETVc2N1poTXZjY2gxQ2lta0Y4YVV4RmkybVRhNnZnak9ZN0FGYkxwS2ZRcUZTc2ZrRV91MlFQMklBRXg5aUVlWDA1bnZYNkVtSVIxSUhIV1NMRnN3?oc=5</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Solidarité</category>
+      <source url="https://news.google.com/rss/articles/CBMi-gFBVV95cUxObEdEM3BWT05aSW5yd1dIeWZWUGNXVG5rY1lDRUYwZ3Z1bVQ1Y050eVpxN2FZXzU0SVRlZ0o5cXZYNlcwdVBJN0ZSR3NsZnpvVUdocGZJbUUzZkNYQ1hfQ1BRLWVFZUlxUXNCaU1icTVseDFTUEJ0MVNtZklkdTlKeVdLTXZ1eUpTVnFiUEo3N2JWNEpVc1IyaE5NS3VER0hXX2tJUk9ETVc2N1poTXZjY2gxQ2lta0Y4YVV4RmkybVRhNnZnak9ZN0FGYkxwS2ZRcUZTc2ZrRV91MlFQMklBRXg5aUVlWDA1bnZYNkVtSVIxSUhIV1NMRnN3?oc=5">Un bien fou (Le Berry Républicain)</source>
+    </item>
+    <item>
+      <title>Insolite : une Écossaise détecte précocement la maladie de Parkinson grâce à son odorat</title>
+      <description><![CDATA[Une Écossaise a créé un test de dépistage précoce de la maladie de Parkinson en utilisant son odorat surdéveloppé. Une découverte qui pourrait révolutionner le diagnostic.]]></description>
+      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGFBRlVPV09SV3FIRi1HX0YzNjdLR3ZLUWNZZXVkMDdHa3YtQWNQdllNTUZKbmtWRHRUYlE2bjNFZkxRczVhdC1kbTh0N3hfXzY1ZzFSNl83N0xMQ0U0SWdLWUtzbUVMbGRxWFpRSmk3N01tNl9JVlU4OTZNSDlfaFhIay1qeXpqYXJxM3UtejVlWlliR1MzU0hVQnZITFJ3TDEwYzZUQTdaTVBoWDh6YWtIeWEwd2FKQ1kzbml3aw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGFBRlVPV09SV3FIRi1HX0YzNjdLR3ZLUWNZZXVkMDdHa3YtQWNQdllNTUZKbmtWRHRUYlE2bjNFZkxRczVhdC1kbTh0N3hfXzY1ZzFSNl83N0xMQ0U0SWdLWUtzbUVMbGRxWFpRSmk3N01tNl9JVlU4OTZNSDlfaFhIay1qeXpqYXJxM3UtejVlWlliR1MzU0hVQnZITFJ3TDEwYzZUQTdaTVBoWDh6YWtIeWEwd2FKQ1kzbml3aw?oc=5</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Insolite</category>
+      <source url="https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGFBRlVPV09SV3FIRi1HX0YzNjdLR3ZLUWNZZXVkMDdHa3YtQWNQdllNTUZKbmtWRHRUYlE2bjNFZkxRczVhdC1kbTh0N3hfXzY1ZzFSNl83N0xMQ0U0SWdLWUtzbUVMbGRxWFpRSmk3N01tNl9JVlU4OTZNSDlfaFhIay1qeXpqYXJxM3UtejVlWlliR1MzU0hVQnZITFJ3TDEwYzZUQTdaTVBoWDh6YWtIeWEwd2FKQ1kzbml3aw?oc=5">Un bien fou (Marie Claire)</source>
+    </item>
+    <item>
+      <title>Insolite : une salariée de Leclerc danse entre les sapins et fait un carton sur les réseaux</title>
+      <description><![CDATA[Une employée d’un magasin Leclerc a posté une vidéo d’elle dansant entre les sapins de Noël. La séquence est devenue virale et a boosté l’image de l’enseigne.]]></description>
+      <link>https://www.20minutes.fr/arts-stars/insolite/4270220-20261215-salariee-leclerc-fait-carton-dansant-entre-sapins-magasin?at_medium=display&amp;at_campaign=149</link>
+      <guid isPermaLink="true">https://www.20minutes.fr/arts-stars/insolite/4270220-20261215-salariee-leclerc-fait-carton-dansant-entre-sapins-magasin?at_medium=display&amp;at_campaign=149</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Insolite</category>
+      <source url="https://www.20minutes.fr/arts-stars/insolite/4270220-20261215-salariee-leclerc-fait-carton-dansant-entre-sapins-magasin?at_medium=display&amp;at_campaign=149">Un bien fou (20 Minutes)</source>
+    </item>
+    <item>
+      <title>Europe : au Portugal, le village isolé de Cabeça retrouve de la vie pour Noël</title>
+      <description><![CDATA[Le village de Cabeça, au Portugal, organise des fêtes de Noël pour la première fois depuis des années. Une initiative qui redonne espoir aux habitants et attire les touristes.]]></description>
+      <link>https://www.rfi.fr/fr/podcasts/reportage-international/20261220-au-portugal-le-village-isol%C3%A9-de-cabe%C3%A7a-retrouve-de-la-vie-pour-no%C3%ABl</link>
+      <guid isPermaLink="true">https://www.rfi.fr/fr/podcasts/reportage-international/20261220-au-portugal-le-village-isol%C3%A9-de-cabe%C3%A7a-retrouve-de-la-vie-pour-no%C3%ABl</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Europe</category>
+      <source url="https://www.rfi.fr/fr/podcasts/reportage-international/20261220-au-portugal-le-village-isol%C3%A9-de-cabe%C3%A7a-retrouve-de-la-vie-pour-no%C3%ABl">Un bien fou (RFI)</source>
+    </item>
+    <item>
+      <title>Le secret de la rose : l’art délicat du magret de canard révélé</title>
+      <description><![CDATA[Une technique ancestrale transforme un simple morceau de viande en une expérience culinaire raffinée. Découvrez comment sublimer ce classique de la gastronomie française.]]></description>
+      <link>https://france3-regions.franceinfo.fr/nouvelle-aquitaine/dordogne/sarlat-caneda/le-meilleur-du-magret-de-canard-le-secret-de-la-rose-de-julie-dos-reis-buquet-3467081.html</link>
+      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/nouvelle-aquitaine/dordogne/sarlat-caneda/le-meilleur-du-magret-de-canard-le-secret-de-la-rose-de-julie-dos-reis-buquet-3467081.html</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://france3-regions.franceinfo.fr/nouvelle-aquitaine/dordogne/sarlat-caneda/le-meilleur-du-magret-de-canard-le-secret-de-la-rose-de-julie-dos-reis-buquet-3467081.html">Un bien fou (Presse francaise)</source>
+    </item>
     <item>
       <title>Martinique : un agriculteur transforme son jardin créole en havre de paix pour les touristes</title>
       <description><![CDATA[Un jardin créole de Rivière-Pilote est devenu une attraction touristique grâce à un agriculteur passionné. Plusieurs dizaines de visiteurs s’y pressent chaque semaine.]]></description>
@@ -144,15 +261,6 @@
       <source url="https://www.franceinfo.fr/replay-jt/france-2/13-heures/villages-illumines-balades-a-la-lanterne-gourmandises-un-noel-en-alsace_8335491.html#xtor=RSS-3-%5Bfrance%5D">Un bien fou (France Info)</source>
     </item>
     <item>
-      <title>Handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro</title>
-      <description><![CDATA[Les Françaises battent la Norvège 33 à 32 dans les dernières secondes. Une qualification historique pour la finale.]]></description>
-      <link>https://www.rfi.fr/fr/sports/20261218-euro-de-hand-h%C3%A9ro%C3%AFques-les-bleues-s-offrent-la-norv%C3%A8ge-et-une-place-en-finale</link>
-      <guid isPermaLink="true">https://www.rfi.fr/fr/sports/20261218-euro-de-hand-h%C3%A9ro%C3%AFques-les-bleues-s-offrent-la-norv%C3%A8ge-et-une-place-en-finale</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://www.rfi.fr/fr/sports/20261218-euro-de-hand-h%C3%A9ro%C3%AFques-les-bleues-s-offrent-la-norv%C3%A8ge-et-une-place-en-finale">Un bien fou (RFI)</source>
-    </item>
-    <item>
       <title>France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers</title>
       <description><![CDATA[Une startup française produit des œufs sans poule, à base de protéines végétales. Une alternative durable pour l’industrie agroalimentaire.]]></description>
       <link>https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmY1bktRaXM2dVMtZHZwaHpfTHRvbVBodk53SWVSb2UxaFlHekZKdHIzTU1aeV9zOE0xcko1b1RIVzlhZUJuQml5U0g2VEUtT1NkQ1FMRUFfZ0VSV1ZWU1dVNmxxRDl4a0staE55WkVHMF80YzJ1TVI0WUZfQzNIR1ZPS1BlTmlob2JsX1c5bmFaSmdTajN3UUhOWFdnX1pKZFh5RXV5Y0p5QnhsTHktZG1ZWkZxdkt2NWdqRW8xNV9RRURUQ2lsZkZJaVlaQ1NkS1d4MDBvMWJlVVZEblpV?oc=5</link>
@@ -169,114 +277,6 @@
       <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
       <category>Sport</category>
       <source url="https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaWxGZ01XSDdIOE9KSjhWdHJRMGVsVFg2N2FkSVYtN2s3T0FqN00yRlRWdXlRSHgxZDFXODQ3dktnYnp5eGxyUjRqTEt2N3hJREFKTW9GZGF5OHJ4eVZudkxQaFI1THNVSWlPTVY4djdXOVJWejNCTEliRTF2QTBTbjJ1alJ4a2hhUy05dkFzQWMxanRSVkJkVS0zMDhvZUVNdjVNZ3dZZXlMS0hQemExaFpQazVXRUZ4Qzd2NW1Md3ZEbDJsdGRUa0oyRDhLaVB0TDFEUm1tZDJRRDJFVDMzVTJOYlp1b1FzOW1sTDhuSFFnTmdkcXpkRmYtQVIwQnc?oc=5">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Basketball : Victor Wembanyama, une pépite française sous les projecteurs</title>
-      <description><![CDATA[Le basketball français compte sur l'un de ses plus grands talents actuels. Victor Wembanyama continue de faire parler de lui sur la scène internationale.]]></description>
-      <link>https://rmcsport.bfmtv.com/basket/victor-wembanyama_DN-202212290189.html</link>
-      <guid isPermaLink="true">https://rmcsport.bfmtv.com/basket/victor-wembanyama_DN-202212290189.html</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://rmcsport.bfmtv.com/basket/victor-wembanyama_DN-202212290189.html">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Un outil visuel et pédagogique pour contrer les idées reçues sur le climat</title>
-      <description><![CDATA[Face à la désinformation, un média spécialisé propose une infographie claire et accessible. Son objectif : apporter des arguments scientifiques à ceux qui doutent encore.]]></description>
-      <link>https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/</link>
-      <guid isPermaLink="true">https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Les champignons, nouvelle star des assiettes grâce à une reconversion audacieuse</title>
-      <description><![CDATA[Une initiative locale transforme des écuries abandonnées en un lieu de production innovant. Les convives découvrent des saveurs uniques, cultivées avec passion et respect de l’environnement.]]></description>
-      <link>https://france3-regions.franceinfo.fr/occitanie/gard/nimes/les-champignons-rencontrent-un-franc-succes-au-restaurant-une-jeune-camarguaise-cultive-une-champignonniere-dans-d-anciennes-ecuries-3467492.html</link>
-      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/occitanie/gard/nimes/les-champignons-rencontrent-un-franc-succes-au-restaurant-une-jeune-camarguaise-cultive-une-champignonniere-dans-d-anciennes-ecuries-3467492.html</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://france3-regions.franceinfo.fr/occitanie/gard/nimes/les-champignons-rencontrent-un-franc-succes-au-restaurant-une-jeune-camarguaise-cultive-une-champignonniere-dans-d-anciennes-ecuries-3467492.html">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Bourgogne-Franche-Comté : un Franc-comtois brille en finale des Meilleurs jeunes boulangers de France</title>
-      <description><![CDATA[Emeric Perrin, un jeune boulanger de Bourgogne-Franche-Comté, a remporté la finale des Meilleurs jeunes boulangers de France. Son secret ? Une passion pour la viennoiserie et un savoir-faire artisanal.]]></description>
-      <link>https://france3-regions.franceinfo.fr/bourgogne-franche-comte/doubs/besancon/ce-que-je-prefere-c-est-la-viennoiserie-le-franc-comtois-emeric-perrin-brille-en-finale-des-meilleurs-jeunes-boulangers-de-france-3468551.html</link>
-      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/bourgogne-franche-comte/doubs/besancon/ce-que-je-prefere-c-est-la-viennoiserie-le-franc-comtois-emeric-perrin-brille-en-finale-des-meilleurs-jeunes-boulangers-de-france-3468551.html</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://france3-regions.franceinfo.fr/bourgogne-franche-comte/doubs/besancon/ce-que-je-prefere-c-est-la-viennoiserie-le-franc-comtois-emeric-perrin-brille-en-finale-des-meilleurs-jeunes-boulangers-de-france-3468551.html">Un bien fou (France 3 Régions)</source>
-    </item>
-    <item>
-      <title>IA : Modu AI, l’intelligence artificielle sud-coréenne qui veut concurrencer ChatGPT et Claude</title>
-      <description><![CDATA[Modu AI, une startup sud-coréenne, lance une intelligence artificielle destinée à rivaliser avec les géants du secteur. Son objectif : offrir des performances supérieures en traitement du langage naturel.]]></description>
-      <link>https://www.courrierinternational.com/article/tech-modu-ai-l-intelligence-artificielle-sud-coreenne-qui-veut-concurrencer-chatgpt-et-claude_296021</link>
-      <guid isPermaLink="true">https://www.courrierinternational.com/article/tech-modu-ai-l-intelligence-artificielle-sud-coreenne-qui-veut-concurrencer-chatgpt-et-claude_296021</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <source url="https://www.courrierinternational.com/article/tech-modu-ai-l-intelligence-artificielle-sud-coreenne-qui-veut-concurrencer-chatgpt-et-claude_296021">Un bien fou (Courrier International)</source>
-    </item>
-    <item>
-      <title>Science : des physiciens mesurent le choc d’un seul atome sur une bille en lévitation</title>
-      <description><![CDATA[Une équipe de physiciens parvient à mesurer l’impact d’un seul atome sur une bille en lévitation. Une prouesse technique qui ouvre de nouvelles perspectives en nanosciences.]]></description>
-      <link>https://www.pourlascience.fr/sd/physique/des-physiciens-parviennent-a-mesurer-le-choc-d-un-seul-atome-sur-une-bille-en-levitation-29844.php</link>
-      <guid isPermaLink="true">https://www.pourlascience.fr/sd/physique/des-physiciens-parviennent-a-mesurer-le-choc-d-un-seul-atome-sur-une-bille-en-levitation-29844.php</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <source url="https://www.pourlascience.fr/sd/physique/des-physiciens-parviennent-a-mesurer-le-choc-d-un-seul-atome-sur-une-bille-en-levitation-29844.php">Un bien fou (Pour la Science)</source>
-    </item>
-    <item>
-      <title>Robotique : des chercheurs américains développent une valve inspirée de Tesla pour freiner les électrons</title>
-      <description><![CDATA[Des scientifiques ont conçu une valve inspirée des travaux de Tesla pour contrôler le flux d’électrons. Une innovation qui pourrait améliorer l’efficacité des systèmes électroniques.]]></description>
-      <link>https://sciencepost.fr/cette-valve-inspiree-de-tesla-freine-jusqua-40-fois-plus-les-electrons-dans-un-sens/</link>
-      <guid isPermaLink="true">https://sciencepost.fr/cette-valve-inspiree-de-tesla-freine-jusqua-40-fois-plus-les-electrons-dans-un-sens/</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <source url="https://sciencepost.fr/cette-valve-inspiree-de-tesla-freine-jusqua-40-fois-plus-les-electrons-dans-un-sens/">Un bien fou (Science Post)</source>
-    </item>
-    <item>
-      <title>Maladie de Charcot : un Américain retrouve sa voix grâce à un implant cérébral révolutionnaire</title>
-      <description><![CDATA[Un patient américain atteint de la maladie de Charcot a retrouvé l’usage de la parole grâce à un implant cérébral innovant. Une première mondiale qui redonne espoir aux malades.]]></description>
-      <link>https://news.google.com/rss/articles/CBMijgJBVV95cUxOVzR0VDRPYnR4QWpDWllLRFZURFhWNUVyZFY2bi1hM19ZWENkYjNqWUd5Q2Y5MFpHUnBEd1h1bU5rRUlvZEpiNzhwNl83VFVxbVZfQlJ2NmxpZS14M2RUbW1qSEhEUTRMdVJMN0dsZElQNk8ycHJEWEZNdlo3M29jX0hEOGIyb1VpeXJ5RGcwaTI2Ylo5M1AwTTc1a1F4WkZreTg0eFA2VUptX3VMWnRlZTBlbUN1X0FOTHNWLXdQLUNUNnB3TDBHUm9SMkt3Vko4V2tPV2ZaNFhWQU5pZmt0ZFpudG5rQTR3c3RnaEM1TEpWR2gwaVZjNzFnMXpKWDRjN05SMWxJT0pkUGw1N2c?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijgJBVV95cUxOVzR0VDRPYnR4QWpDWllLRFZURFhWNUVyZFY2bi1hM19ZWENkYjNqWUd5Q2Y5MFpHUnBEd1h1bU5rRUlvZEpiNzhwNl83VFVxbVZfQlJ2NmxpZS14M2RUbW1qSEhEUTRMdVJMN0dsZElQNk8ycHJEWEZNdlo3M29jX0hEOGIyb1VpeXJ5RGcwaTI2Ylo5M1AwTTc1a1F4WkZreTg0eFA2VUptX3VMWnRlZTBlbUN1X0FOTHNWLXdQLUNUNnB3TDBHUm9SMkt3Vko4V2tPV2ZaNFhWQU5pZmt0ZFpudG5rQTR3c3RnaEM1TEpWR2gwaVZjNzFnMXpKWDRjN05SMWxJT0pkUGw1N2c?oc=5</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://news.google.com/rss/articles/CBMijgJBVV95cUxOVzR0VDRPYnR4QWpDWllLRFZURFhWNUVyZFY2bi1hM19ZWENkYjNqWUd5Q2Y5MFpHUnBEd1h1bU5rRUlvZEpiNzhwNl83VFVxbVZfQlJ2NmxpZS14M2RUbW1qSEhEUTRMdVJMN0dsZElQNk8ycHJEWEZNdlo3M29jX0hEOGIyb1VpeXJ5RGcwaTI2Ylo5M1AwTTc1a1F4WkZreTg0eFA2VUptX3VMWnRlZTBlbUN1X0FOTHNWLXdQLUNUNnB3TDBHUm9SMkt3Vko4V2tPV2ZaNFhWQU5pZmt0ZFpudG5rQTR3c3RnaEM1TEpWR2gwaVZjNzFnMXpKWDRjN05SMWxJT0pkUGw1N2c?oc=5">Un bien fou (Science et Vie)</source>
-    </item>
-    <item>
-      <title>Soutiens-gorge adaptés : ils seront bientôt remboursés par la Sécurité sociale après un cancer du sein</title>
-      <description><![CDATA[Les soutiens-gorge adaptés pour les femmes ayant subi un cancer du sein seront bientôt remboursés par la Sécurité sociale. Une avancée sociale et médicale.]]></description>
-      <link>https://www.franceinfo.fr/sante/cancer/les-soutiens-gorge-adaptes-apres-un-cancer-du-sein-bientot-rembourses-par-la-securite-sociale_8335014.html#xtor=RSS-3-%5Bsante%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/sante/cancer/les-soutiens-gorge-adaptes-apres-un-cancer-du-sein-bientot-rembourses-par-la-securite-sociale_8335014.html#xtor=RSS-3-%5Bsante%5D</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://www.franceinfo.fr/sante/cancer/les-soutiens-gorge-adaptes-apres-un-cancer-du-sein-bientot-rembourses-par-la-securite-sociale_8335014.html#xtor=RSS-3-%5Bsante%5D">Un bien fou (France Info)</source>
-    </item>
-    <item>
-      <title>Cinéma : le jeu vidéo « 007 First Light », incarnant James Bond, aura une suite</title>
-      <description><![CDATA[Le jeu vidéo « 007 First Light », qui permet d’incarner James Bond, aura droit à une suite. Une nouvelle qui ravit les fans de la saga.]]></description>
-      <link>https://www.franceinfo.fr/culture/jeux-video/le-jeu-video-007-first-light-permettant-d-incarner-james-bond-aura-une-suite_8335485.html#xtor=RSS-3-%5Bculture%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/culture/jeux-video/le-jeu-video-007-first-light-permettant-d-incarner-james-bond-aura-une-suite_8335485.html#xtor=RSS-3-%5Bculture%5D</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.franceinfo.fr/culture/jeux-video/le-jeu-video-007-first-light-permettant-d-incarner-james-bond-aura-une-suite_8335485.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (France Info)</source>
-    </item>
-    <item>
-      <title>Musique : William Sheller s’éteint à 80 ans, laissant un héritage musical inoubliable</title>
-      <description><![CDATA[Le chanteur et compositeur William Sheller est décédé à l’âge de 80 ans. Il laisse derrière lui une œuvre riche et une carrière marquée par des tubes intemporels.]]></description>
-      <link>https://www.franceinfo.fr/culture/le-chanteur-william-sheller-est-mort-a-l-age-de-80-ans_8335353.html#xtor=RSS-3-%5Bculture%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/culture/le-chanteur-william-sheller-est-mort-a-l-age-de-80-ans_8335353.html#xtor=RSS-3-%5Bculture%5D</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.franceinfo.fr/culture/le-chanteur-william-sheller-est-mort-a-l-age-de-80-ans_8335353.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (France Info)</source>
-    </item>
-    <item>
-      <title>Patrimoine : un ticket à gratter finance la restauration de 855 000 € en Hauts-de-France</title>
-      <description><![CDATA[Un ticket à gratter a permis de financer la restauration de plusieurs sites patrimoniaux en péril dans les Hauts-de-France. Une initiative originale qui sauve des monuments historiques.]]></description>
-      <link>https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/dunkerque/un-ticket-a-gratter-finance-la-restauration-du-patrimoine-en-peril-dans-les-hauts-de-france-a-hauteur-de-855-000-3468605.html</link>
-      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/dunkerque/un-ticket-a-gratter-finance-la-restauration-du-patrimoine-en-peril-dans-les-hauts-de-france-a-hauteur-de-855-000-3468605.html</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/dunkerque/un-ticket-a-gratter-finance-la-restauration-du-patrimoine-en-peril-dans-les-hauts-de-france-a-hauteur-de-855-000-3468605.html">Un bien fou (France 3 Régions)</source>
     </item>
   </channel>
 </rss>

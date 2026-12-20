@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1797143755009,
-    "url": "https://www.franceinfo.fr/environnement/plus-de-3-000-kilometres-en-80-jours-tractes-par-la-force-du-vent-une-incroyable-expedition-propre-et-durable-a-travers-l-antarctique_8325972.html",
-    "texte": "mobilité : plus de 3 000 kilomètres en 80 jours, une expédition « propre et durable » à travers l’Antarctique Une équipe internationale a réalisé un exploit sportif et écologique en traversant l’Antarctique sans carburant, uniquement grâce à la force du vent."
-  },
-  {
-    "ts": 1797143755009,
-    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNSHZoNWZpdllVQmtTVnotN19WSEpWZzQ0RmN1NTlRSm5VTi1RYmNmUThPTnVFcnVNRF9rVGRLeGxoNHBwNERkaEJsV1VMcW43NDFYSm9IVjhFTUQwTjF2amlmUzJvNFhwM2ZnZ2xwQ3JlNlFaQl94NHRKNTc1YTJaRlc5U3lVQWhwb0w2aUJWT2JYN0RXdlBmTHZRTUwtTHFGeG1MSWxORzI0Tk9kMWxVVGdlS0QxOVhONHMybkNHckpqVGZCOGY5cVBFbTc3dG90bElMVFFLcm1TNkI3UkFnMVpUX2FxT0VXczA3OVpZcnBWUTZrSXBYXy1lWWF6cTBaV0ltZjNwVzUxTUJTZ1ZSdm5VQm81RlR3TG1Hd0RR?oc=5",
-    "texte": "une épicerie sociale pour étudiants ouvre ses portes à Tarbes Une nouvelle épicerie solidaire a été inaugurée à Tarbes pour venir en aide aux étudiants en difficulté financière. Une initiative soutenue par la Banque alimentaire des Hautes-Pyrénées."
-  },
-  {
-    "ts": 1797143755009,
-    "url": "https://la1ere.franceinfo.fr/guyane/coupe-de-france-zone-guymargua-l-asc-tours-defie-l-edo-en-finale-1766837.html",
-    "texte": "Basket : l'ASC Tours en finale de la Coupe de France Un parcours exemplaire pour l'équipe tourangelle. Une finale qui s'annonce sous les meilleurs auspices."
-  },
-  {
     "ts": 1797230264647,
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnJHZS02ZWNQN1NITnQ0ZHZBSTZ2eWJ1OVd0LTg3ak5wNGhWeV9lZm0weXlObktWSFhlMFNOTmEtQmx6emVoalFNWVZzRjhLeG13SWtfclRqUm0xS2pvd2o5MktVMnA3RHF3WS1TZDNNWWhMTjZEbDlkREJTVnBsTVB4WF9oUmp6Q0ZLMHV6TGtqeTBISHA1RUZnUTlaY2tDSmtIT3NGZTNWZlZ2ZkVDTEhYTlJkZw?oc=5",
     "texte": "Bourgogne-Franche-Comté : la région, « grande gagnante » des futurs EPR2 La Bourgogne-Franche-Comté a été désignée comme l’une des grandes gagnantes de l’implantation des futurs réacteurs nucléaires EPR2. Une annonce qui promet des retombées économiques et technologiques majeures pour la région."
@@ -103,5 +88,20 @@
     "ts": 1797662117195,
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmY1bktRaXM2dVMtZHZwaHpfTHRvbVBodk53SWVSb2UxaFlHekZKdHIzTU1aeV9zOE0xcko1b1RIVzlhZUJuQml5U0g2VEUtT1NkQ1FMRUFfZ0VSV1ZWU1dVNmxxRDl4a0staE55WkVHMF80YzJ1TVI0WUZfQzNIR1ZPS1BlTmlob2JsX1c5bmFaSmdTajN3UUhOWFdnX1pKZFh5RXV5Y0p5QnhsTHktZG1ZWkZxdkt2NWdqRW8xNV9RRURUQ2lsZkZJaVlaQ1NkS1d4MDBvMWJlVVZEblpV?oc=5",
     "texte": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers Une startup française produit des œufs sans poule, à base de protéines végétales. Une alternative durable pour l’industrie agroalimentaire."
+  },
+  {
+    "ts": 1797748632467,
+    "url": "https://la1ere.franceinfo.fr/guadeloupe/a-capesterre-belle-eau-une-exceptionnelle-recolte-d-ignames-jaunes-a-l-approche-de-noel-1768940.html",
+    "texte": "Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël Les agriculteurs de Capesterre-Belle-Eau célèbrent une récolte record d’ignames jaunes, un tubercule traditionnel des fêtes. Cette année, les rendements dépassent les attentes grâce à des conditions climatiques favorables."
+  },
+  {
+    "ts": 1797748632467,
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObEdEM3BWT05aSW5yd1dIeWZWUGNXVG5rY1lDRUYwZ3Z1bVQ1Y050eVpxN2FZXzU0SVRlZ0o5cXZYNlcwdVBJN0ZSR3NsZnpvVUdocGZJbUUzZkNYQ1hfQ1BRLWVFZUlxUXNCaU1icTVseDFTUEJ0MVNtZklkdTlKeVdLTXZ1eUpTVnFiUEo3N2JWNEpVc1IyaE5NS3VER0hXX2tJUk9ETVc2N1poTXZjY2gxQ2lta0Y4YVV4RmkybVRhNnZnak9ZN0FGYkxwS2ZRcUZTc2ZrRV91MlFQMklBRXg5aUVlWDA1bnZYNkVtSVIxSUhIV1NMRnN3?oc=5",
+    "texte": "culture : 15 000 ouvrages vendus à 0,50 € pour les 10 ans de la Bouquine Rit La librairie Bouquine Rit de Saint-Martin-d’Auxigny a fêté ses 10 ans en vendant 15 000 ouvrages à 0,50 €. Une opération qui a permis de démocratiser l’accès à la lecture."
+  },
+  {
+    "ts": 1797748632467,
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGFBRlVPV09SV3FIRi1HX0YzNjdLR3ZLUWNZZXVkMDdHa3YtQWNQdllNTUZKbmtWRHRUYlE2bjNFZkxRczVhdC1kbTh0N3hfXzY1ZzFSNl83N0xMQ0U0SWdLWUtzbUVMbGRxWFpRSmk3N01tNl9JVlU4OTZNSDlfaFhIay1qeXpqYXJxM3UtejVlWlliR1MzU0hVQnZITFJ3TDEwYzZUQTdaTVBoWDh6YWtIeWEwd2FKQ1kzbml3aw?oc=5",
+    "texte": "insolite : une Écossaise détecte précocement la maladie de Parkinson grâce à son odorat Une Écossaise a créé un test de dépistage précoce de la maladie de Parkinson en utilisant son odorat surdéveloppé. Une découverte qui pourrait révolutionner le diagnostic."
   }
 ]
