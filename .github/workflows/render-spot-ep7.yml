@@ -20,7 +20,9 @@ jobs:
           for f in planche1-cover planche2-gaspard planche3-cactus planche4-sante planche5-europe planche6-insolite planche7-endcard planche8-abonnement; do
             test -f "render/inputs/$f.jpg.b64" || { echo "inputs incomplets (run intermediaire ignore)"; exit 1; }
           done
-          test -f render/inputs/musique.wav.b64 || { echo "musique manquante"; exit 1; }
+          for p in part00 part01 part02; do
+            test -f "render/inputs/musique.wav.b64.$p" || { echo "musique manquante ($p)"; exit 1; }
+          done
           touch /tmp/render.log
 
       - name: Verifier ffmpeg (diagnostic + install si absent)
