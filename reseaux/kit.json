@@ -13,7 +13,11 @@
         "x": "Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël\n\nLes agriculteurs de Capesterre-Belle-Eau célèbrent une récolte record d’ignames jaunes, un tubercule traditionnel des fêtes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires",
@@ -27,7 +31,11 @@
         "x": "Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires\n\nFace au désert médical, ce généraliste de Saône-et-Loire plaide pour une généralisation des maisons de santé.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques",
@@ -41,7 +49,11 @@
         "x": "Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques\n\nDes chercheurs français ont découvert que les bois de rennes, renouvelables chaque année, pourraient avoir des applications médicales majeures.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
