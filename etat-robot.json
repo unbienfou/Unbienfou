@@ -1,59 +1,34 @@
 {
-  "date": "2026-12-20T06:37:09.656Z",
-  "edition": "7 h",
-  "fluxTotal": 125,
-  "fluxActifs": 119,
+  "date": "2026-12-20T19:17:45.073Z",
+  "edition": "17 h",
+  "fluxTotal": 129,
+  "fluxActifs": 126,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
-    "https://www.directvelo.com/feed",
-    "https://trustmyscience.com/feed/",
-    "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 15,
+  "nouveauxArticles": 0,
   "articlesTotal": 37,
   "photosArticles": 30,
-  "illustrationsIA": 28,
-  "gatesNiveau1": [],
   "rubriquesVides": [],
+  "gatesNiveau1": [],
   "titresEcartes": [
     "[france] « La Gen Z a imprimé davantage de photos l’an passé que les boomers »… L’impression photo ",
-    "[france] Mobilisation du 19 décembre en France: une journée de manifestations moins suivie face à u",
-    "[regions] Chamrousse: la saison de Noël lancée sous la neige, jusqu'à 20 cm attendus d'ici mardi - B",
-    "[europe] Sapins effacés, marchés attaqués : comment la désinformation détourne les fêtes de Noël",
-    "[sport] MMA: les Français à la fête au PFL Lyon, avec une couronne pour Taylor Lapilus",
-    "[sport] Coupe de France : Auxerre au bord du gouffre, Brest, Le Havre et Le Mans souffrent - Sport",
-    "[innovation] Sous le sol lunaire, l&#8217;atterrisseur Blue Ghost 1 a mesuré une chaleur qui n&#8217;au",
-    "[ecologie] &quot;Ce choix relève d&#039;un imaginaire du XXe siècle&quot; : à Besançon, la mairie sup",
-    "[ecologie] Intransigeante avec HugoDécrypte, aveugle face à CNews&#160;: le pluralisme à deux vitesse",
-    "[sante] Azerbaïdjan interdit les réseaux sociaux aux moins de 16 ans, une tendance mondiale",
-    "[sante] H&#xF4;pitaux publics&#xA0;: le S&#xE9;nat vote la gratuit&#xE9; des parkings, mais pas po",
-    "[solidarite] « Habillés pour Miami, il fait – 7° »… Un vol d’Air France dérouté vers l’Islande",
-    "[culture] Les romans les plus attendus de la rentrée littéraire de janvier 2027 - L'Éclaireur Fnac",
-    "[culture] Top 2026. Les 5 meilleures séries d’horreur : pour frissonner, mais pas de froid - Courrie",
-    "[insolite] A la découverte de Collioure insolite, les trésors cachés du bord de mer - ici.fr"
+    "[france] France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de",
+    "[regions] Rugby club toulonnais (RCT) : actualités, matchs en direct, joueurs, compositions, calendr",
+    "[europe] Italie: Un alpiniste blessé mobilise les secours pendant 19 heures - Blick",
+    "[europe] Made in Europe : Le protectionnisme aux portes du Royaume - Maroc Hebdo",
+    "[sport] Badminton. Top 12 : malgré un Porz-Moëlou en feu, Rostrenen n’a pas tenu contre Fos-sur-Me",
+    "[innovation] Dopées par l’enthousiasme des investisseurs pour l’IA et la robotique, les licornes chinoi",
+    "[innovation] Les bois des rennes, porteurs d'espoirs",
+    "[ecologie] Rénovations en berne, plan vélo sacrifié, emplois supprimés : l’écologie à la peine dans l",
+    "[sante] Le “tech neck” ou quand nos smartphones nous font mal",
+    "[sante] Rete ovarii, ce petit organe féminin oublié et devenu viral sur Tik-Tok, Youtube et Instag",
+    "[solidarite] D’Octobre Rose au Téléthon : une fin d’année sous le signe de la solidarité - Atalayar",
+    "[culture] &quot;On a besoin d&#039;eux, de leur engagement, ils sont la lumière&quot; : quand des en",
+    "[culture] &quot;Des décharges électriques permanentes&quot; : le service qui soulage le lumbago en q",
+    "[insolite] VIDEO. Insolite : cette piscine a ouvert ses bassins aux chiens le temps d'une journée - F"
   ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "culture : 15 000 ouvrages vendus à 0,50 € pour les 10 ans de la Bouquine Rit",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "insolite : une Écossaise détecte précocement la maladie de Parkinson grâce à son",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+  "raison": "IA sans article exploitable (277 titres collectes)"
 }
