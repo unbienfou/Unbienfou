@@ -1,57 +1,39 @@
 {
-  "date": "2026-12-21T06:37:34.459Z",
-  "edition": "7 h",
-  "fluxTotal": 128,
-  "fluxActifs": 124,
+  "date": "2026-12-21T15:32:35.347Z",
+  "edition": "17 h",
+  "fluxTotal": 129,
+  "fluxActifs": 126,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
-    "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 7,
-  "articlesTotal": 40,
+  "nouveauxArticles": 9,
+  "articlesTotal": 37,
   "photosArticles": 37,
-  "illustrationsIA": 34,
-  "gatesNiveau1": [],
+  "illustrationsIA": 35,
+  "gatesNiveau1": [
+    {
+      "titre": "Parachutisme : un record du monde établi par deux athlètes françaises",
+      "raisons": "titre sportif sans discipline nommee"
+    }
+  ],
   "rubriquesVides": [],
   "titresEcartes": [
-    "[france] « La Gen Z a imprimé davantage de photos l’an passé que les boomers »… L’impression photo ",
+    "[france] « A cet âge, pas besoin d’un parfum fort »… Comment choisir un premier parfum pour un enfa",
     "[france] France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de",
-    "[regions] Rouffach. LSD injecté à des ados pour « soigner » leur homosexualité : une historienne rou",
-    "[europe] Glauser écœurante, Bouktit magnifique : Les chiffres d'une finale historique - Eurosport",
-    "[sport] EdFF &#8211; Elles ont dit !",
-    "[sport] Escrime : Enzo Lefort et Ysaora Thibus champions de France, deux nouveaux sacres pour la G",
-    "[innovation] IA : peut-on vraiment savoir ce que comprennent les modèles de langage ?",
-    "[ecologie] 14 à 24 milliards d’euros perdus chaque année&#160;: comment les multinationales évitent l",
-    "[ecologie] Prairies retournées, coups de pioches et lettres ouvertes : le ton monte entre agriculteur",
-    "[sante] Touché aux cervicales, le joueur du rugby du Stade français Tanginoa Halaifonua \"a quasime",
-    "[sante] Après dix ans d’attente et deux refus des ARS, le projet d’une nouvelle pharmacie se concr",
-    "[solidarite] LA PETITE ENFANCE AUX RESTOS DU CŒUR : ACCOMPAGNER LES PREMIERS PAS, SOUTENIR LES PARENTS",
-    "[culture] Christophe Willem face &#xE0; la fr&#xE9;n&#xE9;sie des modes",
-    "[culture] \"Il fallait choisir entre les deux\" : entre \"Dune\" et \"Avengers\", la bataille du box-offic",
-    "[insolite] Espagne : 53 heures la main collée à une Fiat 500, un défi hors du commun (et stupide) pou"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Para-badminton : Coraline Bergeron en quête d'équilibre",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Normandie : le renouveau d’un centre commercial près de Rouen entre dans sa phas",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Le secret de la rose : l’art délicat du magret de canard révélé",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[regions] « On a divisé notre chiffre par deux » : les commerçants du marché de Noël de Hyères nouve",
+    "[europe] La Slovénie en tête du classement 2026 des économies de l'OCDE - Yahoo Finance France",
+    "[europe] Accord commercial avec l'Inde : pourquoi l'Europe a tout intérêt à miser sur Narendra Modi",
+    "[sport] À Trégunc, le badminton voit la vie en vert et nourrit des ambitions - Ouest-France",
+    "[innovation] Dopées par l’enthousiasme des investisseurs pour l’IA et la robotique, les licornes chinoi",
+    "[innovation] Les bois des rennes, porteurs d'espoirs",
+    "[ecologie] &quot;Ce choix relève d&#039;un imaginaire du XXe siècle&quot; : à Besançon, la mairie sup",
+    "[sante] Isabelle Nanty donne de très bonnes nouvelles de sa santé - Yahoo Life France",
+    "[sante] Deux nouveaux médecins sont arrivés dans cette commune des Yvelines - Actu.fr",
+    "[solidarite] Le soutien européen aux actions de Télémaque s’étend aux Hauts-de-France",
+    "[culture] Saint-Jacques, volaille r&#xF4;tie, souffl&#xE9; &#xE0; cl&#xE9;mentine&#x2026; Le menu de",
+    "[culture] Calendrier de l’Avent, jour 21 : on regarde quoi en attendant Noël ?",
+    "[insolite] VIDÉO - La découverte passionne les chercheurs : comment une épée vieille de 3 300 ans ret"
+  ]
 }
