@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "visuels": [
     {
-      "titre": "Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël",
+      "titre": "Grand Est : un repas festif 100 % local à moins de 12 euros par personne",
       "rubrique": "regions",
-      "source": "Franceinfo",
-      "imagePath": "static/reseaux/2026-12-20.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-20.jpg",
-      "altText": "Illustration Un bien fou : Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël",
+      "source": "DNA",
+      "imagePath": "static/reseaux/2026-12-21.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-21.jpg",
+      "altText": "Illustration Un bien fou : Grand Est : un repas festif 100 % local à moins de 12 euros par personne",
       "legendes": {
-        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël »\n\nLes agriculteurs de Capesterre-Belle-Eau célèbrent une récolte record d’ignames jaunes, un tubercule traditionnel des fêtes.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël\n\nLes agriculteurs de Capesterre-Belle-Eau célèbrent une récolte record d’ignames jaunes, un tubercule traditionnel des fêtes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Grand Est : un repas festif 100 % local à moins de 12 euros par personne »\n\nLa région Alsace propose désormais des menus de Noël entièrement locaux, à des prix accessibles.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Grand Est : un repas festif 100 % local à moins de 12 euros par personne\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Grand Est : un repas festif 100 % local à moins de 12 euros par personne\n\nLa région Alsace propose désormais des menus de Noël entièrement locaux, à des prix accessibles.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires",
-      "rubrique": "sante",
-      "source": "Ouest-France",
-      "imagePath": "static/reseaux/2026-12-20-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-20-2.jpg",
-      "altText": "Illustration Un bien fou : Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires",
+      "titre": "Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon",
+      "rubrique": "ecologie",
+      "source": "vert.eco",
+      "imagePath": "static/reseaux/2026-12-21-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-21-2.jpg",
+      "altText": "Illustration Un bien fou : Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon",
       "legendes": {
-        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires »\n\nFace au désert médical, ce généraliste de Saône-et-Loire plaide pour une généralisation des maisons de santé.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires\n\nFace au désert médical, ce généraliste de Saône-et-Loire plaide pour une généralisation des maisons de santé.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon »\n\nLyon innove avec la première crèche municipale entièrement en plein air.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon\n\nLyon innove avec la première crèche municipale entièrement en plein air.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques",
-      "rubrique": "sante",
-      "source": "Franceinfo",
-      "imagePath": "static/reseaux/2026-12-20-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-20-3.jpg",
-      "altText": "Illustration Un bien fou : Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques",
+      "titre": "IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA",
+      "rubrique": "innovation",
+      "source": "Trust My Science",
+      "imagePath": "static/reseaux/2026-12-21-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-21-3.jpg",
+      "altText": "Illustration Un bien fou : IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA",
       "legendes": {
-        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques »\n\nDes chercheurs français ont découvert que les bois de rennes, renouvelables chaque année, pourraient avoir des applications médicales majeures.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques\n\nDes chercheurs français ont découvert que les bois de rennes, renouvelables chaque année, pourraient avoir des applications médicales majeures.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA »\n\nAnthropic, le laboratoire derrière le modèle d’IA Claude, a annoncé un fonds de 100 millions de dollars pour soutenir des projets de recherche en biologie.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA\n\nAnthropic, le laboratoire derrière le modèle d’IA Claude, a annoncé un fonds de 100 millions de dollars pour soutenir des projets de recherche en biologie.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
