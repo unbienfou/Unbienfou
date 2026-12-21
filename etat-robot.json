@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21T15:32:35.347Z",
+  "date": "2026-12-21T22:34:41.760Z",
   "edition": "17 h",
   "fluxTotal": 129,
   "fluxActifs": 126,
@@ -8,32 +8,32 @@
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 9,
-  "articlesTotal": 37,
-  "photosArticles": 37,
-  "illustrationsIA": 35,
+  "nouveauxArticles": 10,
+  "articlesTotal": 29,
+  "photosArticles": 29,
+  "illustrationsIA": 27,
   "gatesNiveau1": [
     {
-      "titre": "Parachutisme : un record du monde établi par deux athlètes françaises",
+      "titre": "Parachutisme : Domitille Kiger et Anaïs Peyrat battent un record du monde",
       "raisons": "titre sportif sans discipline nommee"
     }
   ],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] « A cet âge, pas besoin d’un parfum fort »… Comment choisir un premier parfum pour un enfa",
-    "[france] France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de",
-    "[regions] « On a divisé notre chiffre par deux » : les commerçants du marché de Noël de Hyères nouve",
-    "[europe] La Slovénie en tête du classement 2026 des économies de l'OCDE - Yahoo Finance France",
-    "[europe] Accord commercial avec l'Inde : pourquoi l'Europe a tout intérêt à miser sur Narendra Modi",
-    "[sport] À Trégunc, le badminton voit la vie en vert et nourrit des ambitions - Ouest-France",
-    "[innovation] Dopées par l’enthousiasme des investisseurs pour l’IA et la robotique, les licornes chinoi",
-    "[innovation] Les bois des rennes, porteurs d'espoirs",
-    "[ecologie] &quot;Ce choix relève d&#039;un imaginaire du XXe siècle&quot; : à Besançon, la mairie sup",
-    "[sante] Isabelle Nanty donne de très bonnes nouvelles de sa santé - Yahoo Life France",
-    "[sante] Deux nouveaux médecins sont arrivés dans cette commune des Yvelines - Actu.fr",
-    "[solidarite] Le soutien européen aux actions de Télémaque s’étend aux Hauts-de-France",
-    "[culture] Saint-Jacques, volaille r&#xF4;tie, souffl&#xE9; &#xE0; cl&#xE9;mentine&#x2026; Le menu de",
-    "[culture] Calendrier de l’Avent, jour 21 : on regarde quoi en attendant Noël ?",
-    "[insolite] VIDÉO - La découverte passionne les chercheurs : comment une épée vieille de 3 300 ans ret"
+    "[france] Feux de poubelles, blocages&#x2026; La tension monte dans le Morbihan apr&#xE8;s le placem",
+    "[regions] Football – HAC : nouvelle pelouse à la Cavée Verte, les travaux vont bientôt démarrer - Pa",
+    "[europe] « Elle a brisé les espoirs de l'Allemagne à elle seule » : la presse européenne salue la p",
+    "[europe] Thaïlande : deux migrants s'évadent d'un camp de détention clandestin, 240 autres sont ret",
+    "[sport] Les Bleus du badminton veulent confirmer leur nouveau statut - equipedefrance.com",
+    "[innovation] Sonomind, lauréat du Prix Marcel Dassault 2025, est invité dans Check-up Santé - Fondation",
+    "[innovation] À l’heure de l’intelligence artificielle, le Portugal veut réinventer son école",
+    "[ecologie] Bon Pote rachète Datan",
+    "[sante] &quot;Je suis libre&quot;: la thérapie en réalité virtuelle aide une patiente à faire tair",
+    "[sante] Comment retrouver l’espoir dans un monde incertain ?",
+    "[solidarite] États des lieux des tiers-lieux d’Église - Église catholique en France",
+    "[culture] Belles histoires de librairie : dans la Loire, la success story rurale du Carnet à Spirale",
+    "[culture] Les Arcs Film Festival : nos trois coups de cœur vus à la grand-messe du cinéma indépendan",
+    "[insolite] Versailles oubliée, cocasse ou nostalgique : une exposition vous emmène sur les traces de "
   ]
 }

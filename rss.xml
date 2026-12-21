@@ -6,16 +6,88 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:32:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:34:41 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Grand Est : un repas festif 100 % local à moins de 12 euros par personne</title>
-      <description><![CDATA[La région Alsace propose désormais des menus de Noël entièrement locaux, à des prix accessibles. Une initiative qui met en valeur les producteurs régionaux.]]></description>
-      <link>https://www.dna.fr/culture-loisirs/2026/12/21/un-repas-festif-100-alsace-pour-10-a-12-euros-par-personne-c-est-possible</link>
-      <guid isPermaLink="true">https://www.dna.fr/culture-loisirs/2026/12/21/un-repas-festif-100-alsace-pour-10-a-12-euros-par-personne-c-est-possible</guid>
+      <title>Grand Est : grippe, Covid et bronchiolite mettent les hôpitaux sous tension, mais les équipes tiennent bon</title>
+      <description><![CDATA[Les services hospitaliers alsaciens font face à une recrudescence des maladies hivernales, mais les professionnels de santé maintiennent un fonctionnement optimal. Les équipes soignantes s’organisent pour absorber l’afflux de patients.]]></description>
+      <link>https://www.dna.fr/sante/2026/12/21/maladies-hivernales-en-alsace-hopitaux-et-regulations-en-tension</link>
+      <guid isPermaLink="true">https://www.dna.fr/sante/2026/12/21/maladies-hivernales-en-alsace-hopitaux-et-regulations-en-tension</guid>
       <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
       <category>Régions</category>
-      <source url="https://www.dna.fr/culture-loisirs/2026/12/21/un-repas-festif-100-alsace-pour-10-a-12-euros-par-personne-c-est-possible">Un bien fou (DNA)</source>
+      <source url="https://www.dna.fr/sante/2026/12/21/maladies-hivernales-en-alsace-hopitaux-et-regulations-en-tension">Un bien fou (DNA)</source>
+    </item>
+    <item>
+      <title>Auvergne-Rhône-Alpes : une épicerie sociale distribue des menus étoilés aux étudiants</title>
+      <description><![CDATA[Le Secours Populaire de Marseille a lancé une opération solidaire pour offrir des repas de qualité aux étudiants en difficulté. Une initiative qui allie gastronomie et solidarité.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdG91VkxVdExVQ1lPdkgtUnNPMlRZUXBBVXpraHM2clh5Rlc4MFFZdmY3SFJDVzFIX1hYVF9FQzh5VzFRZ0JPYTBRanF2ZTBpTF9XRjZNVGt0a201cjdVYXA4ZjhfRTB4WkNuamtSemlsd2dzMVF1aFBhd1VaV1NxcHo5VlZvaENtMHBqX1pxNW94bTBEbl93aWhIdE9oLVVWZUxPcXFReFQzSWZ0WkJyd2NPZ1ViWDJYblNvV1VaVUFaWlF6X1RHcG1UVm1XWjNYOEZnSjBveUF3Ums4TDBaSHUzUV95VlNjWVVfazFEVQ?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdG91VkxVdExVQ1lPdkgtUnNPMlRZUXBBVXpraHM2clh5Rlc4MFFZdmY3SFJDVzFIX1hYVF9FQzh5VzFRZ0JPYTBRanF2ZTBpTF9XRjZNVGt0a201cjdVYXA4ZjhfRTB4WkNuamtSemlsd2dzMVF1aFBhd1VaV1NxcHo5VlZvaENtMHBqX1pxNW94bTBEbl93aWhIdE9oLVVWZUxPcXFReFQzSWZ0WkJyd2NPZ1ViWDJYblNvV1VaVUFaWlF6X1RHcG1UVm1XWjNYOEZnSjBveUF3Ums4TDBaSHUzUV95VlNjWVVfazFEVQ?oc=5</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdG91VkxVdExVQ1lPdkgtUnNPMlRZUXBBVXpraHM2clh5Rlc4MFFZdmY3SFJDVzFIX1hYVF9FQzh5VzFRZ0JPYTBRanF2ZTBpTF9XRjZNVGt0a201cjdVYXA4ZjhfRTB4WkNuamtSemlsd2dzMVF1aFBhd1VaV1NxcHo5VlZvaENtMHBqX1pxNW94bTBEbl93aWhIdE9oLVVWZUxPcXFReFQzSWZ0WkJyd2NPZ1ViWDJYblNvV1VaVUFaWlF6X1RHcG1UVm1XWjNYOEZnSjBveUF3Ums4TDBaSHUzUV95VlNjWVVfazFEVQ?oc=5">Un bien fou (Maritima)</source>
+    </item>
+    <item>
+      <title>Nouvelle-Aquitaine : des innovations maritimes pour décarboner le transport</title>
+      <description><![CDATA[À La Rochelle, une drague hybride et un voilier de 250 places voient le jour pour réduire l’empreinte carbone du transport maritime. Une avancée technologique et écologique.]]></description>
+      <link>https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente-maritime/la-rochelle/drague-hybride-et-voilier-pouvant-transporter-250-personnes-les-innovations-se-multiplient-pour-decarboner-le-transport-et-les-services-maritimes-3469562.html</link>
+      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente-maritime/la-rochelle/drague-hybride-et-voilier-pouvant-transporter-250-personnes-les-innovations-se-multiplient-pour-decarboner-le-transport-et-les-services-maritimes-3469562.html</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://france3-regions.franceinfo.fr/nouvelle-aquitaine/charente-maritime/la-rochelle/drague-hybride-et-voilier-pouvant-transporter-250-personnes-les-innovations-se-multiplient-pour-decarboner-le-transport-et-les-services-maritimes-3469562.html">Un bien fou (France 3 Régions)</source>
+    </item>
+    <item>
+      <title>Outre-mer : la Martinique sauve la Fédération des yoles rondes grâce à un sacrifice financier</title>
+      <description><![CDATA[Les associations martiniquaises ont versé 400 000 euros pour sauver la Fédération des yoles rondes, en difficulté financière. Une mobilisation collective qui permet de poursuivre les activités.]]></description>
+      <link>https://la1ere.franceinfo.fr/martinique/pour-redresser-les-comptes-de-federation-des-yoles-rondes-les-associations-font-un-sacrifice-financier-de-400-000-euros-1769498.html</link>
+      <guid isPermaLink="true">https://la1ere.franceinfo.fr/martinique/pour-redresser-les-comptes-de-federation-des-yoles-rondes-les-associations-font-un-sacrifice-financier-de-400-000-euros-1769498.html</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://la1ere.franceinfo.fr/martinique/pour-redresser-les-comptes-de-federation-des-yoles-rondes-les-associations-font-un-sacrifice-financier-de-400-000-euros-1769498.html">Un bien fou (La 1ère Franceinfo)</source>
+    </item>
+    <item>
+      <title>Énergie solaire : les Grecs partagent leur électricité entre voisins</title>
+      <description><![CDATA[En Grèce, les voisins peuvent désormais partager leur électricité solaire produite localement. Une avancée qui favorise l’autonomie énergétique et réduit les coûts.]]></description>
+      <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHdreHEzT1ZQYV9qZEdHS2ZVTHBfRXdYTTF1S0JqZl9LN3BIVHh0N1VBU2lncTZzbDJ0ZlRsNTlSWEcxQWlJYjkxYUNQSGltZGxjejhFM2tEdWN5X241V1N1dEJsbDdsam1aVVpGcTRLWHhIQU0wRUpTWV95NFh4eC1odEV6UzJXVm85bGxSNlBNREVuTkxpdGRWcjVPNmF4STVJYjZSaFRvWU1tSjljRmFyYXc1dU9ILVE?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHdreHEzT1ZQYV9qZEdHS2ZVTHBfRXdYTTF1S0JqZl9LN3BIVHh0N1VBU2lncTZzbDJ0ZlRsNTlSWEcxQWlJYjkxYUNQSGltZGxjejhFM2tEdWN5X241V1N1dEJsbDdsam1aVVpGcTRLWHhIQU0wRUpTWV95NFh4eC1odEV6UzJXVm85bGxSNlBNREVuTkxpdGRWcjVPNmF4STVJYjZSaFRvWU1tSjljRmFyYXc1dU9ILVE?oc=5</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHdreHEzT1ZQYV9qZEdHS2ZVTHBfRXdYTTF1S0JqZl9LN3BIVHh0N1VBU2lncTZzbDJ0ZlRsNTlSWEcxQWlJYjkxYUNQSGltZGxjejhFM2tEdWN5X241V1N1dEJsbDdsam1aVVpGcTRLWHhIQU0wRUpTWV95NFh4eC1odEV6UzJXVm85bGxSNlBNREVuTkxpdGRWcjVPNmF4STVJYjZSaFRvWU1tSjljRmFyYXc1dU9ILVE?oc=5">Un bien fou (NeozOne)</source>
+    </item>
+    <item>
+      <title>Bouches-du-Rhône : un habitant lègue deux millions d’euros à sa ville</title>
+      <description><![CDATA[Un habitant des Bouches-du-Rhône, décédé à 98 ans, a légué sa fortune de deux millions d’euros à sa commune. Une générosité qui va permettre de financer des projets locaux.]]></description>
+      <link>https://www.20minutes.fr/societe/4271473-20261221-bouches-rhone-habitant-decede-98-ans-legue-fortune-deux-millions-euros-ville?at_medium=display&amp;amp;at_campaign=149</link>
+      <guid isPermaLink="true">https://www.20minutes.fr/societe/4271473-20261221-bouches-rhone-habitant-decede-98-ans-legue-fortune-deux-millions-euros-ville?at_medium=display&amp;amp;at_campaign=149</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Solidarité</category>
+      <source url="https://www.20minutes.fr/societe/4271473-20261221-bouches-rhone-habitant-decede-98-ans-legue-fortune-deux-millions-euros-ville?at_medium=display&amp;amp;at_campaign=149">Un bien fou (20 Minutes)</source>
+    </item>
+    <item>
+      <title>Musique : Philippe Katerine et Dominique A unissent leurs voix sur scène</title>
+      <description><![CDATA[Philippe Katerine et Dominique A ont donné un concert commun à Nantes. Une soirée musicale qui a réuni des centaines de fans. Une belle preuve de convivialité artistique.]]></description>
+      <link>https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/philippe-katerine-et-dominique-a-reunis-sur-scene-on-ne-se-refuse-rien-on-s-infuse-3469718.html</link>
+      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/philippe-katerine-et-dominique-a-reunis-sur-scene-on-ne-se-refuse-rien-on-s-infuse-3469718.html</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/nantes/philippe-katerine-et-dominique-a-reunis-sur-scene-on-ne-se-refuse-rien-on-s-infuse-3469718.html">Un bien fou (France 3 Régions)</source>
+    </item>
+    <item>
+      <title>Basketball : Rudy Gobert soutient les employés des Wolves pour Noël</title>
+      <description><![CDATA[Rudy Gobert a marqué les esprits en offrant une attention particulière aux employés des Wolves. Son geste illustre l’esprit d’équipe au-delà du terrain.]]></description>
+      <link>https://rmcsport.bfmtv.com/basket/nba/nba-gobert-envoie-une-lettre-et-de-l-argent-aux-450-employes-des-wolves-pour-noel_AV-202612210415.html</link>
+      <guid isPermaLink="true">https://rmcsport.bfmtv.com/basket/nba/nba-gobert-envoie-une-lettre-et-de-l-argent-aux-450-employes-des-wolves-pour-noel_AV-202612210415.html</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Sport</category>
+      <source url="https://rmcsport.bfmtv.com/basket/nba/nba-gobert-envoie-une-lettre-et-de-l-argent-aux-450-employes-des-wolves-pour-noel_AV-202612210415.html">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Un nouveau-né naît en plein vol grâce à la présence d’un médecin à bord</title>
+      <description><![CDATA[Un événement rare s’est produit à bord d’un avion en vol : un nouveau-né est venu au monde pendant le trajet. Heureusement, un professionnel de santé se trouvait à bord pour accompagner la mère.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVVfcGM0ZlRmOEljX1hJejJBMzhJZmRLaTdDeTFZTy04VkxSbFpNODFkdGk2OWNGd1hGUlpWZWs5cUZVeHN4RXFTc3N1SVlHVS1XbURzZmhwNV8yVklsMzF5VTdrZGJrcTI4WEtaWTBBVDRNRnBXVGtGcW91V09Hcl82MDNyaTM0cm9VU1dfdERKSzJLVjlfSzdCY1EwTDJobUpXM1J0Wk9OYlBIUDlIcGY4M0ItVlU2UEItM2RQYUdsd096ZEtDcXF1TENpYjNVTVdWRzlOc2VUSXB5MGc?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVVfcGM0ZlRmOEljX1hJejJBMzhJZmRLaTdDeTFZTy04VkxSbFpNODFkdGk2OWNGd1hGUlpWZWs5cUZVeHN4RXFTc3N1SVlHVS1XbURzZmhwNV8yVklsMzF5VTdrZGJrcTI4WEtaWTBBVDRNRnBXVGtGcW91V09Hcl82MDNyaTM0cm9VU1dfdERKSzJLVjlfSzdCY1EwTDJobUpXM1J0Wk9OYlBIUDlIcGY4M0ItVlU2UEItM2RQYUdsd096ZEtDcXF1TENpYjNVTVdWRzlOc2VUSXB5MGc?oc=5</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Insolite</category>
+      <source url="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVVfcGM0ZlRmOEljX1hJejJBMzhJZmRLaTdDeTFZTy04VkxSbFpNODFkdGk2OWNGd1hGUlpWZWs5cUZVeHN4RXFTc3N1SVlHVS1XbURzZmhwNV8yVklsMzF5VTdrZGJrcTI4WEtaWTBBVDRNRnBXVGtGcW91V09Hcl82MDNyaTM0cm9VU1dfdERKSzJLVjlfSzdCY1EwTDJobUpXM1J0Wk9OYlBIUDlIcGY4M0ItVlU2UEItM2RQYUdsd096ZEtDcXF1TENpYjNVTVdWRzlOc2VUSXB5MGc?oc=5">Un bien fou (Presse francaise)</source>
     </item>
     <item>
       <title>Martinique : le consentement sexuel inscrit dans le Code civil</title>
@@ -90,15 +162,6 @@
       <source url="https://actu.fr/normandie/sainte-mere-eglise_50523/ce-musee-de-la-manche-a-ete-classe-38e-meilleur-musee-du-monde-par-un-guide-touristique-allemand_65164986.html">Un bien fou (Actu.fr)</source>
     </item>
     <item>
-      <title>Bourgogne-Franche-Comté : des sols sains pour mieux absorber l’eau de pluie</title>
-      <description><![CDATA[En Bourgogne-Franche-Comté, des agriculteurs testent des techniques pour améliorer l’infiltration de l’eau. Une solution contre les inondations et la sécheresse.]]></description>
-      <link>http://www.lavoixdunord.fr/1765701/article/2026-12-21/des-sols-en-bonne-sante-vont-imbiber-trois-fois-plus-d-eau-mieux-infiltrer-l-eau</link>
-      <guid isPermaLink="true">http://www.lavoixdunord.fr/1765701/article/2026-12-21/des-sols-en-bonne-sante-vont-imbiber-trois-fois-plus-d-eau-mieux-infiltrer-l-eau</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="http://www.lavoixdunord.fr/1765701/article/2026-12-21/des-sols-en-bonne-sante-vont-imbiber-trois-fois-plus-d-eau-mieux-infiltrer-l-eau">Un bien fou (La Voix du Nord)</source>
-    </item>
-    <item>
       <title>Guadeloupe : deux champions de France d’escrime sacrés pour la Guadeloupe</title>
       <description><![CDATA[En Guadeloupe, Enzo Lefort et Ysaora Thibus sont devenus champions de France d’escrime. Une double victoire pour l’île et ses athlètes.]]></description>
       <link>https://la1ere.franceinfo.fr/guadeloupe/escrime-enzo-lefort-et-ysaora-thibus-champions-de-france-deux-nouveaux-sacres-pour-la-guadeloupe-1769294.html</link>
@@ -115,15 +178,6 @@
       <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
       <category>Sport</category>
       <source url="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWDBQeV9xeGJfUGhYajJDcFFYZ0xGbFZTZlgtcVZ2UXN4Vy1ib3pUMnB0bWVQVmJ1RVFXV0FqdFo3bnU2MWxpbjQ3ZGpPb0EtMHNkR1plX0o0M04tMkEwZDBpUDBCbTBtMU9GcldSWV94Q1FhcWlPTDJ3QjN3OTlORkp5OWt6QzM0NGFoY2QtMnJuSUdvazdZZWJpTWZmblBsMG5UUk5nZXFUSjNXU0VzdjhJNUVtSkZUWUYyM0xIRmo2eVVCQl93YUZpcS1uNnR2enNXSVNSWGhqOWhGYkxheFd4NU1Rb1NKU3RtQl9JVmE?oc=5">Un bien fou (RTL)</source>
-    </item>
-    <item>
-      <title>France : des subventions locales aident à rénover les maisons en Picardie</title>
-      <description><![CDATA[En Picardie, des subventions locales permettent à des centaines de propriétaires de rénover leur maison. Une initiative qui améliore le confort et la valeur des biens.]]></description>
-      <link>https://france3-regions.franceinfo.fr/hauts-de-france/somme/sans-elles-je-n-aurais-pas-pu-faire-les-travaux-quand-des-subventions-locales-permettent-de-renover-les-maisons-3467750.html</link>
-      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/hauts-de-france/somme/sans-elles-je-n-aurais-pas-pu-faire-les-travaux-quand-des-subventions-locales-permettent-de-renover-les-maisons-3467750.html</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://france3-regions.franceinfo.fr/hauts-de-france/somme/sans-elles-je-n-aurais-pas-pu-faire-les-travaux-quand-des-subventions-locales-permettent-de-renover-les-maisons-3467750.html">Un bien fou (France 3 Régions)</source>
     </item>
     <item>
       <title>Para-badminton : Coraline Bergeron en quête d'équilibre</title>
@@ -162,15 +216,6 @@
       <source url="https://sante.ouest-france.fr/medecins/desert-medical/un-medecin-qui-sinstalle-seul-cest-une-aberration-a-76-ans-ce-medecin-generaliste-plaide-pour-la-generalisation-des-centres-de-sante-f9b8fc40-fad1-11f1-ac39-07ca3283b1bc">Un bien fou (Ouest-France)</source>
     </item>
     <item>
-      <title>Médecine : les bois de rennes, un trésor pour la santé grâce à leurs propriétés uniques</title>
-      <description><![CDATA[Des chercheurs français ont découvert que les bois de rennes, renouvelables chaque année, pourraient avoir des applications médicales majeures. Une piste prometteuse pour soigner certaines maladies.]]></description>
-      <link>https://www.franceinfo.fr/sciences/les-bois-de-rennes-un-tresor-incroyable-pour-la-medecine_8335386.html</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/sciences/les-bois-de-rennes-un-tresor-incroyable-pour-la-medecine_8335386.html</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://www.franceinfo.fr/sciences/les-bois-de-rennes-un-tresor-incroyable-pour-la-medecine_8335386.html">Un bien fou (Franceinfo)</source>
-    </item>
-    <item>
       <title>Technologie : la remorque Maxicargo, 10 brevets bretons, passe à l’électrique</title>
       <description><![CDATA[Une entreprise bretonne a transformé sa remorque Maxicargo, déjà primée, en version électrique. Une innovation qui séduit les professionnels du transport et réduit l’empreinte carbone.]]></description>
       <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVEU2eFUwYVpNck11Zms3M2trOS1CUlN1T3pSaXc1MzZMR0ZpdnlYTjhhRlEtR0taZWRnMUFOQ1UtV2hhdzdTRFZQWHluTUhBNnBSRkQxbUlIcnRkUUdMWU9CeW1XbmZPVjdTTFhKZU0zd2RFNTRMTm5pOUlNMzcySmp1bFZDaWd4OFBlaE40U1VXTnZHZ08zYjRKaXhGcmE4bzMwQlRyMEZ3elpGTlAtaGc3b1V4SnJsT3FuNnJ5NE1sRndrUm1pSzRHajFaUVB6TU9JRDVhNGV3VFZTWHc?oc=5</link>
@@ -178,24 +223,6 @@
       <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
       <category>Innovation</category>
       <source url="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVEU2eFUwYVpNck11Zms3M2trOS1CUlN1T3pSaXc1MzZMR0ZpdnlYTjhhRlEtR0taZWRnMUFOQ1UtV2hhdzdTRFZQWHluTUhBNnBSRkQxbUlIcnRkUUdMWU9CeW1XbmZPVjdTTFhKZU0zd2RFNTRMTm5pOUlNMzcySmp1bFZDaWd4OFBlaE40U1VXTnZHZ08zYjRKaXhGcmE4bzMwQlRyMEZ3elpGTlAtaGc3b1V4SnJsT3FuNnJ5NE1sRndrUm1pSzRHajFaUVB6TU9JRDVhNGV3VFZTWHc?oc=5">Un bien fou (Actu.fr)</source>
-    </item>
-    <item>
-      <title>Biodiversité : hausse record du nombre de loups en France</title>
-      <description><![CDATA[Le dernier recensement révèle une augmentation significative de la population de loups en France. Une tendance qui montre les effets positifs des mesures de protection.]]></description>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3ZVaHl2bGJWZmZkXzV3eWlfVW14OVREem04cVltdmlrcjdnV294ekpZbkQ0RDktMXl5V2NybXdFcjVxZjVkNGp2cGtqNU1PQnF1a1pkczE4M0VuZWZNYUxZYVV0ZlJsdEN4UDZpQXdQS1MyS0lGdzhjZ3NvWG9ES0twSFZubVp6Z0podA?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3ZVaHl2bGJWZmZkXzV3eWlfVW14OVREem04cVltdmlrcjdnV294ekpZbkQ0RDktMXl5V2NybXdFcjVxZjVkNGp2cGtqNU1PQnF1a1pkczE4M0VuZWZNYUxZYVV0ZlJsdEN4UDZpQXdQS1MyS0lGdzhjZ3NvWG9ES0twSFZubVp6Z0podA?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3ZVaHl2bGJWZmZkXzV3eWlfVW14OVREem04cVltdmlrcjdnV294ekpZbkQ0RDktMXl5V2NybXdFcjVxZjVkNGp2cGtqNU1PQnF1a1pkczE4M0VuZWZNYUxZYVV0ZlJsdEN4UDZpQXdQS1MyS0lGdzhjZ3NvWG9ES0twSFZubVp6Z0podA?oc=5">Un bien fou (Paysans de Loire)</source>
-    </item>
-    <item>
-      <title>Cancer : des Français révolutionnent la lutte contre les tumeurs agressives</title>
-      <description><![CDATA[Plusieurs équipes françaises développent des traitements sur mesure et de nouveaux vaccins contre le cancer. Une course contre la montre pour sauver des vies.]]></description>
-      <link>https://sante.lefigaro.fr/traitements-sur-mesure-nouveaux-vaccins-guerison-des-tumeurs-les-plus-agressives-ces-francais-qui-revolutionnent-la-lutte-contre-le-cancer-20261219</link>
-      <guid isPermaLink="true">https://sante.lefigaro.fr/traitements-sur-mesure-nouveaux-vaccins-guerison-des-tumeurs-les-plus-agressives-ces-francais-qui-revolutionnent-la-lutte-contre-le-cancer-20261219</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://sante.lefigaro.fr/traitements-sur-mesure-nouveaux-vaccins-guerison-des-tumeurs-les-plus-agressives-ces-francais-qui-revolutionnent-la-lutte-contre-le-cancer-20261219">Un bien fou (Le Figaro Santé)</source>
     </item>
     <item>
       <title>Commerce : 50 boîtes solidaires distribuées à Val d’Europe pour réchauffer les familles avant Noël</title>
@@ -207,15 +234,6 @@
       <source url="https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeHN3TFllRW9jc0FhYWpsQmFPRnlxcVhpLWllNnY0Wi0yWWJYZF9HeFNkS2llR21CVTlXR2txbHhPRUtQNHRacFk1TURWZHAwRDUyd2ZnWUFpQXpHbHJKc2lCcFJJaUJBMkFYcVdmRkdWazc1VDdvRDNaUEswR0dxb29ZR1lHYXhPZ1RsTHluZTZ1dFBSMHA4dFRpWV9uWUs0TzNYRVFpZ0xFdDVBSnNMTmE3WkhrMXNWYm9lc192ZmxJXzh3RzIxVDRGZzkzQjlSQ3ZfRkFrTzVIMXZDazVlTlBwZWhGQ3p0LTc4?oc=5">Un bien fou (Actu.fr)</source>
     </item>
     <item>
-      <title>Culture : 15 000 ouvrages vendus à 0,50 € pour les 10 ans de la Bouquine Rit</title>
-      <description><![CDATA[La librairie Bouquine Rit de Saint-Martin-d’Auxigny a fêté ses 10 ans en vendant 15 000 ouvrages à 0,50 €. Une opération qui a permis de démocratiser l’accès à la lecture.]]></description>
-      <link>https://news.google.com/rss/articles/CBMi-gFBVV95cUxObEdEM3BWT05aSW5yd1dIeWZWUGNXVG5rY1lDRUYwZ3Z1bVQ1Y050eVpxN2FZXzU0SVRlZ0o5cXZYNlcwdVBJN0ZSR3NsZnpvVUdocGZJbUUzZkNYQ1hfQ1BRLWVFZUlxUXNCaU1icTVseDFTUEJ0MVNtZklkdTlKeVdLTXZ1eUpTVnFiUEo3N2JWNEpVc1IyaE5NS3VER0hXX2tJUk9ETVc2N1poTXZjY2gxQ2lta0Y4YVV4RmkybVRhNnZnak9ZN0FGYkxwS2ZRcUZTc2ZrRV91MlFQMklBRXg5aUVlWDA1bnZYNkVtSVIxSUhIV1NMRnN3?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi-gFBVV95cUxObEdEM3BWT05aSW5yd1dIeWZWUGNXVG5rY1lDRUYwZ3Z1bVQ1Y050eVpxN2FZXzU0SVRlZ0o5cXZYNlcwdVBJN0ZSR3NsZnpvVUdocGZJbUUzZkNYQ1hfQ1BRLWVFZUlxUXNCaU1icTVseDFTUEJ0MVNtZklkdTlKeVdLTXZ1eUpTVnFiUEo3N2JWNEpVc1IyaE5NS3VER0hXX2tJUk9ETVc2N1poTXZjY2gxQ2lta0Y4YVV4RmkybVRhNnZnak9ZN0FGYkxwS2ZRcUZTc2ZrRV91MlFQMklBRXg5aUVlWDA1bnZYNkVtSVIxSUhIV1NMRnN3?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://news.google.com/rss/articles/CBMi-gFBVV95cUxObEdEM3BWT05aSW5yd1dIeWZWUGNXVG5rY1lDRUYwZ3Z1bVQ1Y050eVpxN2FZXzU0SVRlZ0o5cXZYNlcwdVBJN0ZSR3NsZnpvVUdocGZJbUUzZkNYQ1hfQ1BRLWVFZUlxUXNCaU1icTVseDFTUEJ0MVNtZklkdTlKeVdLTXZ1eUpTVnFiUEo3N2JWNEpVc1IyaE5NS3VER0hXX2tJUk9ETVc2N1poTXZjY2gxQ2lta0Y4YVV4RmkybVRhNnZnak9ZN0FGYkxwS2ZRcUZTc2ZrRV91MlFQMklBRXg5aUVlWDA1bnZYNkVtSVIxSUhIV1NMRnN3?oc=5">Un bien fou (Le Berry Républicain)</source>
-    </item>
-    <item>
       <title>Insolite : une Écossaise détecte précocement la maladie de Parkinson grâce à son odorat</title>
       <description><![CDATA[Une Écossaise a créé un test de dépistage précoce de la maladie de Parkinson en utilisant son odorat surdéveloppé. Une découverte qui pourrait révolutionner le diagnostic.]]></description>
       <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGFBRlVPV09SV3FIRi1HX0YzNjdLR3ZLUWNZZXVkMDdHa3YtQWNQdllNTUZKbmtWRHRUYlE2bjNFZkxRczVhdC1kbTh0N3hfXzY1ZzFSNl83N0xMQ0U0SWdLWUtzbUVMbGRxWFpRSmk3N01tNl9JVlU4OTZNSDlfaFhIay1qeXpqYXJxM3UtejVlWlliR1MzU0hVQnZITFJ3TDEwYzZUQTdaTVBoWDh6YWtIeWEwd2FKQ1kzbml3aw?oc=5</link>
@@ -223,15 +241,6 @@
       <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
       <category>Insolite</category>
       <source url="https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGFBRlVPV09SV3FIRi1HX0YzNjdLR3ZLUWNZZXVkMDdHa3YtQWNQdllNTUZKbmtWRHRUYlE2bjNFZkxRczVhdC1kbTh0N3hfXzY1ZzFSNl83N0xMQ0U0SWdLWUtzbUVMbGRxWFpRSmk3N01tNl9JVlU4OTZNSDlfaFhIay1qeXpqYXJxM3UtejVlWlliR1MzU0hVQnZITFJ3TDEwYzZUQTdaTVBoWDh6YWtIeWEwd2FKQ1kzbml3aw?oc=5">Un bien fou (Marie Claire)</source>
-    </item>
-    <item>
-      <title>Insolite : une salariée de Leclerc danse entre les sapins et fait un carton sur les réseaux</title>
-      <description><![CDATA[Une employée d’un magasin Leclerc a posté une vidéo d’elle dansant entre les sapins de Noël. La séquence est devenue virale et a boosté l’image de l’enseigne.]]></description>
-      <link>https://www.20minutes.fr/arts-stars/insolite/4270220-20261215-salariee-leclerc-fait-carton-dansant-entre-sapins-magasin?at_medium=display&amp;at_campaign=149</link>
-      <guid isPermaLink="true">https://www.20minutes.fr/arts-stars/insolite/4270220-20261215-salariee-leclerc-fait-carton-dansant-entre-sapins-magasin?at_medium=display&amp;at_campaign=149</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Insolite</category>
-      <source url="https://www.20minutes.fr/arts-stars/insolite/4270220-20261215-salariee-leclerc-fait-carton-dansant-entre-sapins-magasin?at_medium=display&amp;at_campaign=149">Un bien fou (20 Minutes)</source>
     </item>
     <item>
       <title>Europe : au Portugal, le village isolé de Cabeça retrouve de la vie pour Noël</title>
@@ -252,15 +261,6 @@
       <source url="https://france3-regions.franceinfo.fr/nouvelle-aquitaine/dordogne/sarlat-caneda/le-meilleur-du-magret-de-canard-le-secret-de-la-rose-de-julie-dos-reis-buquet-3467081.html">Un bien fou (Presse francaise)</source>
     </item>
     <item>
-      <title>Guyane : un avion sanitaire pour faciliter l’accès aux soins dès janvier 2027</title>
-      <description><![CDATA[Un avion sanitaire sera opérationnel dès le début de l’année prochaine pour relier les zones isolées de Guyane. Plusieurs centaines de patients pourraient en bénéficier chaque année.]]></description>
-      <link>https://la1ere.franceinfo.fr/guyane/chu-un-avion-sanitaire-pour-faciliter-l-acces-aux-soins-attendu-des-janvier-2027-1768994.html</link>
-      <guid isPermaLink="true">https://la1ere.franceinfo.fr/guyane/chu-un-avion-sanitaire-pour-faciliter-l-acces-aux-soins-attendu-des-janvier-2027-1768994.html</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="https://la1ere.franceinfo.fr/guyane/chu-un-avion-sanitaire-pour-faciliter-l-acces-aux-soins-attendu-des-janvier-2027-1768994.html">Un bien fou (la1ere.franceinfo.fr)</source>
-    </item>
-    <item>
       <title>Bretagne : 90 tonnes de langouste royale débarquées à Brest pour les fêtes</title>
       <description><![CDATA[Un débarquement exceptionnel de langouste royale a eu lieu à Brest. Malgré sa rareté, ce crustacé devient la star des tables bretonnes pour Noël.]]></description>
       <link>https://news.google.com/rss/articles/CBMihgJBVV95cUxPaE1aZ1JHR0xBVkJ5emVuenpweHpobWlfVnVvb3gtSk5TMHpTZ3BTcGN5RGg1NzdIZWZmQnRvdFh4VThFVzFIOTVJS3JyNHJKSDdKcFpsX2lYWTRZdC1LaEE5aDZEamctYldpZFBmUlZhVk9ybm9xNk9tMk8wcG5FNm9kTE0zdFQ0VG04ZThoODY4NDRlSlpGbzlLYjYxVVBNdGxwdlVHWVJ2T2ItTFJ0TVdRMl85anl3Vk5PSWtPWlYySnd5NTQwNzZGUG01d0lVc2tUX0Uyekp6VXk0Ukp3RWlxLUx6dXFnU25qZktjUVhTTFIxZTFpUnRzZlRCMjZwV3pYdDF3?oc=5</link>
@@ -268,15 +268,6 @@
       <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
       <category>Régions</category>
       <source url="https://news.google.com/rss/articles/CBMihgJBVV95cUxPaE1aZ1JHR0xBVkJ5emVuenpweHpobWlfVnVvb3gtSk5TMHpTZ3BTcGN5RGg1NzdIZWZmQnRvdFh4VThFVzFIOTVJS3JyNHJKSDdKcFpsX2lYWTRZdC1LaEE5aDZEamctYldpZFBmUlZhVk9ybm9xNk9tMk8wcG5FNm9kTE0zdFQ0VG04ZThoODY4NDRlSlpGbzlLYjYxVVBNdGxwdlVHWVJ2T2ItTFJ0TVdRMl85anl3Vk5PSWtPWlYySnd5NTQwNzZGUG01d0lVc2tUX0Uyekp6VXk0Ukp3RWlxLUx6dXFnU25qZktjUVhTTFIxZTFpUnRzZlRCMjZwV3pYdDF3?oc=5">Un bien fou (France 3 Régions)</source>
-    </item>
-    <item>
-      <title>Normandie : Caen, un restaurant fête ses 20 ans avec une nouvelle jeunesse</title>
-      <description><![CDATA[Le restaurant La Villa Eugène à Caen, ouvert depuis deux décennies, se réinvente pour continuer son aventure. Plusieurs dizaines de clients y reviennent chaque semaine.]]></description>
-      <link>https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeVFhNTVjQzQwYzZvU3VBSjdGYmFteUM2RnFtemRhbkdNd2pjWmktcHF6UUs5LUppOUtYSEVKNFFyUkJ1dmlMZVF5eDduQTZDV0VQWGJXR2piaXJWeHl4TVZJOHlVYjQxYkRJOVA2X1Q4bEZncnFsSVZDNzRpNTNZNl9ySEctSWpFWEZvRUItaWxoaW45VWpsZ2xoOE02bGI5ckwwS3hMNWdCaDZOSldLci1VZkhHWjBhcFdDR2g0UkJhcjVNYjZ0b0dEeWNSZEVhcDhYejJhSlFVRFhmd0k3NlB3RmJqeFNJdWtIcFlR?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeVFhNTVjQzQwYzZvU3VBSjdGYmFteUM2RnFtemRhbkdNd2pjWmktcHF6UUs5LUppOUtYSEVKNFFyUkJ1dmlMZVF5eDduQTZDV0VQWGJXR2piaXJWeHl4TVZJOHlVYjQxYkRJOVA2X1Q4bEZncnFsSVZDNzRpNTNZNl9ySEctSWpFWEZvRUItaWxoaW45VWpsZ2xoOE02bGI5ckwwS3hMNWdCaDZOSldLci1VZkhHWjBhcFdDR2g0UkJhcjVNYjZ0b0dEeWNSZEVhcDhYejJhSlFVRFhmd0k3NlB3RmJqeFNJdWtIcFlR?oc=5</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeVFhNTVjQzQwYzZvU3VBSjdGYmFteUM2RnFtemRhbkdNd2pjWmktcHF6UUs5LUppOUtYSEVKNFFyUkJ1dmlMZVF5eDduQTZDV0VQWGJXR2piaXJWeHl4TVZJOHlVYjQxYkRJOVA2X1Q4bEZncnFsSVZDNzRpNTNZNl9ySEctSWpFWEZvRUItaWxoaW45VWpsZ2xoOE02bGI5ckwwS3hMNWdCaDZOSldLci1VZkhHWjBhcFdDR2g0UkJhcjVNYjZ0b0dEeWNSZEVhcDhYejJhSlFVRFhmd0k3NlB3RmJqeFNJdWtIcFlR?oc=5">Un bien fou (tendanceouest.com)</source>
     </item>
   </channel>
 </rss>
