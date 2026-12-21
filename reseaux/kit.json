@@ -13,7 +13,11 @@
         "x": "Grand Est : un repas festif 100 % local à moins de 12 euros par personne\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Grand Est : un repas festif 100 % local à moins de 12 euros par personne\n\nLa région Alsace propose désormais des menus de Noël entièrement locaux, à des prix accessibles.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon",
@@ -27,7 +31,11 @@
         "x": "Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon\n\nLyon innove avec la première crèche municipale entièrement en plein air.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA",
@@ -41,7 +49,11 @@
         "x": "IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA\n\nAnthropic, le laboratoire derrière le modèle d’IA Claude, a annoncé un fonds de 100 millions de dollars pour soutenir des projets de recherche en biologie.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
