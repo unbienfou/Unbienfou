@@ -38,13 +38,13 @@ jobs:
           md5sum -c attendus.md5
           echo "Intégrité OK"
 
-      - name: Rendu des 774 frames
+      - name: Rendu des 780 frames (film v2 plein cadre)
         run: |
           set -e
           cd render/film
           python3 -m pip install --quiet --disable-pip-version-check pillow
           python3 gen_film_action.py --mode frames --fps 30 --outdir frames
-          test "$(ls frames | wc -l)" -eq 774 || { echo "NB FRAMES ANORMAL: $(ls frames | wc -l)"; exit 1; }
+          test "$(ls frames | wc -l)" -eq 780 || { echo "NB FRAMES ANORMAL: $(ls frames | wc -l)"; exit 1; }
           echo "Frames OK"
 
       - name: Encodage ffmpeg (libx264 + AAC + faststart)
@@ -53,11 +53,11 @@ jobs:
           if ! command -v ffmpeg >/dev/null 2>&1; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
           cd render/film
           ffmpeg -y -framerate 30 -i frames/f%04d.jpg -i musique.wav \
-            -filter_complex "[0:v]fade=t=in:st=0:d=0.5,fade=t=out:st=25.0:d=0.8[v];[1:a]afade=t=out:st=24.3:d=1.5[a]" \
+            -filter_complex "[0:v]fade=t=in:st=0:d=0.5,fade=t=out:st=25.2:d=0.8[v];[1:a]afade=t=out:st=24.5:d=1.5[a]" \
             -map "[v]" -map "[a]" -c:v libx264 -crf 30 -preset slow -pix_fmt yuv420p -r 30 \
-            -c:a aac -b:a 128k -t 25.8 -movflags +faststart \
-            out/film-newsletter-22-12.mp4 2> encode.log
-          md5sum out/film-newsletter-22-12.mp4 > out/film-newsletter-22-12.mp4.md5
+            -c:a aac -b:a 128k -t 26.0 -movflags +faststart \
+            out/film-newsletter-22-12-v2.mp4 2> encode2.log
+          md5sum out/film-newsletter-22-12-v2.mp4 > out/film-newsletter-22-12-v2.mp4.md5
           ls -la out/
           echo "Encodage OK"
 
@@ -66,8 +66,8 @@ jobs:
           set -e
           git config user.name "ubf-render-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add render/film/out/film-newsletter-22-12.mp4 render/film/out/film-newsletter-22-12.mp4.md5
-          git commit -m "video: film-newsletter-22-12.mp4 (motion design, 774 frames @30fps)" || echo "rien à committer"
+          git add render/film/out/film-newsletter-22-12-v2.mp4 render/film/out/film-newsletter-22-12-v2.mp4.md5
+          git commit -m "video: film-newsletter-22-12-v2.mp4 (refonte plein cadre, 780 frames @30fps)" || echo "rien à committer"
           git push
           echo "COMMIT MP4 OK"
 
@@ -77,7 +77,7 @@ jobs:
           set -e
           git config user.name "ubf-render-bot"
           git config user.email "actions@users.noreply.github.com"
-          { echo "ECHEC rendu film-newsletter-22-12"; date -u; tail -50 render/film/encode.log 2>/dev/null || true; } > render/film/out/ERREUR.log
-          git add render/film/out/ERREUR.log
-          git commit -m "diag: ERREUR rendu film" || true
+          { echo "ECHEC rendu film-newsletter-22-12-v2"; date -u; tail -50 render/film/encode2.log 2>/dev/null || true; } > render/film/out/ERREUR2.log
+          git add render/film/out/ERREUR2.log
+          git commit -m "diag: ERREUR rendu film v2" || true
           git push || true
