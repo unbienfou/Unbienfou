@@ -1,61 +1,38 @@
 {
-  "date": "2026-12-22T06:35:47.360Z",
-  "edition": "7 h",
-  "fluxTotal": 120,
-  "fluxActifs": 117,
+  "date": "2026-12-22T14:08:56.196Z",
+  "edition": "17 h",
+  "fluxTotal": 123,
+  "fluxActifs": 118,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
-    "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
+    "https://trustmyscience.com/feed/",
+    "https://www.actu-environnement.com/rss/flux.xml",
+    "https://www.notre-planete.info/rss.xml"
   ],
-  "nouveauxArticles": 10,
-  "articlesTotal": 38,
-  "photosArticles": 38,
-  "illustrationsIA": 36,
-  "gatesNiveau1": [
-    {
-      "titre": "Parachutisme : un record du monde établi par deux athlètes françaises",
-      "raisons": "titre sportif sans discipline nommee"
-    }
+  "nouveauxArticles": 8,
+  "articlesTotal": 32,
+  "photosArticles": 32,
+  "illustrationsIA": 30,
+  "gatesNiveau1": [],
+  "rubriquesVides": [
+    "ecologie"
   ],
-  "rubriquesVides": [],
   "titresEcartes": [
-    "[france] « A cet âge, pas besoin d’un parfum fort »… Comment choisir un premier parfum pour un enfa",
-    "[france] \"Dune\" en Chine:\"Pourquoi flatter un dirigeant qui a peur d'un moine?\"",
-    "[regions] Brettnach. Des appels de toute la France, des menaces : le Saint-Bernard Balou agite la co",
-    "[europe] Belgique: deux détenus dont un Français s'évadent de prison en sciant les barreaux de leur",
-    "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
-    "[sport] Chutes en série aux championnats de France d’athlétisme à Vincennes : la Fédération reconn",
-    "[innovation] Lettonie : pourquoi ce pays balte revendique l'invention du premier sapin de Noël décoré d",
-    "[innovation] IA : peut-on vraiment savoir ce que comprennent les modèles de langage ?",
-    "[ecologie] M&#xE9;t&#xE9;o France 2 du Lundi 21 d&#xE9;cembre 2026 &#xE0; 19h55",
-    "[sante] Obésité, cancer, caries : les dangers insoupçonnés des sucres cachés et comment s’en prése",
-    "[sante] Traitements sur mesure, nouveaux vaccins, guérison des tumeurs les plus agressives : ces F",
-    "[solidarite] LEANA EN ECOSSE SUR LES TRACES DE HARRY POTTER",
-    "[culture] Le “Saturday Night Live” français emmené par Manu Payet sur Canal+, un show inégal, entre ",
-    "[insolite] Et si l’IA avait définitivement décrypté ce que Zinédine Zidane et Marco Materazzi ont dit",
-    "[insolite] CARTE INTERACTIVE. Visites insolites, énigmes à résoudre, reconstitution historique, habit"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "musique : The Cure annonce un film-concert de Rock en Seine 2026",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "énergie solaire : les Grecs partagent leur électricité entre voisins",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Basketball : Rudy Gobert soutient les employés des Wolves pour Noël",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[france] Oubliez les boules de Noël ! Cet accessoire méconnu les remplace et fait sensation auprès ",
+    "[france] Vichy, un régime \"de gauche\" ? Une \"inversion du réel\" selon les historiens",
+    "[regions] (Vidéo) Vœux de Noël de Mgr François Fonlupt, archevêque d’Avignon - L'Echo du Mardi",
+    "[europe] UE: les Vingt-Sept échouent à s'entendre sur la fin des voitures thermiques en 2035",
+    "[sport] Handballeur star de la RDC, Gauthier Mvumbi prend sa retraite: «L'important, c'est que j'a",
+    "[sport] La France se voit retirer l'organisation d'une étape de la Coupe du monde de fleuret pour ",
+    "[innovation] La météo de Noël va radicalement changer : voici ce qui nous attend le 25 décembre",
+    "[ecologie] Ils rachètent depuis les États-Unis une vieille ferme dans l&#039;Yonne et projettent d&#0",
+    "[ecologie] A Cuba, la révolution solaire - magazine GEO",
+    "[sante] Son fils meurt malgr&#xE9; un appel aux urgences : elle r&#xE9;clame des r&#xE9;ponses",
+    "[sante] REPORTAGE. \"Vous pouvez sauver entre six et sept vies\"&#xA0;: pourquoi il est important de",
+    "[solidarite] LA PETITE ENFANCE AUX RESTOS DU CŒUR : ACCOMPAGNER LES PREMIERS PAS, SOUTENIR LES PARENTS",
+    "[culture] &quot;On dirait que l&#039;activité s&#039;est arrêtée hier &quot; : grâce à la Fondation ",
+    "[culture] «Redoutable et féline» : Elizabeth Debicki, la princesse des cœurs qui séduit Brad Pitt da",
+    "[insolite] VIDÉO - La découverte passionne les chercheurs : comment une épée vieille de 3 300 ans ret"
+  ]
 }
