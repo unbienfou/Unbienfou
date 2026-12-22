@@ -1,38 +1,34 @@
 {
-  "date": "2026-12-22T14:08:56.196Z",
+  "date": "2026-12-22T20:51:04.483Z",
   "edition": "17 h",
-  "fluxTotal": 123,
-  "fluxActifs": 118,
+  "fluxTotal": 129,
+  "fluxActifs": 126,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
-    "https://trustmyscience.com/feed/",
-    "https://www.actu-environnement.com/rss/flux.xml",
-    "https://www.notre-planete.info/rss.xml"
+    "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 8,
-  "articlesTotal": 32,
-  "photosArticles": 32,
-  "illustrationsIA": 30,
+  "nouveauxArticles": 16,
+  "articlesTotal": 31,
+  "photosArticles": 31,
+  "illustrationsIA": 29,
   "gatesNiveau1": [],
-  "rubriquesVides": [
-    "ecologie"
-  ],
+  "rubriquesVides": [],
   "titresEcartes": [
     "[france] Oubliez les boules de Noël ! Cet accessoire méconnu les remplace et fait sensation auprès ",
-    "[france] Vichy, un régime \"de gauche\" ? Une \"inversion du réel\" selon les historiens",
-    "[regions] (Vidéo) Vœux de Noël de Mgr François Fonlupt, archevêque d’Avignon - L'Echo du Mardi",
-    "[europe] UE: les Vingt-Sept échouent à s'entendre sur la fin des voitures thermiques en 2035",
-    "[sport] Handballeur star de la RDC, Gauthier Mvumbi prend sa retraite: «L'important, c'est que j'a",
-    "[sport] La France se voit retirer l'organisation d'une étape de la Coupe du monde de fleuret pour ",
-    "[innovation] La météo de Noël va radicalement changer : voici ce qui nous attend le 25 décembre",
-    "[ecologie] Ils rachètent depuis les États-Unis une vieille ferme dans l&#039;Yonne et projettent d&#0",
-    "[ecologie] A Cuba, la révolution solaire - magazine GEO",
-    "[sante] Son fils meurt malgr&#xE9; un appel aux urgences : elle r&#xE9;clame des r&#xE9;ponses",
-    "[sante] REPORTAGE. \"Vous pouvez sauver entre six et sept vies\"&#xA0;: pourquoi il est important de",
-    "[solidarite] LA PETITE ENFANCE AUX RESTOS DU CŒUR : ACCOMPAGNER LES PREMIERS PAS, SOUTENIR LES PARENTS",
-    "[culture] &quot;On dirait que l&#039;activité s&#039;est arrêtée hier &quot; : grâce à la Fondation ",
-    "[culture] «Redoutable et féline» : Elizabeth Debicki, la princesse des cœurs qui séduit Brad Pitt da",
-    "[insolite] VIDÉO - La découverte passionne les chercheurs : comment une épée vieille de 3 300 ans ret"
+    "[france] SpaceX rattrape le deuxième étage de sa fusée Starship, une double récupération historique",
+    "[regions] Air Canada : nouvelle liaison saisonnière ouverte entre Québec et Pointe-à-Pitre - guadelo",
+    "[europe] Belgique: deux détenus dont un Français s'évadent de prison en sciant les barreaux de leur",
+    "[sport] Relevé des décisions CACCP : décembre 2026",
+    "[sport] Coupe de France : le rêve continue pour nos clubs ! - Ligue Bourgogne Franche-Comté",
+    "[innovation] Une nouvelle &#xE9;tude met en doute l'existence de \"l'&#xE9;toile du berger\", &#xE9;voqu&",
+    "[innovation] L&#x2019;IA sur la piste d&#x2019;une plan&#xE8;te (naine)",
+    "[ecologie] &quot;1 à 5 euros pour les petites choses, 12 euros les jeux de société&quot; : les cadeau",
+    "[sante] Meilleure mutuelle santé 2026 : top 10 et prix moyens - Meilleurtaux",
+    "[sante] Baromètre 2026 : les habitants de Seine-et-Marne et leur santé - mesinfos",
+    "[solidarite] Camp des Milles et Auschwitz-Birkenau : un parcours mémoriel pour les filleuls Télémaque",
+    "[culture] Des auteurs en croisade : beau succès pour le 9ème Salon du Livre d’Argelès-Gazost - lourd",
+    "[insolite] Côte d’Ivoire : Les images du concert du rappeur Tiakola, stoppé après des évanouissements",
+    "[insolite] Les restaurants insolites à Paris, nos adresses originales et immersives - Sortir à Paris"
   ]
 }
