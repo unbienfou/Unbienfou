@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "visuels": [
     {
-      "titre": "Grand Est : un repas festif 100 % local à moins de 12 euros par personne",
+      "titre": "Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers",
       "rubrique": "regions",
-      "source": "DNA",
-      "imagePath": "static/reseaux/2026-12-21.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-21.jpg",
-      "altText": "Illustration Un bien fou : Grand Est : un repas festif 100 % local à moins de 12 euros par personne",
+      "source": "France 3 Régions",
+      "imagePath": "static/reseaux/2026-12-22.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-22.jpg",
+      "altText": "Illustration Un bien fou : Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers",
       "legendes": {
-        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Grand Est : un repas festif 100 % local à moins de 12 euros par personne »\n\nLa région Alsace propose désormais des menus de Noël entièrement locaux, à des prix accessibles.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Grand Est : un repas festif 100 % local à moins de 12 euros par personne\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Grand Est : un repas festif 100 % local à moins de 12 euros par personne\n\nLa région Alsace propose désormais des menus de Noël entièrement locaux, à des prix accessibles.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers »\n\nDans la Manche, les sapeurs-pompiers ont maîtrisé un incendie nocturne dans une ferme, permettant de sauver l’intégralité du cheptel.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers\n\nDans la Manche, les sapeurs-pompiers ont maîtrisé un incendie nocturne dans une ferme, permettant de sauver l’intégralité du cheptel.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon",
-      "rubrique": "ecologie",
-      "source": "vert.eco",
-      "imagePath": "static/reseaux/2026-12-21-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-21-2.jpg",
-      "altText": "Illustration Un bien fou : Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon",
+      "titre": "cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France",
+      "rubrique": "sante",
+      "source": "Le Figaro Santé",
+      "imagePath": "static/reseaux/2026-12-22-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-22-2.jpg",
+      "altText": "Illustration Un bien fou : Cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France",
       "legendes": {
-        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon »\n\nLyon innove avec la première crèche municipale entièrement en plein air.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Auvergne-Rhône-Alpes : une crèche municipale en plein air intégral à Lyon\n\nLyon innove avec la première crèche municipale entièrement en plein air.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France »\n\nDes centres spécialisés proposent désormais des thérapies personnalisées pour les patientes atteintes de cancer du sein.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France\n\nDes centres spécialisés proposent désormais des thérapies personnalisées pour les patientes atteintes de cancer du sein.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA",
-      "rubrique": "innovation",
-      "source": "Trust My Science",
-      "imagePath": "static/reseaux/2026-12-21-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-21-3.jpg",
-      "altText": "Illustration Un bien fou : IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA",
+      "titre": "don d’organes : un père partage son expérience pour sensibiliser à Noël",
+      "rubrique": "solidarite",
+      "source": "Franceinfo",
+      "imagePath": "static/reseaux/2026-12-22-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-22-3.jpg",
+      "altText": "Illustration Un bien fou : Don d’organes : un père partage son expérience pour sensibiliser à Noël",
       "legendes": {
-        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA »\n\nAnthropic, le laboratoire derrière le modèle d’IA Claude, a annoncé un fonds de 100 millions de dollars pour soutenir des projets de recherche en biologie.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ IA : Anthropic offre 100 millions de dollars pour tester les découvertes biologiques de ses IA\n\nAnthropic, le laboratoire derrière le modèle d’IA Claude, a annoncé un fonds de 100 millions de dollars pour soutenir des projets de recherche en biologie.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Solidarité — une bonne nouvelle vérifiée.\n\n« Don d’organes : un père partage son expérience pour sensibiliser à Noël »\n\nUn père, dont la fille de 17 ans a pu donner ses organes, encourage les familles à en parler pendant les fêtes.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Don d’organes : un père partage son expérience pour sensibiliser à Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Don d’organes : un père partage son expérience pour sensibiliser à Noël\n\nUn père, dont la fille de 17 ans a pu donner ses organes, encourage les familles à en parler pendant les fêtes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
