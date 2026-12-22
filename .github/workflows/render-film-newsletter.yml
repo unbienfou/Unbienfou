@@ -1,0 +1,83 @@
+name: "Rendu film newsletter 22/12 (motion design)"
+on:
+  push:
+    branches: [video-film-newsletter-22-12]
+    paths: ['render/inputs/GO.txt']
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Garde des inputs
+        run: |
+          set -e
+          cd render/film/inputs
+          expected="scene1.b64 scene2.b64 scene3.b64 scene4.b64 scene5.b64 scene6.b64 cactus.b64 logo.b64 font-bi.b64 font-i.b64 font-b.b64 musique-partaa musique-partab musique-partac musique-partad musique-partae"
+          for f in $expected; do test -s "$f" || { echo "MANQUANT: $f"; exit 1; }; done
+          test -s ../attendus.md5 || { echo "MANQUANT: attendus.md5"; exit 1; }
+          echo "Garde OK"
+
+      - name: Décodage + intégrité md5
+        run: |
+          set -e
+          cd render/film
+          mkdir -p assets fonts out
+          for i in 1 2 3 4 5 6; do base64 -d inputs/scene$i.b64 > assets/scene$i.jpg; done
+          base64 -d inputs/cactus.b64 > assets/cactus-cut.png
+          base64 -d inputs/logo.b64 > assets/logo240.png
+          base64 -d inputs/font-bi.b64 > fonts/font-bi.ttf
+          base64 -d inputs/font-i.b64 > fonts/font-i.ttf
+          base64 -d inputs/font-b.b64 > fonts/font-b.ttf
+          cat inputs/musique-part* | base64 -d > musique.wav
+          md5sum -c attendus.md5
+          echo "Intégrité OK"
+
+      - name: Rendu des 774 frames
+        run: |
+          set -e
+          cd render/film
+          python3 -m pip install --quiet --disable-pip-version-check pillow
+          python3 gen_film_action.py --mode frames --fps 30 --outdir frames
+          test "$(ls frames | wc -l)" -eq 774 || { echo "NB FRAMES ANORMAL: $(ls frames | wc -l)"; exit 1; }
+          echo "Frames OK"
+
+      - name: Encodage ffmpeg (libx264 + AAC + faststart)
+        run: |
+          set -e
+          if ! command -v ffmpeg >/dev/null 2>&1; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          cd render/film
+          ffmpeg -y -framerate 30 -i frames/f%04d.jpg -i musique.wav \
+            -filter_complex "[0:v]fade=t=in:st=0:d=0.5,fade=t=out:st=25.0:d=0.8[v];[1:a]afade=t=out:st=24.3:d=1.5[a]" \
+            -map "[v]" -map "[a]" -c:v libx264 -crf 30 -preset slow -pix_fmt yuv420p -r 30 \
+            -c:a aac -b:a 128k -t 25.8 -movflags +faststart \
+            out/film-newsletter-22-12.mp4 2> encode.log
+          md5sum out/film-newsletter-22-12.mp4 > out/film-newsletter-22-12.mp4.md5
+          ls -la out/
+          echo "Encodage OK"
+
+      - name: Commit du MP4
+        run: |
+          set -e
+          git config user.name "ubf-render-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add render/film/out/film-newsletter-22-12.mp4 render/film/out/film-newsletter-22-12.mp4.md5
+          git commit -m "video: film-newsletter-22-12.mp4 (motion design, 774 frames @30fps)" || echo "rien à committer"
+          git push
+          echo "COMMIT MP4 OK"
+
+      - name: Journal d'échec
+        if: failure()
+        run: |
+          set -e
+          git config user.name "ubf-render-bot"
+          git config user.email "actions@users.noreply.github.com"
+          { echo "ECHEC rendu film-newsletter-22-12"; date -u; tail -50 render/film/encode.log 2>/dev/null || true; } > render/film/out/ERREUR.log
+          git add render/film/out/ERREUR.log
+          git commit -m "diag: ERREUR rendu film" || true
+          git push || true
