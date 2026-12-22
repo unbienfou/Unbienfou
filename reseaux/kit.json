@@ -13,7 +13,11 @@
         "x": "Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers\n\nDans la Manche, les sapeurs-pompiers ont maîtrisé un incendie nocturne dans une ferme, permettant de sauver l’intégralité du cheptel.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France",
@@ -27,7 +31,11 @@
         "x": "Cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France\n\nDes centres spécialisés proposent désormais des thérapies personnalisées pour les patientes atteintes de cancer du sein.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "don d’organes : un père partage son expérience pour sensibiliser à Noël",
@@ -41,7 +49,11 @@
         "x": "Don d’organes : un père partage son expérience pour sensibiliser à Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Don d’organes : un père partage son expérience pour sensibiliser à Noël\n\nUn père, dont la fille de 17 ans a pu donner ses organes, encourage les familles à en parler pendant les fêtes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
