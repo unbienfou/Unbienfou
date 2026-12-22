@@ -6,8 +6,89 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:34:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:35:55 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Ce territoire aide les foyers modestes à rénover leur assainissement à risques</title>
+      <description><![CDATA[Plusieurs communes bretonnes ont mis en place un dispositif pour financer des travaux d’assainissement chez les ménages les plus modestes. Une aide concrète pour éviter des risques sanitaires et améliorer le quotidien.]]></description>
+      <link>https://actu.fr/bretagne/redon_35236/en-bretagne-ce-territoire-poursuit-son-aide-aux-foyers-les-plus-modestes-pour-des-travaux-dassainissements-a-risques_65208354.html</link>
+      <guid isPermaLink="true">https://actu.fr/bretagne/redon_35236/en-bretagne-ce-territoire-poursuit-son-aide-aux-foyers-les-plus-modestes-pour-des-travaux-dassainissements-a-risques_65208354.html</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://actu.fr/bretagne/redon_35236/en-bretagne-ce-territoire-poursuit-son-aide-aux-foyers-les-plus-modestes-pour-des-travaux-dassainissements-a-risques_65208354.html">Un bien fou (Actu.fr)</source>
+    </item>
+    <item>
+      <title>Provence-Alpes-Côte d'Azur : une maison alternative à l’Ehpad imaginée par des seniors</title>
+      <description><![CDATA[À Nice, des retraités ont conçu un projet de résidence collective pour vieillir ensemble, loin des structures traditionnelles. Une initiative qui redonne du sens à l’autonomie.]]></description>
+      <link>https://www.nicematin.com/societe/nous-les-vieux-on-veut-prendre-notre-destin-en-main-ils-imaginent-une-maison-alternative-a-l-ehpad-10779075</link>
+      <guid isPermaLink="true">https://www.nicematin.com/societe/nous-les-vieux-on-veut-prendre-notre-destin-en-main-ils-imaginent-une-maison-alternative-a-l-ehpad-10779075</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://www.nicematin.com/societe/nous-les-vieux-on-veut-prendre-notre-destin-en-main-ils-imaginent-une-maison-alternative-a-l-ehpad-10779075">Un bien fou (Nice Matin)</source>
+    </item>
+    <item>
+      <title>Santé : les bois de rennes, une piste prometteuse pour la médecine régénérative</title>
+      <description><![CDATA[Des chercheurs explorent les propriétés uniques des bois de rennes pour développer de nouveaux traitements contre les maladies dégénératives. Une découverte qui pourrait révolutionner la médecine.]]></description>
+      <link>https://www.franceinfo.fr/sciences/les-bois-de-rennes-un-tresor-incroyable-pour-la-medecine_8335386.html#xtor=RSS-3-%5Bsciences%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/sciences/les-bois-de-rennes-un-tresor-incroyable-pour-la-medecine_8335386.html#xtor=RSS-3-%5Bsciences%5D</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <source url="https://www.franceinfo.fr/sciences/les-bois-de-rennes-un-tresor-incroyable-pour-la-medecine_8335386.html#xtor=RSS-3-%5Bsciences%5D">Un bien fou (franceinfo.fr)</source>
+    </item>
+    <item>
+      <title>Santé : un nouveau traitement contre le cancer du pancréas bientôt accessible</title>
+      <description><![CDATA[Des patients atteints de cancer du pancréas réclament un accès accéléré à un nouveau traitement, qui pourrait améliorer significativement leur espérance de vie. Une avancée médicale majeure.]]></description>
+      <link>https://www.franceinfo.fr/replay-jt/france-2/20-heures/ne-me-le-donnez-pas-dans-six-mois-des-patients-reclament-l-acces-au-nouveau-traitement-contre-le-cancer-du-pancreas_8339078.html#xtor=RSS-3-%5Bsante%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/replay-jt/france-2/20-heures/ne-me-le-donnez-pas-dans-six-mois-des-patients-reclament-l-acces-au-nouveau-traitement-contre-le-cancer-du-pancreas_8339078.html#xtor=RSS-3-%5Bsante%5D</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://www.franceinfo.fr/replay-jt/france-2/20-heures/ne-me-le-donnez-pas-dans-six-mois-des-patients-reclament-l-acces-au-nouveau-traitement-contre-le-cancer-du-pancreas_8339078.html#xtor=RSS-3-%5Bsante%5D">Un bien fou (franceinfo.fr)</source>
+    </item>
+    <item>
+      <title>Auvergne-Rhône-Alpes : des Réveillons de la Solidarité pour briser l’isolement</title>
+      <description><![CDATA[En Auvergne-Rhône-Alpes, des associations organisent des Réveillons de la Solidarité pour réunir les personnes seules et âgées pendant les fêtes. Une initiative qui combat la solitude en période hivernale.]]></description>
+      <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEVEX00zTDRiSGxXdlA2WXZ4ME9oQlFyYVBRSUlRSXZjTWhqRTBRbDdrTHlwQWpJUzJFQW5ZZUxxQ29QcFNEZEJ2S0hLbHFLU0lRZmhCd1ZLNTVIQk5fNlA5bkpWN01kRGhYcU9OY0dlMHlubmpsYlh4S2pncHB0VV9QaXpTT1dGUlFuVHR0VERaSkIxZktPYnNR?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEVEX00zTDRiSGxXdlA2WXZ4ME9oQlFyYVBRSUlRSXZjTWhqRTBRbDdrTHlwQWpJUzJFQW5ZZUxxQ29QcFNEZEJ2S0hLbHFLU0lRZmhCd1ZLNTVIQk5fNlA5bkpWN01kRGhYcU9OY0dlMHlubmpsYlh4S2pncHB0VV9QaXpTT1dGUlFuVHR0VERaSkIxZktPYnNR?oc=5</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Solidarité</category>
+      <source url="https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEVEX00zTDRiSGxXdlA2WXZ4ME9oQlFyYVBRSUlRSXZjTWhqRTBRbDdrTHlwQWpJUzJFQW5ZZUxxQ29QcFNEZEJ2S0hLbHFLU0lRZmhCd1ZLNTVIQk5fNlA5bkpWN01kRGhYcU9OY0dlMHlubmpsYlh4S2pncHB0VV9QaXpTT1dGUlFuVHR0VERaSkIxZktPYnNR?oc=5">Un bien fou (Lyon Demain)</source>
+    </item>
+    <item>
+      <title>Des crêpes et du vin chaud pour financer un club de foot local</title>
+      <description><![CDATA[À Dinard, une association a organisé un marché de Noël solidaire pour soutenir les finances d’un club de football. Une initiative qui allie gourmandise et solidarité.]]></description>
+      <link>https://news.google.com/rss/articles/CBMivwJBVV95cUxOM0xOUkZxdUZ5endRU3dnWVpORFJNYndidTNGTmEyN2dqek5sZkk3VjFjRW1qdTdoeDV5eWI2M0loc2tJdmgxb3lsYTVDNTZEdmtRR0Y5V1JBWkQwd0J3NFF5S1F3QjJxNEtoTXQ1X2dnTERFcG10UjBreXFmanY4ZGlxdWxFd2w3R2ZRcENVcTZ5NlJIRjB5cXBPLWdpSV9iN1NQT0NPOG80Y24yb3NKekllc3Y1a2hneGZDbGdSaUJQWjd3MlAybGt5STNvLUstY3RMOTRFdF9JZXkxeUtSNF9oYUJ2V0MtTmh0VERZSkZ3NTMtdktLLUZoWGxEbHhPNlpmQ1k5Rk1LdWhkdGRsQ2ZPR1d0ZGFuYTAzRm13a21lNUcyTEVNSkVTV0xIUGUwN1dsQW16SmpFSXk0OHQw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMivwJBVV95cUxOM0xOUkZxdUZ5endRU3dnWVpORFJNYndidTNGTmEyN2dqek5sZkk3VjFjRW1qdTdoeDV5eWI2M0loc2tJdmgxb3lsYTVDNTZEdmtRR0Y5V1JBWkQwd0J3NFF5S1F3QjJxNEtoTXQ1X2dnTERFcG10UjBreXFmanY4ZGlxdWxFd2w3R2ZRcENVcTZ5NlJIRjB5cXBPLWdpSV9iN1NQT0NPOG80Y24yb3NKekllc3Y1a2hneGZDbGdSaUJQWjd3MlAybGt5STNvLUstY3RMOTRFdF9JZXkxeUtSNF9oYUJ2V0MtTmh0VERZSkZ3NTMtdktLLUZoWGxEbHhPNlpmQ1k5Rk1LdWhkdGRsQ2ZPR1d0ZGFuYTAzRm13a21lNUcyTEVNSkVTV0xIUGUwN1dsQW16SmpFSXk0OHQw?oc=5</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Solidarité</category>
+      <source url="https://news.google.com/rss/articles/CBMivwJBVV95cUxOM0xOUkZxdUZ5endRU3dnWVpORFJNYndidTNGTmEyN2dqek5sZkk3VjFjRW1qdTdoeDV5eWI2M0loc2tJdmgxb3lsYTVDNTZEdmtRR0Y5V1JBWkQwd0J3NFF5S1F3QjJxNEtoTXQ1X2dnTERFcG10UjBreXFmanY4ZGlxdWxFd2w3R2ZRcENVcTZ5NlJIRjB5cXBPLWdpSV9iN1NQT0NPOG80Y24yb3NKekllc3Y1a2hneGZDbGdSaUJQWjd3MlAybGt5STNvLUstY3RMOTRFdF9JZXkxeUtSNF9oYUJ2V0MtTmh0VERZSkZ3NTMtdktLLUZoWGxEbHhPNlpmQ1k5Rk1LdWhkdGRsQ2ZPR1d0ZGFuYTAzRm13a21lNUcyTEVNSkVTV0xIUGUwN1dsQW16SmpFSXk0OHQw?oc=5">Un bien fou (Ouest-France)</source>
+    </item>
+    <item>
+      <title>Musique : The Cure annonce un film-concert de Rock en Seine 2026</title>
+      <description><![CDATA[Le groupe The Cure va sortir un film-concert de leur prestation à Rock en Seine 2026. Une occasion pour les fans de revivre ce moment magique.]]></description>
+      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmlhenduVG1Sc1JoTGdZWjdFdmdJUWRyNDlFWGtKV2o4aHFneDIyMmdPUTNMM2RfQWJXYnliU2UybUxfdHktOGJydzJsLVJDdWI4ZGhKYnRCeXVMVTBjbm1qMWpBSWFtMVI5c0xUSDZOVXdncS1QcnhYQndKQkpQTDlGeS1KUU9zMlMxcFVSUVdaUWNsb044R2FnR2F4X1dLbkQ1MUVlak5sQ0lMZU1HMC1tanM?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmlhenduVG1Sc1JoTGdZWjdFdmdJUWRyNDlFWGtKV2o4aHFneDIyMmdPUTNMM2RfQWJXYnliU2UybUxfdHktOGJydzJsLVJDdWI4ZGhKYnRCeXVMVTBjbm1qMWpBSWFtMVI5c0xUSDZOVXdncS1QcnhYQndKQkpQTDlGeS1KUU9zMlMxcFVSUVdaUWNsb044R2FnR2F4X1dLbkQ1MUVlak5sQ0lMZU1HMC1tanM?oc=5</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmlhenduVG1Sc1JoTGdZWjdFdmdJUWRyNDlFWGtKV2o4aHFneDIyMmdPUTNMM2RfQWJXYnliU2UybUxfdHktOGJydzJsLVJDdWI4ZGhKYnRCeXVMVTBjbm1qMWpBSWFtMVI5c0xUSDZOVXdncS1QcnhYQndKQkpQTDlGeS1KUU9zMlMxcFVSUVdaUWNsb044R2FnR2F4X1dLbkQ1MUVlak5sQ0lMZU1HMC1tanM?oc=5">Un bien fou (Nostalgie)</source>
+    </item>
+    <item>
+      <title>Patrimoine : un tableau de 174 ans rejoint les collections d’un musée de Cherbourg</title>
+      <description><![CDATA[Un tableau signé d’un peintre célèbre du XIXe siècle a été acquis par le musée de Cherbourg. Une acquisition qui enrichit le patrimoine local.]]></description>
+      <link>https://france3-regions.franceinfo.fr/normandie/manche/cherbourg-cotentin/un-tableau-de-174-ans-signe-d-un-celebre-peintre-rejoint-les-collections-d-un-musee-de-cherbourg-3469304.html</link>
+      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/normandie/manche/cherbourg-cotentin/un-tableau-de-174-ans-signe-d-un-celebre-peintre-rejoint-les-collections-d-un-musee-de-cherbourg-3469304.html</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://france3-regions.franceinfo.fr/normandie/manche/cherbourg-cotentin/un-tableau-de-174-ans-signe-d-un-celebre-peintre-rejoint-les-collections-d-un-musee-de-cherbourg-3469304.html">Un bien fou (france3-regions.franceinfo.fr)</source>
+    </item>
+    <item>
+      <title>Un service pionnier pour accompagner les enfants exposés aux pesticides avant leur naissance</title>
+      <description><![CDATA[Un établissement médical inédit en France se consacre désormais à la prise en charge des tout-petits dont la santé a été affectée par des substances toxiques durant la grossesse. Cette initiative marque une avancée majeure dans la protection de la santé environnementale des plus vulnérables.]]></description>
+      <link>https://vert.eco/sante-environnement/jai-expose-mon-bebe-a-amiens-au-coeur-du-premier-service-dedie-aux-enfants-victimes-de-pesticides-in-utero/</link>
+      <guid isPermaLink="true">https://vert.eco/sante-environnement/jai-expose-mon-bebe-a-amiens-au-coeur-du-premier-service-dedie-aux-enfants-victimes-de-pesticides-in-utero/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://vert.eco/sante-environnement/jai-expose-mon-bebe-a-amiens-au-coeur-du-premier-service-dedie-aux-enfants-victimes-de-pesticides-in-utero/">Un bien fou (Presse francaise)</source>
+    </item>
     <item>
       <title>Grand Est : grippe, Covid et bronchiolite mettent les hôpitaux sous tension, mais les équipes tiennent bon</title>
       <description><![CDATA[Les services hospitaliers alsaciens font face à une recrudescence des maladies hivernales, mais les professionnels de santé maintiennent un fonctionnement optimal. Les équipes soignantes s’organisent pour absorber l’afflux de patients.]]></description>
@@ -196,78 +277,6 @@
       <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
       <category>Régions</category>
       <source url="https://la1ere.franceinfo.fr/guadeloupe/a-capesterre-belle-eau-une-exceptionnelle-recolte-d-ignames-jaunes-a-l-approche-de-noel-1768940.html">Un bien fou (Franceinfo)</source>
-    </item>
-    <item>
-      <title>Normandie : le renouveau d’un centre commercial près de Rouen entre dans sa phase finale</title>
-      <description><![CDATA[Après des mois de travaux, le centre commercial de Cléon, près de Rouen, rouvre ses portes avec une nouvelle identité. Les commerçants locaux se réjouissent de l’arrivée de nouveaux locataires et de l’amélioration des infrastructures.]]></description>
-      <link>https://actu.fr/normandie/cleon_76178/le-renouveau-de-ce-centre-commercial-pres-de-rouen-entre-dans-sa-phase-finale_65201809.html</link>
-      <guid isPermaLink="true">https://actu.fr/normandie/cleon_76178/le-renouveau-de-ce-centre-commercial-pres-de-rouen-entre-dans-sa-phase-finale_65201809.html</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="https://actu.fr/normandie/cleon_76178/le-renouveau-de-ce-centre-commercial-pres-de-rouen-entre-dans-sa-phase-finale_65201809.html">Un bien fou (Actu.fr)</source>
-    </item>
-    <item>
-      <title>Bourgogne-Franche-Comté : un médecin de 76 ans milite pour des centres de santé pluridisciplinaires</title>
-      <description><![CDATA[Face au désert médical, ce généraliste de Saône-et-Loire plaide pour une généralisation des maisons de santé. Son combat : offrir des soins accessibles à tous, surtout dans les zones rurales.]]></description>
-      <link>https://sante.ouest-france.fr/medecins/desert-medical/un-medecin-qui-sinstalle-seul-cest-une-aberration-a-76-ans-ce-medecin-generaliste-plaide-pour-la-generalisation-des-centres-de-sante-f9b8fc40-fad1-11f1-ac39-07ca3283b1bc</link>
-      <guid isPermaLink="true">https://sante.ouest-france.fr/medecins/desert-medical/un-medecin-qui-sinstalle-seul-cest-une-aberration-a-76-ans-ce-medecin-generaliste-plaide-pour-la-generalisation-des-centres-de-sante-f9b8fc40-fad1-11f1-ac39-07ca3283b1bc</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://sante.ouest-france.fr/medecins/desert-medical/un-medecin-qui-sinstalle-seul-cest-une-aberration-a-76-ans-ce-medecin-generaliste-plaide-pour-la-generalisation-des-centres-de-sante-f9b8fc40-fad1-11f1-ac39-07ca3283b1bc">Un bien fou (Ouest-France)</source>
-    </item>
-    <item>
-      <title>Technologie : la remorque Maxicargo, 10 brevets bretons, passe à l’électrique</title>
-      <description><![CDATA[Une entreprise bretonne a transformé sa remorque Maxicargo, déjà primée, en version électrique. Une innovation qui séduit les professionnels du transport et réduit l’empreinte carbone.]]></description>
-      <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVEU2eFUwYVpNck11Zms3M2trOS1CUlN1T3pSaXc1MzZMR0ZpdnlYTjhhRlEtR0taZWRnMUFOQ1UtV2hhdzdTRFZQWHluTUhBNnBSRkQxbUlIcnRkUUdMWU9CeW1XbmZPVjdTTFhKZU0zd2RFNTRMTm5pOUlNMzcySmp1bFZDaWd4OFBlaE40U1VXTnZHZ08zYjRKaXhGcmE4bzMwQlRyMEZ3elpGTlAtaGc3b1V4SnJsT3FuNnJ5NE1sRndrUm1pSzRHajFaUVB6TU9JRDVhNGV3VFZTWHc?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVEU2eFUwYVpNck11Zms3M2trOS1CUlN1T3pSaXc1MzZMR0ZpdnlYTjhhRlEtR0taZWRnMUFOQ1UtV2hhdzdTRFZQWHluTUhBNnBSRkQxbUlIcnRkUUdMWU9CeW1XbmZPVjdTTFhKZU0zd2RFNTRMTm5pOUlNMzcySmp1bFZDaWd4OFBlaE40U1VXTnZHZ08zYjRKaXhGcmE4bzMwQlRyMEZ3elpGTlAtaGc3b1V4SnJsT3FuNnJ5NE1sRndrUm1pSzRHajFaUVB6TU9JRDVhNGV3VFZTWHc?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <source url="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVEU2eFUwYVpNck11Zms3M2trOS1CUlN1T3pSaXc1MzZMR0ZpdnlYTjhhRlEtR0taZWRnMUFOQ1UtV2hhdzdTRFZQWHluTUhBNnBSRkQxbUlIcnRkUUdMWU9CeW1XbmZPVjdTTFhKZU0zd2RFNTRMTm5pOUlNMzcySmp1bFZDaWd4OFBlaE40U1VXTnZHZ08zYjRKaXhGcmE4bzMwQlRyMEZ3elpGTlAtaGc3b1V4SnJsT3FuNnJ5NE1sRndrUm1pSzRHajFaUVB6TU9JRDVhNGV3VFZTWHc?oc=5">Un bien fou (Actu.fr)</source>
-    </item>
-    <item>
-      <title>Commerce : 50 boîtes solidaires distribuées à Val d’Europe pour réchauffer les familles avant Noël</title>
-      <description><![CDATA[L’Oasis de Val d’Europe a préparé 50 boîtes solidaires remplies de denrées et de produits de première nécessité. Une initiative qui touche plusieurs dizaines de familles dans le besoin.]]></description>
-      <link>https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeHN3TFllRW9jc0FhYWpsQmFPRnlxcVhpLWllNnY0Wi0yWWJYZF9HeFNkS2llR21CVTlXR2txbHhPRUtQNHRacFk1TURWZHAwRDUyd2ZnWUFpQXpHbHJKc2lCcFJJaUJBMkFYcVdmRkdWazc1VDdvRDNaUEswR0dxb29ZR1lHYXhPZ1RsTHluZTZ1dFBSMHA4dFRpWV9uWUs0TzNYRVFpZ0xFdDVBSnNMTmE3WkhrMXNWYm9lc192ZmxJXzh3RzIxVDRGZzkzQjlSQ3ZfRkFrTzVIMXZDazVlTlBwZWhGQ3p0LTc4?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeHN3TFllRW9jc0FhYWpsQmFPRnlxcVhpLWllNnY0Wi0yWWJYZF9HeFNkS2llR21CVTlXR2txbHhPRUtQNHRacFk1TURWZHAwRDUyd2ZnWUFpQXpHbHJKc2lCcFJJaUJBMkFYcVdmRkdWazc1VDdvRDNaUEswR0dxb29ZR1lHYXhPZ1RsTHluZTZ1dFBSMHA4dFRpWV9uWUs0TzNYRVFpZ0xFdDVBSnNMTmE3WkhrMXNWYm9lc192ZmxJXzh3RzIxVDRGZzkzQjlSQ3ZfRkFrTzVIMXZDazVlTlBwZWhGQ3p0LTc4?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeHN3TFllRW9jc0FhYWpsQmFPRnlxcVhpLWllNnY0Wi0yWWJYZF9HeFNkS2llR21CVTlXR2txbHhPRUtQNHRacFk1TURWZHAwRDUyd2ZnWUFpQXpHbHJKc2lCcFJJaUJBMkFYcVdmRkdWazc1VDdvRDNaUEswR0dxb29ZR1lHYXhPZ1RsTHluZTZ1dFBSMHA4dFRpWV9uWUs0TzNYRVFpZ0xFdDVBSnNMTmE3WkhrMXNWYm9lc192ZmxJXzh3RzIxVDRGZzkzQjlSQ3ZfRkFrTzVIMXZDazVlTlBwZWhGQ3p0LTc4?oc=5">Un bien fou (Actu.fr)</source>
-    </item>
-    <item>
-      <title>Insolite : une Écossaise détecte précocement la maladie de Parkinson grâce à son odorat</title>
-      <description><![CDATA[Une Écossaise a créé un test de dépistage précoce de la maladie de Parkinson en utilisant son odorat surdéveloppé. Une découverte qui pourrait révolutionner le diagnostic.]]></description>
-      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGFBRlVPV09SV3FIRi1HX0YzNjdLR3ZLUWNZZXVkMDdHa3YtQWNQdllNTUZKbmtWRHRUYlE2bjNFZkxRczVhdC1kbTh0N3hfXzY1ZzFSNl83N0xMQ0U0SWdLWUtzbUVMbGRxWFpRSmk3N01tNl9JVlU4OTZNSDlfaFhIay1qeXpqYXJxM3UtejVlWlliR1MzU0hVQnZITFJ3TDEwYzZUQTdaTVBoWDh6YWtIeWEwd2FKQ1kzbml3aw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGFBRlVPV09SV3FIRi1HX0YzNjdLR3ZLUWNZZXVkMDdHa3YtQWNQdllNTUZKbmtWRHRUYlE2bjNFZkxRczVhdC1kbTh0N3hfXzY1ZzFSNl83N0xMQ0U0SWdLWUtzbUVMbGRxWFpRSmk3N01tNl9JVlU4OTZNSDlfaFhIay1qeXpqYXJxM3UtejVlWlliR1MzU0hVQnZITFJ3TDEwYzZUQTdaTVBoWDh6YWtIeWEwd2FKQ1kzbml3aw?oc=5</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Insolite</category>
-      <source url="https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGFBRlVPV09SV3FIRi1HX0YzNjdLR3ZLUWNZZXVkMDdHa3YtQWNQdllNTUZKbmtWRHRUYlE2bjNFZkxRczVhdC1kbTh0N3hfXzY1ZzFSNl83N0xMQ0U0SWdLWUtzbUVMbGRxWFpRSmk3N01tNl9JVlU4OTZNSDlfaFhIay1qeXpqYXJxM3UtejVlWlliR1MzU0hVQnZITFJ3TDEwYzZUQTdaTVBoWDh6YWtIeWEwd2FKQ1kzbml3aw?oc=5">Un bien fou (Marie Claire)</source>
-    </item>
-    <item>
-      <title>Europe : au Portugal, le village isolé de Cabeça retrouve de la vie pour Noël</title>
-      <description><![CDATA[Le village de Cabeça, au Portugal, organise des fêtes de Noël pour la première fois depuis des années. Une initiative qui redonne espoir aux habitants et attire les touristes.]]></description>
-      <link>https://www.rfi.fr/fr/podcasts/reportage-international/20261220-au-portugal-le-village-isol%C3%A9-de-cabe%C3%A7a-retrouve-de-la-vie-pour-no%C3%ABl</link>
-      <guid isPermaLink="true">https://www.rfi.fr/fr/podcasts/reportage-international/20261220-au-portugal-le-village-isol%C3%A9-de-cabe%C3%A7a-retrouve-de-la-vie-pour-no%C3%ABl</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Europe</category>
-      <source url="https://www.rfi.fr/fr/podcasts/reportage-international/20261220-au-portugal-le-village-isol%C3%A9-de-cabe%C3%A7a-retrouve-de-la-vie-pour-no%C3%ABl">Un bien fou (RFI)</source>
-    </item>
-    <item>
-      <title>Le secret de la rose : l’art délicat du magret de canard révélé</title>
-      <description><![CDATA[Une technique ancestrale transforme un simple morceau de viande en une expérience culinaire raffinée. Découvrez comment sublimer ce classique de la gastronomie française.]]></description>
-      <link>https://france3-regions.franceinfo.fr/nouvelle-aquitaine/dordogne/sarlat-caneda/le-meilleur-du-magret-de-canard-le-secret-de-la-rose-de-julie-dos-reis-buquet-3467081.html</link>
-      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/nouvelle-aquitaine/dordogne/sarlat-caneda/le-meilleur-du-magret-de-canard-le-secret-de-la-rose-de-julie-dos-reis-buquet-3467081.html</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://france3-regions.franceinfo.fr/nouvelle-aquitaine/dordogne/sarlat-caneda/le-meilleur-du-magret-de-canard-le-secret-de-la-rose-de-julie-dos-reis-buquet-3467081.html">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Bretagne : 90 tonnes de langouste royale débarquées à Brest pour les fêtes</title>
-      <description><![CDATA[Un débarquement exceptionnel de langouste royale a eu lieu à Brest. Malgré sa rareté, ce crustacé devient la star des tables bretonnes pour Noël.]]></description>
-      <link>https://news.google.com/rss/articles/CBMihgJBVV95cUxPaE1aZ1JHR0xBVkJ5emVuenpweHpobWlfVnVvb3gtSk5TMHpTZ3BTcGN5RGg1NzdIZWZmQnRvdFh4VThFVzFIOTVJS3JyNHJKSDdKcFpsX2lYWTRZdC1LaEE5aDZEamctYldpZFBmUlZhVk9ybm9xNk9tMk8wcG5FNm9kTE0zdFQ0VG04ZThoODY4NDRlSlpGbzlLYjYxVVBNdGxwdlVHWVJ2T2ItTFJ0TVdRMl85anl3Vk5PSWtPWlYySnd5NTQwNzZGUG01d0lVc2tUX0Uyekp6VXk0Ukp3RWlxLUx6dXFnU25qZktjUVhTTFIxZTFpUnRzZlRCMjZwV3pYdDF3?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMihgJBVV95cUxPaE1aZ1JHR0xBVkJ5emVuenpweHpobWlfVnVvb3gtSk5TMHpTZ3BTcGN5RGg1NzdIZWZmQnRvdFh4VThFVzFIOTVJS3JyNHJKSDdKcFpsX2lYWTRZdC1LaEE5aDZEamctYldpZFBmUlZhVk9ybm9xNk9tMk8wcG5FNm9kTE0zdFQ0VG04ZThoODY4NDRlSlpGbzlLYjYxVVBNdGxwdlVHWVJ2T2ItTFJ0TVdRMl85anl3Vk5PSWtPWlYySnd5NTQwNzZGUG01d0lVc2tUX0Uyekp6VXk0Ukp3RWlxLUx6dXFnU25qZktjUVhTTFIxZTFpUnRzZlRCMjZwV3pYdDF3?oc=5</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="https://news.google.com/rss/articles/CBMihgJBVV95cUxPaE1aZ1JHR0xBVkJ5emVuenpweHpobWlfVnVvb3gtSk5TMHpTZ3BTcGN5RGg1NzdIZWZmQnRvdFh4VThFVzFIOTVJS3JyNHJKSDdKcFpsX2lYWTRZdC1LaEE5aDZEamctYldpZFBmUlZhVk9ybm9xNk9tMk8wcG5FNm9kTE0zdFQ0VG04ZThoODY4NDRlSlpGbzlLYjYxVVBNdGxwdlVHWVJ2T2ItTFJ0TVdRMl85anl3Vk5PSWtPWlYySnd5NTQwNzZGUG01d0lVc2tUX0Uyekp6VXk0Ukp3RWlxLUx6dXFnU25qZktjUVhTTFIxZTFpUnRzZlRCMjZwV3pYdDF3?oc=5">Un bien fou (France 3 Régions)</source>
     </item>
   </channel>
 </rss>

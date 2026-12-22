@@ -1,39 +1,61 @@
 {
-  "date": "2026-12-21T22:34:41.760Z",
-  "edition": "17 h",
-  "fluxTotal": 129,
-  "fluxActifs": 126,
+  "date": "2026-12-22T06:35:47.360Z",
+  "edition": "7 h",
+  "fluxTotal": 120,
+  "fluxActifs": 117,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
   "nouveauxArticles": 10,
-  "articlesTotal": 29,
-  "photosArticles": 29,
-  "illustrationsIA": 27,
+  "articlesTotal": 38,
+  "photosArticles": 38,
+  "illustrationsIA": 36,
   "gatesNiveau1": [
     {
-      "titre": "Parachutisme : Domitille Kiger et Anaïs Peyrat battent un record du monde",
+      "titre": "Parachutisme : un record du monde établi par deux athlètes françaises",
       "raisons": "titre sportif sans discipline nommee"
     }
   ],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] « A cet âge, pas besoin d’un parfum fort »… Comment choisir un premier parfum pour un enfa",
-    "[france] Feux de poubelles, blocages&#x2026; La tension monte dans le Morbihan apr&#xE8;s le placem",
-    "[regions] Football – HAC : nouvelle pelouse à la Cavée Verte, les travaux vont bientôt démarrer - Pa",
-    "[europe] « Elle a brisé les espoirs de l'Allemagne à elle seule » : la presse européenne salue la p",
-    "[europe] Thaïlande : deux migrants s'évadent d'un camp de détention clandestin, 240 autres sont ret",
-    "[sport] Les Bleus du badminton veulent confirmer leur nouveau statut - equipedefrance.com",
-    "[innovation] Sonomind, lauréat du Prix Marcel Dassault 2025, est invité dans Check-up Santé - Fondation",
-    "[innovation] À l’heure de l’intelligence artificielle, le Portugal veut réinventer son école",
-    "[ecologie] Bon Pote rachète Datan",
-    "[sante] &quot;Je suis libre&quot;: la thérapie en réalité virtuelle aide une patiente à faire tair",
-    "[sante] Comment retrouver l’espoir dans un monde incertain ?",
-    "[solidarite] États des lieux des tiers-lieux d’Église - Église catholique en France",
-    "[culture] Belles histoires de librairie : dans la Loire, la success story rurale du Carnet à Spirale",
-    "[culture] Les Arcs Film Festival : nos trois coups de cœur vus à la grand-messe du cinéma indépendan",
-    "[insolite] Versailles oubliée, cocasse ou nostalgique : une exposition vous emmène sur les traces de "
-  ]
+    "[france] \"Dune\" en Chine:\"Pourquoi flatter un dirigeant qui a peur d'un moine?\"",
+    "[regions] Brettnach. Des appels de toute la France, des menaces : le Saint-Bernard Balou agite la co",
+    "[europe] Belgique: deux détenus dont un Français s'évadent de prison en sciant les barreaux de leur",
+    "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+    "[sport] Chutes en série aux championnats de France d’athlétisme à Vincennes : la Fédération reconn",
+    "[innovation] Lettonie : pourquoi ce pays balte revendique l'invention du premier sapin de Noël décoré d",
+    "[innovation] IA : peut-on vraiment savoir ce que comprennent les modèles de langage ?",
+    "[ecologie] M&#xE9;t&#xE9;o France 2 du Lundi 21 d&#xE9;cembre 2026 &#xE0; 19h55",
+    "[sante] Obésité, cancer, caries : les dangers insoupçonnés des sucres cachés et comment s’en prése",
+    "[sante] Traitements sur mesure, nouveaux vaccins, guérison des tumeurs les plus agressives : ces F",
+    "[solidarite] LEANA EN ECOSSE SUR LES TRACES DE HARRY POTTER",
+    "[culture] Le “Saturday Night Live” français emmené par Manu Payet sur Canal+, un show inégal, entre ",
+    "[insolite] Et si l’IA avait définitivement décrypté ce que Zinédine Zidane et Marco Materazzi ont dit",
+    "[insolite] CARTE INTERACTIVE. Visites insolites, énigmes à résoudre, reconstitution historique, habit"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "musique : The Cure annonce un film-concert de Rock en Seine 2026",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "énergie solaire : les Grecs partagent leur électricité entre voisins",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "Basketball : Rudy Gobert soutient les employés des Wolves pour Noël",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }
