@@ -1,34 +1,60 @@
 {
-  "date": "2026-12-22T20:51:04.483Z",
-  "edition": "17 h",
-  "fluxTotal": 129,
-  "fluxActifs": 126,
+  "date": "2026-12-23T06:36:05.577Z",
+  "edition": "7 h",
+  "fluxTotal": 125,
+  "fluxActifs": 118,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
+    "https://www.directvelo.com/feed",
+    "https://trustmyscience.com/feed/",
+    "https://www.actu-environnement.com/rss/flux.xml",
+    "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 16,
-  "articlesTotal": 31,
-  "photosArticles": 31,
-  "illustrationsIA": 29,
+  "nouveauxArticles": 12,
+  "articlesTotal": 35,
+  "photosArticles": 34,
+  "illustrationsIA": 33,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Oubliez les boules de Noël ! Cet accessoire méconnu les remplace et fait sensation auprès ",
-    "[france] SpaceX rattrape le deuxième étage de sa fusée Starship, une double récupération historique",
-    "[regions] Air Canada : nouvelle liaison saisonnière ouverte entre Québec et Pointe-à-Pitre - guadelo",
-    "[europe] Belgique: deux détenus dont un Français s'évadent de prison en sciant les barreaux de leur",
-    "[sport] Relevé des décisions CACCP : décembre 2026",
-    "[sport] Coupe de France : le rêve continue pour nos clubs ! - Ligue Bourgogne Franche-Comté",
-    "[innovation] Une nouvelle &#xE9;tude met en doute l'existence de \"l'&#xE9;toile du berger\", &#xE9;voqu&",
-    "[innovation] L&#x2019;IA sur la piste d&#x2019;une plan&#xE8;te (naine)",
-    "[ecologie] &quot;1 à 5 euros pour les petites choses, 12 euros les jeux de société&quot; : les cadeau",
-    "[sante] Meilleure mutuelle santé 2026 : top 10 et prix moyens - Meilleurtaux",
+    "[france] 🔴 Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans",
+    "[regions] Outre-mer : des aides massives à la &quot;faible efficacité&quot;, juge la Cour des compte",
+    "[regions] Saint-Julien. Qui est Jean-Michel Lavenant, le régisseur de la résidence senior ? - Ouest-",
+    "[europe] La Moldavie accueille de plus en plus de Transnistriens qui fuient la crise économique",
+    "[sport] Yonex internationaux de france de badminton - Le Parisien",
+    "[innovation] OVHcloud lance un programme de recherche avec Inria et quatre start-up européennes - Le Jo",
+    "[innovation] Le fonds Nominoë pour l’innovation en santé a financé vingt actions pour les patients et l",
+    "[ecologie] Quand Miss France pointe le RN, les médias regardent le doigt",
+    "[sante] Déserts médicaux : comment cette commune bretonne de 1 300 habitants parvient à attirer de",
     "[sante] Baromètre 2026 : les habitants de Seine-et-Marne et leur santé - mesinfos",
-    "[solidarite] Camp des Milles et Auschwitz-Birkenau : un parcours mémoriel pour les filleuls Télémaque",
-    "[culture] Des auteurs en croisade : beau succès pour le 9ème Salon du Livre d’Argelès-Gazost - lourd",
-    "[insolite] Côte d’Ivoire : Les images du concert du rappeur Tiakola, stoppé après des évanouissements",
-    "[insolite] Les restaurants insolites à Paris, nos adresses originales et immersives - Sortir à Paris"
-  ]
+    "[solidarite] Le sauvetage de Khalis Merah au cœur de la colère nancéienne - Lyon Foot",
+    "[culture] Les films au cinéma cette semaine : faut-il voir (ou pas) Avengers - Doomsday, Dune ou La ",
+    "[culture] Coquilles Saint-Jacques, poissons, crustac&#xE9;s&#x2026; &#xC0; Boulogne-sur-Mer, la cri&",
+    "[insolite] Brésil : São Paulo bat son record annuel de chaleur avec 35,5°C - maville.com"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "Bourgogne-Franche-Comté : une forêt comestible pour redonner vie à une ferme de ",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "cinéma : Steven Spielberg salue Clint Eastwood, légende du 7e art",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "Handball : un joueur congolais prend sa retraite en ayant vécu pleinement sa car",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }

@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1797316634664,
-    "url": "https://www.franceinfo.fr/environnement/crise-climatique/les-50-sites-industriels-francais-les-plus-emetteurs-ont-diminue-leurs-emissions-de-34-depuis-2019-selon-un-rapport_8329362.html",
-    "texte": "france : les 50 sites industriels les plus émetteurs réduisent leurs émissions de 34 % depuis 2019 Un rapport révèle une baisse significative des émissions de CO2 pour les sites industriels français les plus polluants. Une avancée majeure pour la transition écologique."
-  },
-  {
-    "ts": 1797316634664,
-    "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/entretien-j-aime-photographier-des-gens-de-dos-que-l-on-puisse-imaginer-comme-en-chanson-je-laisse-une-zone-a-colorier-vincent-delerm-raconte-ses-cliches-en-mode-mineur-dans-like_8321550.html",
-    "texte": "france : vincent delerm raconte ses clichés en mode mineur dans un nouvel album Le chanteur Vincent Delerm sort un nouvel album où il explore des thèmes intimes et poétiques. Une œuvre qui séduit par sa sensibilité."
-  },
-  {
-    "ts": 1797316634664,
-    "url": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261214-ligue-1-malgr%C3%A9-les-contraintes-l-om-est-au-rendez-vous",
-    "texte": "Football : l’OM maintient son niveau en Ligue 1 Le club marseillais prouve sa capacité à performer malgré les défis logistiques. Une démonstration de résilience qui rassure ses supporters."
-  },
-  {
     "ts": 1797403097992,
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0l5ZUlja3YtV3pETnZ3RFYxVmwyNldUbXBVaG9Yal81Vmw0TGhqaUdfTG9ON0VoRGdjSkdEM2gtUFBpYmFJLUhreUpRNUx6Vms2VUJpSG1UeGExMm54cDR6OGZJYkFhNzRQNmZUdTRYank4RmdPR09tSWRBOU44eU44UWVLUDg0eUlMREhoVG1tNVdMOHJyVXVB?oc=5",
     "texte": "cyclisme : Yann Schrub sacré champion d'Europe de cross Le Français a remporté le titre européen en cross-country, confirmant sa domination sur la scène internationale. Une victoire qui s'ajoute à son palmarès déjà impressionnant."
@@ -118,5 +103,20 @@
     "ts": 1797921349790,
     "url": "https://rmcsport.bfmtv.com/basket/nba/nba-gobert-envoie-une-lettre-et-de-l-argent-aux-450-employes-des-wolves-pour-noel_AV-202612210415.html",
     "texte": "Basketball : Rudy Gobert soutient les employés des Wolves pour Noël Rudy Gobert a marqué les esprits en offrant une attention particulière aux employés des Wolves. Son geste illustre l’esprit d’équipe au-delà du terrain."
+  },
+  {
+    "ts": 1798007769209,
+    "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/ils-rachetent-depuis-les-etats-unis-une-vieille-ferme-dans-l-yonne-et-projettent-d-y-faire-pousser-une-foret-comestible-3467507.html",
+    "texte": "Bourgogne-Franche-Comté : une forêt comestible pour redonner vie à une ferme de l’Yonne Une famille américaine a racheté une vieille ferme dans l’Yonne pour y planter une forêt comestible, un projet écologique ambitieux. Les habitants du département suivent avec intérêt cette initiative qui allie agriculture et biodiversité."
+  },
+  {
+    "ts": 1798007769209,
+    "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/il-a-signe-certains-des-meilleurs-films-de-ces-55-dernieres-annees-salue-steven-spielberg-apres-la-mort-de-clint-eastwood_8340944.html",
+    "texte": "cinéma : Steven Spielberg salue Clint Eastwood, légende du 7e art Steven Spielberg a rendu hommage à Clint Eastwood, saluant son héritage cinématographique après sa disparition. Une reconnaissance unanime pour l’acteur et réalisateur."
+  },
+  {
+    "ts": 1798007769209,
+    "url": "https://www.rfi.fr/fr/sports/20261222-handballeur-star-de-la-rdc-gauthier-mvumbi-prend-sa-retraite-l-important-c-est-que-j-ai-%C3%A9t%C3%A9-moi-m%C3%AAme",
+    "texte": "Handball : un joueur congolais prend sa retraite en ayant vécu pleinement sa carrière Gauthier Mvumbi met un terme à sa carrière de handballeur. Le joueur congolais quitte les terrains avec le sentiment d'avoir été fidèle à lui-même."
   }
 ]
