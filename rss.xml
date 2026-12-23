@@ -6,16 +6,61 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:56:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:36:55 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Des salariés d’une laiterie découvrent le quotidien des éleveurs en immersion</title>
-      <description><![CDATA[Une équipe de salariés d’une laiterie de Saône-et-Loire a passé une journée dans un élevage bovin pour mieux comprendre les réalités du terrain. Une initiative qui renforce les liens entre producteurs et transformateurs.]]></description>
-      <link>https://www.lafranceagricole.fr/vache-laitiere/article/907825/les-salaries-d-une-laiterie-en-immersion-dans-un-elevage</link>
-      <guid isPermaLink="true">https://www.lafranceagricole.fr/vache-laitiere/article/907825/les-salaries-d-une-laiterie-en-immersion-dans-un-elevage</guid>
+      <title>Normandie : les villages de l’Orne rivalisent d’imagination pour des illuminations de Noël féeriques</title>
+      <description><![CDATA[Dans le département de l’Orne, les communes se surpassent pour émerveiller petits et grands. Plusieurs villages ont transformé leurs rues en véritables spectacles lumineux.]]></description>
+      <link>https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/dans-l-orne-les-villages-rivalisent-d-imagination-pour-les-illuminations-de-noel_8341643.html#xtor=RSS-3-%5Bfrance%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/dans-l-orne-les-villages-rivalisent-d-imagination-pour-les-illuminations-de-noel_8341643.html#xtor=RSS-3-%5Bfrance%5D</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/dans-l-orne-les-villages-rivalisent-d-imagination-pour-les-illuminations-de-noel_8341643.html#xtor=RSS-3-%5Bfrance%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Énergie : Reykjavík garde 70 000 m² de trottoirs sans glace grâce à une eau recyclée</title>
+      <description><![CDATA[La capitale islandaise utilise une eau déjà utilisée pour chauffer les trottoirs et éviter la formation de verglas. Une solution durable et économique.]]></description>
+      <link>https://sciencepost.fr/reykjavik-garde-70-000-m%c2%b2-de-trottoirs-et-de-rues-sans-glace-avec-une-eau-qui-a-deja-servi/</link>
+      <guid isPermaLink="true">https://sciencepost.fr/reykjavik-garde-70-000-m%c2%b2-de-trottoirs-et-de-rues-sans-glace-avec-une-eau-qui-a-deja-servi/</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <source url="https://sciencepost.fr/reykjavik-garde-70-000-m%c2%b2-de-trottoirs-et-de-rues-sans-glace-avec-une-eau-qui-a-deja-servi/">Un bien fou (Science Post)</source>
+    </item>
+    <item>
+      <title>Énergie : deux réacteurs nucléaires EPR2 confirmés à la centrale du Blayais en Gironde</title>
+      <description><![CDATA[Un chantier colossal de 12 000 emplois est lancé pour construire deux nouveaux réacteurs. Une étape majeure pour la transition énergétique française.]]></description>
+      <link>https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/un-chantier-colossal-et-12-000-emplois-ce-que-l-on-sait-sur-l-arrivee-confirmee-de-deux-reacteurs-nucleaires-epr2-a-la-centrale-du-blayais-en-gironde-3470462.html</link>
+      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/un-chantier-colossal-et-12-000-emplois-ce-que-l-on-sait-sur-l-arrivee-confirmee-de-deux-reacteurs-nucleaires-epr2-a-la-centrale-du-blayais-en-gironde-3470462.html</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/un-chantier-colossal-et-12-000-emplois-ce-que-l-on-sait-sur-l-arrivee-confirmee-de-deux-reacteurs-nucleaires-epr2-a-la-centrale-du-blayais-en-gironde-3470462.html">Un bien fou (France 3 Régions)</source>
+    </item>
+    <item>
+      <title>Patrimoine : 300 000 euros de travaux pour restaurer le plafond de l’église Saint-Benoît à Marmande</title>
+      <description><![CDATA[Une commune du Lot-et-Garonne investit pour préserver son patrimoine. Les travaux devraient durer plusieurs mois.]]></description>
+      <link>https://france3-regions.franceinfo.fr/nouvelle-aquitaine/lot-et-garonne/marmande/c-est-un-des-petits-bijoux-de-marmande-300-000-euros-de-travaux-pour-restaurer-le-plafond-de-l-eglise-saint-benoit-3470690.html</link>
+      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/nouvelle-aquitaine/lot-et-garonne/marmande/c-est-un-des-petits-bijoux-de-marmande-300-000-euros-de-travaux-pour-restaurer-le-plafond-de-l-eglise-saint-benoit-3470690.html</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://france3-regions.franceinfo.fr/nouvelle-aquitaine/lot-et-garonne/marmande/c-est-un-des-petits-bijoux-de-marmande-300-000-euros-de-travaux-pour-restaurer-le-plafond-de-l-eglise-saint-benoit-3470690.html">Un bien fou (France 3 Régions)</source>
+    </item>
+    <item>
+      <title>Football : l'équipe de France victorieuse en finale de l'Euro</title>
+      <description><![CDATA[L'équipe de France célèbre sa victoire en finale de l'Euro. Les joueurs reviennent sur les coulisses de ce succès.]]></description>
+      <link>https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZS1uekMxX1Q5MldyOGVfZzQ5X3lvOVptN0hKU2hQZkE2ekl6R29DRzRlTmVkeTJuUEZ1RVhEaklNOWhxQ3ktMklpT1NsM2RrdHRvT0FodVNCd1Rya21KS2pidUVfZFpVaHFYc2pxWVp4d3c0NlVaRU5rVXFnV1dsUVNfbDBoUEViUHYyLWNZbHJwTE1PYk9OcVhxU3p2R1BXSUMtMElyX1E3ZUZXT3pYUzJ0UWRHLUxLcnVWRHU5bWxmVzgzRG1oV1kxSk8xRWVIcWFsTGxBYmlHUVk3TUkzZDNzRTNUd282d1E?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZS1uekMxX1Q5MldyOGVfZzQ5X3lvOVptN0hKU2hQZkE2ekl6R29DRzRlTmVkeTJuUEZ1RVhEaklNOWhxQ3ktMklpT1NsM2RrdHRvT0FodVNCd1Rya21KS2pidUVfZFpVaHFYc2pxWVp4d3c0NlVaRU5rVXFnV1dsUVNfbDBoUEViUHYyLWNZbHJwTE1PYk9OcVhxU3p2R1BXSUMtMElyX1E3ZUZXT3pYUzJ0UWRHLUxLcnVWRHU5bWxmVzgzRG1oV1kxSk8xRWVIcWFsTGxBYmlHUVk3TUkzZDNzRTNUd282d1E?oc=5</guid>
       <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
       <category>Sport</category>
-      <source url="https://www.lafranceagricole.fr/vache-laitiere/article/907825/les-salaries-d-une-laiterie-en-immersion-dans-un-elevage">Un bien fou (La France Agricole)</source>
+      <source url="https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZS1uekMxX1Q5MldyOGVfZzQ5X3lvOVptN0hKU2hQZkE2ekl6R29DRzRlTmVkeTJuUEZ1RVhEaklNOWhxQ3ktMklpT1NsM2RrdHRvT0FodVNCd1Rya21KS2pidUVfZFpVaHFYc2pxWVp4d3c0NlVaRU5rVXFnV1dsUVNfbDBoUEViUHYyLWNZbHJwTE1PYk9OcVhxU3p2R1BXSUMtMElyX1E3ZUZXT3pYUzJ0UWRHLUxLcnVWRHU5bWxmVzgzRG1oV1kxSk8xRWVIcWFsTGxBYmlHUVk3TUkzZDNzRTNUd282d1E?oc=5">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>En Europe, des ateliers pour libérer la parole masculine</title>
+      <description><![CDATA[Des groupes de parole se multiplient pour aider les hommes à exprimer leurs émotions. Une initiative qui gagne du terrain entre Berlin et Amsterdam.]]></description>
+      <link>https://www.courrierinternational.com/article/societe-de-berlin-a-amsterdam-des-seances-de-larmes-contre-la-masculinite-toxique_244786_1</link>
+      <guid isPermaLink="true">https://www.courrierinternational.com/article/societe-de-berlin-a-amsterdam-des-seances-de-larmes-contre-la-masculinite-toxique_244786_1</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Europe</category>
+      <source url="https://www.courrierinternational.com/article/societe-de-berlin-a-amsterdam-des-seances-de-larmes-contre-la-masculinite-toxique_244786_1">Un bien fou (Presse francaise)</source>
     </item>
     <item>
       <title>Occitanie : des huîtres produites en mer pour garnir les tables de Noël</title>
@@ -72,24 +117,6 @@
       <source url="https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGljdlIzMFJVeHVsRmFmZHhOMU5zMWltcVVTZWt1bDJ0dDAtVjNZeTgxV1RaOElrRDhhNHJETTI3SXgwZXNmYlNUQkk3dTdCRnByMEJLdjVVU3A5T091SVFyUENCSVJ5Z2hkcFJVUDZKeGhqQkN6RmVkbm13RFoxQUxuM1VxSm1aVDQ3aEpPY2VoSHJXNUVOWlk5OXI3TEp4RVV6enA0ZmwxWlpER2ZxakFuMFY?oc=5">Un bien fou (lourdes-actu)</source>
     </item>
     <item>
-      <title>Football : Idrissa Dia signe son premier contrat professionnel à 17 ans</title>
-      <description><![CDATA[Le jeune attaquant du SM Caen officialise son passage dans le monde professionnel. Une étape importante pour sa carrière naissante.]]></description>
-      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGJjWmJHdGZSUUl3eWl0WHNTOFp2Yi1YRkhIU1JnTS13NnJ2ODNLNzgyanFUS0xRcVhnVEFSWG9ELWxFbHFLUnhwZnNlM1ZGb0hUZjVhU0NWLXdoRnUwaHVqVXRRclZOWFJfaGhuUkRObjhmbUtGRHJoT2lpQUZVQnh4MG9uSENpNTVzYnVGQjE2SVpqWUJYb1JUR3RJaGtTd3hvUGk0Tlgtb3pzNUxYLTBlS21xT1RCSnc3eWVPOEc?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGJjWmJHdGZSUUl3eWl0WHNTOFp2Yi1YRkhIU1JnTS13NnJ2ODNLNzgyanFUS0xRcVhnVEFSWG9ELWxFbHFLUnhwZnNlM1ZGb0hUZjVhU0NWLXdoRnUwaHVqVXRRclZOWFJfaGhuUkRObjhmbUtGRHJoT2lpQUZVQnh4MG9uSENpNTVzYnVGQjE2SVpqWUJYb1JUR3RJaGtTd3hvUGk0Tlgtb3pzNUxYLTBlS21xT1RCSnc3eWVPOEc?oc=5</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGJjWmJHdGZSUUl3eWl0WHNTOFp2Yi1YRkhIU1JnTS13NnJ2ODNLNzgyanFUS0xRcVhnVEFSWG9ELWxFbHFLUnhwZnNlM1ZGb0hUZjVhU0NWLXdoRnUwaHVqVXRRclZOWFJfaGhuUkRObjhmbUtGRHJoT2lpQUZVQnh4MG9uSENpNTVzYnVGQjE2SVpqWUJYb1JUR3RJaGtTd3hvUGk0Tlgtb3pzNUxYLTBlS21xT1RCSnc3eWVPOEc?oc=5">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Rugby : Ben White et Baptiste Serin de retour pour Toulon</title>
-      <description><![CDATA[Le retour de deux joueurs clés renforce l’effectif du RCT avant un déplacement important. Une bonne nouvelle pour l’équipe en vue du match.]]></description>
-      <link>https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjdFUmpSUWxOeUE2ZTVXTDhhZ1gtWEZpeDlYcHJWQU5uTzh6QjM5NmxMVFc1UUpCY3RlODFxUEFaQ09xRU9JZ0pIY3A1VWFFVkg2aHFJZ0llSVpib1dXNFJkRUVkdUI2WWlyUFNCSEdpMmhSQjg4RjRFVmFMYnFyaE5vNjZwbmxnZmtlZDlGbEdGb3RSdUdLTGNiRmxUdmI2MjNlUGxmNDF1aFp6R1JHSU1OX0daenZYeTRPWjZWUEhNQ3FZUGUtTXVGVVJHUHZGc3NnQWZqZ0JrSUdGM2hPUDJ1dw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjdFUmpSUWxOeUE2ZTVXTDhhZ1gtWEZpeDlYcHJWQU5uTzh6QjM5NmxMVFc1UUpCY3RlODFxUEFaQ09xRU9JZ0pIY3A1VWFFVkg2aHFJZ0llSVpib1dXNFJkRUVkdUI2WWlyUFNCSEdpMmhSQjg4RjRFVmFMYnFyaE5vNjZwbmxnZmtlZDlGbEdGb3RSdUdLTGNiRmxUdmI2MjNlUGxmNDF1aFp6R1JHSU1OX0daenZYeTRPWjZWUEhNQ3FZUGUtTXVGVVJHUHZGc3NnQWZqZ0JrSUdGM2hPUDJ1dw?oc=5</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjdFUmpSUWxOeUE2ZTVXTDhhZ1gtWEZpeDlYcHJWQU5uTzh6QjM5NmxMVFc1UUpCY3RlODFxUEFaQ09xRU9JZ0pIY3A1VWFFVkg2aHFJZ0llSVpib1dXNFJkRUVkdUI2WWlyUFNCSEdpMmhSQjg4RjRFVmFMYnFyaE5vNjZwbmxnZmtlZDlGbEdGb3RSdUdLTGNiRmxUdmI2MjNlUGxmNDF1aFp6R1JHSU1OX0daenZYeTRPWjZWUEhNQ3FZUGUtTXVGVVJHUHZGc3NnQWZqZ0JrSUdGM2hPUDJ1dw?oc=5">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
       <title>Noël écolo : des cadeaux uniques et solidaires en seconde main</title>
       <description><![CDATA[Une boutique solidaire prouve qu'il est possible d'offrir des présents originaux tout en réduisant son impact environnemental. Chaque objet y est unique, porteur d'histoire et de sens.]]></description>
       <link>https://france3-regions.franceinfo.fr/nouvelle-aquitaine/correze/brive/chaque-objet-chez-nous-est-unique-des-cadeaux-de-noel-de-seconde-main-c-est-possible-dans-cette-boutique-solidaire-3469754.html</link>
@@ -126,15 +153,6 @@
       <source url="https://www.france24.com/fr/europe/20261222-g%C3%A9n%C3%A9ration-sans-tabac-royaume-uni-vers-tournant-europe">Un bien fou (france24.com)</source>
     </item>
     <item>
-      <title>Handball : les Bleues sacrées championnes d’Europe après une victoire époustouflante</title>
-      <description><![CDATA[L’équipe de France féminine de handball a remporté le Championnat d’Europe en battant l’Allemagne en finale. Une performance historique pour le sport français.]]></description>
-      <link>https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWDBQeV9xeGJfUGhYajJDcFFYZ0xGbFZTZlgtcVZ2UXN4Vy1ib3pUMnB0bWVQVmJ1RVFXV0FqdFo3bnU2MWxpbjQ3ZGpPb0EtMHNkR1plX0o0M04tMkEwZDBpUDBCbTBtMU9GcldSWV94Q1FhcWlPTDJ3QjN3OTlORkp5OWt6QzM0NGFoY2QtMnJuSUdvazdZZWJpTWZmblBsMG5UUk5nZXFUSjNXU0VzdjhJNUVtSkZUWUYyM0xIRmo2eVVCQl93YUZpcS1uNnR2enNXSVNSWGhqOWhGYkxheFd4NU1Rb1NKU3RtQl9JVmE?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWDBQeV9xeGJfUGhYajJDcFFYZ0xGbFZTZlgtcVZ2UXN4Vy1ib3pUMnB0bWVQVmJ1RVFXV0FqdFo3bnU2MWxpbjQ3ZGpPb0EtMHNkR1plX0o0M04tMkEwZDBpUDBCbTBtMU9GcldSWV94Q1FhcWlPTDJ3QjN3OTlORkp5OWt6QzM0NGFoY2QtMnJuSUdvazdZZWJpTWZmblBsMG5UUk5nZXFUSjNXU0VzdjhJNUVtSkZUWUYyM0xIRmo2eVVCQl93YUZpcS1uNnR2enNXSVNSWGhqOWhGYkxheFd4NU1Rb1NKU3RtQl9JVmE?oc=5</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWDBQeV9xeGJfUGhYajJDcFFYZ0xGbFZTZlgtcVZ2UXN4Vy1ib3pUMnB0bWVQVmJ1RVFXV0FqdFo3bnU2MWxpbjQ3ZGpPb0EtMHNkR1plX0o0M04tMkEwZDBpUDBCbTBtMU9GcldSWV94Q1FhcWlPTDJ3QjN3OTlORkp5OWt6QzM0NGFoY2QtMnJuSUdvazdZZWJpTWZmblBsMG5UUk5nZXFUSjNXU0VzdjhJNUVtSkZUWUYyM0xIRmo2eVVCQl93YUZpcS1uNnR2enNXSVNSWGhqOWhGYkxheFd4NU1Rb1NKU3RtQl9JVmE?oc=5">Un bien fou (RTL)</source>
-    </item>
-    <item>
       <title>Médicament : des chercheurs apprennent au tabac à fabriquer un traitement contre le cancer</title>
       <description><![CDATA[Des scientifiques ont réussi à modifier génétiquement du tabac pour qu’il produise un médicament de chimiothérapie. Une avancée majeure pour la recherche médicale.]]></description>
       <link>https://sciencepost.fr/des-chercheurs-ont-appris-au-tabac-a-fabriquer-un-medicament-de-chimiotherapie-tres-utilise/</link>
@@ -169,15 +187,6 @@
       <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
       <category>Culture</category>
       <source url="https://www.franceinfo.fr/culture/cinema/clint-eastwood/il-a-signe-certains-des-meilleurs-films-de-ces-55-dernieres-annees-salue-steven-spielberg-apres-la-mort-de-clint-eastwood_8340944.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (franceinfo.fr)</source>
-    </item>
-    <item>
-      <title>Basketball : une nouvelle franchise s'installera à Las Vegas</title>
-      <description><![CDATA[La NBA annonce l'arrivée d'une nouvelle équipe dans la ville de Las Vegas. Une expansion qui promet de dynamiser le basket nord-américain.]]></description>
-      <link>https://rmcsport.bfmtv.com/basket/nba/nba-il-y-aura-une-nouvelle-franchise-a-las-vegas_AV-202612230046.html</link>
-      <guid isPermaLink="true">https://rmcsport.bfmtv.com/basket/nba/nba-il-y-aura-une-nouvelle-franchise-a-las-vegas_AV-202612230046.html</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://rmcsport.bfmtv.com/basket/nba/nba-il-y-aura-une-nouvelle-franchise-a-las-vegas_AV-202612230046.html">Un bien fou (Presse francaise)</source>
     </item>
     <item>
       <title>Un Noël solidaire pour réchauffer les cœurs à l’épicerie sociale</title>
@@ -261,22 +270,13 @@
       <source url="https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaHR3M2VPOFJ6dmFJaE41VEE4YnVWYi1fdVZHbzc1QzVrMW9DYUprSUthTy1qam9VY2dseEdwVkE3dGhXX1dJODRtY0JxWUlKRzF2X1VGb2I3UWItZHh6V0tXLWprSTJHUWlGT0dWZ3EyTGtISk11SHVGTWpoWTFYQnl3WEJ3dC04Q0ZzeU0xdkN1SUduUTlMNFM1RGNzd2pDZVZ6Ykc5eUpXRUdndFJiRHRha3B6OXljeU45NDRzTHFSRWpiVnVEZXdJeW5pRmhTNEpFelk0NTk?oc=5">Un bien fou (La Montagne)</source>
     </item>
     <item>
-      <title>Handball : un joueur congolais prend sa retraite en ayant vécu pleinement sa carrière</title>
-      <description><![CDATA[Gauthier Mvumbi met un terme à sa carrière de handballeur. Le joueur congolais quitte les terrains avec le sentiment d'avoir été fidèle à lui-même.]]></description>
-      <link>https://www.rfi.fr/fr/sports/20261222-handballeur-star-de-la-rdc-gauthier-mvumbi-prend-sa-retraite-l-important-c-est-que-j-ai-%C3%A9t%C3%A9-moi-m%C3%AAme</link>
-      <guid isPermaLink="true">https://www.rfi.fr/fr/sports/20261222-handballeur-star-de-la-rdc-gauthier-mvumbi-prend-sa-retraite-l-important-c-est-que-j-ai-%C3%A9t%C3%A9-moi-m%C3%AAme</guid>
+      <title>Le laptop twee : quand la musique des années 2000 inspire une nouvelle vague créative</title>
+      <description><![CDATA[Entre nostalgie et innovation, un courant musical émerge en Europe. Il puise son inspiration dans l'esthétique des débuts du numérique.]]></description>
+      <link>https://www.courrierinternational.com/article/musique-le-laptop-twee-un-nouveau-genre-entre-nostalgie-des-annees-2000-et-fatigue-numerique_297280</link>
+      <guid isPermaLink="true">https://www.courrierinternational.com/article/musique-le-laptop-twee-un-nouveau-genre-entre-nostalgie-des-annees-2000-et-fatigue-numerique_297280</guid>
       <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://www.rfi.fr/fr/sports/20261222-handballeur-star-de-la-rdc-gauthier-mvumbi-prend-sa-retraite-l-important-c-est-que-j-ai-%C3%A9t%C3%A9-moi-m%C3%AAme">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
-      <title>Tennis : la Coupe Davis à Caen suscite l'enthousiasme</title>
-      <description><![CDATA[L'équipe de France de tennis se déplace à Caen pour la Coupe Davis. L'événement promet de captiver les spectateurs.]]></description>
-      <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzVZU2lhOHM5dDgxQzZBRkhNV1Y4dHZaVDNrcVctY2pTN25aNGVyaFNOWHRSclQycnByV210bjgzUkhiTXN2cXZSUzZoRHlSZWV0QWM2SzFVV3E3d0FRT0hFT3BiZVVNbEthVS14R0d0Q0Q4bmUtMDB1Szk5UEU5aVVCU1d4aXdnSzZJRDFkSTFXMF9tSlVFa1ZaU0phSFlQeGtVUkRyZmJzUnRlQXJCRVcxR0RhaVlNU3laVDR5dGtyNnVEVTVhbEZyckdjejRVRDVwUmlqTDI?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzVZU2lhOHM5dDgxQzZBRkhNV1Y4dHZaVDNrcVctY2pTN25aNGVyaFNOWHRSclQycnByV210bjgzUkhiTXN2cXZSUzZoRHlSZWV0QWM2SzFVV3E3d0FRT0hFT3BiZVVNbEthVS14R0d0Q0Q4bmUtMDB1Szk5UEU5aVVCU1d4aXdnSzZJRDFkSTFXMF9tSlVFa1ZaU0phSFlQeGtVUkRyZmJzUnRlQXJCRVcxR0RhaVlNU3laVDR5dGtyNnVEVTVhbEZyckdjejRVRDVwUmlqTDI?oc=5</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZzVZU2lhOHM5dDgxQzZBRkhNV1Y4dHZaVDNrcVctY2pTN25aNGVyaFNOWHRSclQycnByV210bjgzUkhiTXN2cXZSUzZoRHlSZWV0QWM2SzFVV3E3d0FRT0hFT3BiZVVNbEthVS14R0d0Q0Q4bmUtMDB1Szk5UEU5aVVCU1d4aXdnSzZJRDFkSTFXMF9tSlVFa1ZaU0phSFlQeGtVUkRyZmJzUnRlQXJCRVcxR0RhaVlNU3laVDR5dGtyNnVEVTVhbEZyckdjejRVRDVwUmlqTDI?oc=5">Un bien fou (Presse francaise)</source>
+      <category>Culture</category>
+      <source url="https://www.courrierinternational.com/article/musique-le-laptop-twee-un-nouveau-genre-entre-nostalgie-des-annees-2000-et-fatigue-numerique_297280">Un bien fou (Presse francaise)</source>
     </item>
   </channel>
 </rss>
