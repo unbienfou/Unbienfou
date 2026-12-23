@@ -13,7 +13,11 @@
         "x": "Des salariés d’une laiterie découvrent le quotidien des éleveurs en immersion\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Des salariés d’une laiterie découvrent le quotidien des éleveurs en immersion\n\nUne équipe de salariés d’une laiterie de Saône-et-Loire a passé une journée dans un élevage bovin pour mieux comprendre les réalités du terrain.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Occitanie : des huîtres produites en mer pour garnir les tables de Noël",
@@ -27,7 +31,11 @@
         "x": "Occitanie : des huîtres produites en mer pour garnir les tables de Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Occitanie : des huîtres produites en mer pour garnir les tables de Noël\n\nÀ Leucate, les producteurs d’huîtres tournent à plein régime pour approvisionner les marchés de fin d’année.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "innovation : la Lettonie revendique l’invention du premier sapin de Noël décoré",
@@ -41,7 +49,11 @@
         "x": "Innovation : la Lettonie revendique l’invention du premier sapin de Noël décoré\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Innovation : la Lettonie revendique l’invention du premier sapin de Noël décoré\n\nSelon des historiens lettons, le premier sapin de Noël décoré de l’Histoire aurait été installé en Lettonie au XVIe siècle.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
