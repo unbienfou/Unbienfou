@@ -1,60 +1,35 @@
 {
-  "date": "2026-12-23T06:36:05.577Z",
-  "edition": "7 h",
+  "date": "2026-12-23T13:56:42.939Z",
+  "edition": "17 h",
   "fluxTotal": 125,
-  "fluxActifs": 118,
+  "fluxActifs": 121,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
+    "https://www.dna.fr/rss",
     "https://www.fftri.com/actualite/feed/",
-    "https://www.directvelo.com/feed",
-    "https://trustmyscience.com/feed/",
-    "https://www.actu-environnement.com/rss/flux.xml",
-    "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 12,
-  "articlesTotal": 35,
-  "photosArticles": 34,
-  "illustrationsIA": 33,
+  "nouveauxArticles": 10,
+  "articlesTotal": 38,
+  "photosArticles": 38,
+  "illustrationsIA": 36,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Oubliez les boules de Noël ! Cet accessoire méconnu les remplace et fait sensation auprès ",
-    "[france] 🔴 Le géant du cinéma américain Clint Eastwood est mort à l'âge de 96 ans",
-    "[regions] Outre-mer : des aides massives à la &quot;faible efficacité&quot;, juge la Cour des compte",
-    "[regions] Saint-Julien. Qui est Jean-Michel Lavenant, le régisseur de la résidence senior ? - Ouest-",
-    "[europe] La Moldavie accueille de plus en plus de Transnistriens qui fuient la crise économique",
-    "[sport] Yonex internationaux de france de badminton - Le Parisien",
-    "[innovation] OVHcloud lance un programme de recherche avec Inria et quatre start-up européennes - Le Jo",
-    "[innovation] Le fonds Nominoë pour l’innovation en santé a financé vingt actions pour les patients et l",
-    "[ecologie] Quand Miss France pointe le RN, les médias regardent le doigt",
-    "[sante] Déserts médicaux : comment cette commune bretonne de 1 300 habitants parvient à attirer de",
-    "[sante] Baromètre 2026 : les habitants de Seine-et-Marne et leur santé - mesinfos",
-    "[solidarite] Le sauvetage de Khalis Merah au cœur de la colère nancéienne - Lyon Foot",
-    "[culture] Les films au cinéma cette semaine : faut-il voir (ou pas) Avengers - Doomsday, Dune ou La ",
-    "[culture] Coquilles Saint-Jacques, poissons, crustac&#xE9;s&#x2026; &#xC0; Boulogne-sur-Mer, la cri&",
-    "[insolite] Brésil : São Paulo bat son record annuel de chaleur avec 35,5°C - maville.com"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Bourgogne-Franche-Comté : une forêt comestible pour redonner vie à une ferme de ",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "cinéma : Steven Spielberg salue Clint Eastwood, légende du 7e art",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Handball : un joueur congolais prend sa retraite en ayant vécu pleinement sa car",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[france] Si vous avez encore ces décos de Noël chez vous, vos invités vous trouvent sûrement ringar",
+    "[regions] Brettnach. « Psychologiquement à bout », le propriétaire de Balou « ne cédera rien » : de ",
+    "[europe] L'Afghanistan dénonce 12 civils tués dans des frappes pakistanaises, Islamabad parle de 19",
+    "[sport] Relevé des décisions CACCP : décembre 2026",
+    "[sport] Un robot peut-il battre le champion du monde de badminton ? - Mac4Ever",
+    "[innovation] En 1968, un sous-marin coule par 1 500 mètres de fond avec le déjeuner de l'équipage : dix",
+    "[ecologie] «Les fêtes sont un exercice mental de patience» : les astuces des lecteurs de Vert pour pa",
+    "[ecologie] L'ouverture d'une consultation publique par l'Anses concernant la d&#xE9;rogation d'un ins",
+    "[sante] Cancer du pancréas : pourquoi ce nouveau traitement tarde-t-il à arriver en France ? Les p",
+    "[solidarite] Qui est Jarrod Agen, nouveau directeur de la communication de la Maison-Blanche nommé par ",
+    "[solidarite] Tour de France : Ils préparent 1.200 repas pour la caravane, mais attendent toujours leur ",
+    "[culture] \"Il a marqu&#xE9; l'histoire du cin&#xE9;ma\"&#xA0;: Clint Eastwood, la mort d'une l&#xE9;g",
+    "[insolite] Insolite. Cette commune de Haute-Savoie est la première commune de France en autoconsommat",
+    "[insolite] Une étoile peut-elle survivre à sa propre explosion en supernova ? Une découverte surprena"
+  ]
 }
