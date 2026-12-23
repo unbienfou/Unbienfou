@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "visuels": [
     {
-      "titre": "Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers",
-      "rubrique": "regions",
+      "titre": "des salariés d’une laiterie découvrent le quotidien des éleveurs en immersion",
+      "rubrique": "sport",
+      "source": "La France Agricole",
+      "imagePath": "static/reseaux/2026-12-23.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-23.jpg",
+      "altText": "Illustration Un bien fou : Des salariés d’une laiterie découvrent le quotidien des éleveurs en immersion",
+      "legendes": {
+        "linkedin": "☀️ Sport — une bonne nouvelle vérifiée.\n\n« Des salariés d’une laiterie découvrent le quotidien des éleveurs en immersion »\n\nUne équipe de salariés d’une laiterie de Saône-et-Loire a passé une journée dans un élevage bovin pour mieux comprendre les réalités du terrain.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Des salariés d’une laiterie découvrent le quotidien des éleveurs en immersion\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Des salariés d’une laiterie découvrent le quotidien des éleveurs en immersion\n\nUne équipe de salariés d’une laiterie de Saône-et-Loire a passé une journée dans un élevage bovin pour mieux comprendre les réalités du terrain.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+      },
+      "publie": false
+    },
+    {
+      "titre": "Occitanie : des huîtres produites en mer pour garnir les tables de Noël",
+      "rubrique": "culture",
       "source": "France 3 Régions",
-      "imagePath": "static/reseaux/2026-12-22.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-22.jpg",
-      "altText": "Illustration Un bien fou : Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers",
+      "imagePath": "static/reseaux/2026-12-23-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-23-2.jpg",
+      "altText": "Illustration Un bien fou : Occitanie : des huîtres produites en mer pour garnir les tables de Noël",
       "legendes": {
-        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers »\n\nDans la Manche, les sapeurs-pompiers ont maîtrisé un incendie nocturne dans une ferme, permettant de sauver l’intégralité du cheptel.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Normandie : 300 vaches sauvées d’un incendie grâce à une intervention éclair des pompiers\n\nDans la Manche, les sapeurs-pompiers ont maîtrisé un incendie nocturne dans une ferme, permettant de sauver l’intégralité du cheptel.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Culture — une bonne nouvelle vérifiée.\n\n« Occitanie : des huîtres produites en mer pour garnir les tables de Noël »\n\nÀ Leucate, les producteurs d’huîtres tournent à plein régime pour approvisionner les marchés de fin d’année.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Occitanie : des huîtres produites en mer pour garnir les tables de Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Occitanie : des huîtres produites en mer pour garnir les tables de Noël\n\nÀ Leucate, les producteurs d’huîtres tournent à plein régime pour approvisionner les marchés de fin d’année.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France",
-      "rubrique": "sante",
-      "source": "Le Figaro Santé",
-      "imagePath": "static/reseaux/2026-12-22-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-22-2.jpg",
-      "altText": "Illustration Un bien fou : Cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France",
+      "titre": "innovation : la Lettonie revendique l’invention du premier sapin de Noël décoré",
+      "rubrique": "innovation",
+      "source": "TF1 Info",
+      "imagePath": "static/reseaux/2026-12-23-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-23-3.jpg",
+      "altText": "Illustration Un bien fou : Innovation : la Lettonie revendique l’invention du premier sapin de Noël décoré",
       "legendes": {
-        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France »\n\nDes centres spécialisés proposent désormais des thérapies personnalisées pour les patientes atteintes de cancer du sein.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Cancer du sein : des traitements sur mesure révolutionnent la prise en charge en France\n\nDes centres spécialisés proposent désormais des thérapies personnalisées pour les patientes atteintes de cancer du sein.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« Innovation : la Lettonie revendique l’invention du premier sapin de Noël décoré »\n\nSelon des historiens lettons, le premier sapin de Noël décoré de l’Histoire aurait été installé en Lettonie au XVIe siècle.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Innovation : la Lettonie revendique l’invention du premier sapin de Noël décoré\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Innovation : la Lettonie revendique l’invention du premier sapin de Noël décoré\n\nSelon des historiens lettons, le premier sapin de Noël décoré de l’Histoire aurait été installé en Lettonie au XVIe siècle.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
-    },
-    {
-      "titre": "don d’organes : un père partage son expérience pour sensibiliser à Noël",
-      "rubrique": "solidarite",
-      "source": "Franceinfo",
-      "imagePath": "static/reseaux/2026-12-22-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-22-3.jpg",
-      "altText": "Illustration Un bien fou : Don d’organes : un père partage son expérience pour sensibiliser à Noël",
-      "legendes": {
-        "linkedin": "☀️ Solidarité — une bonne nouvelle vérifiée.\n\n« Don d’organes : un père partage son expérience pour sensibiliser à Noël »\n\nUn père, dont la fille de 17 ans a pu donner ses organes, encourage les familles à en parler pendant les fêtes.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Don d’organes : un père partage son expérience pour sensibiliser à Noël\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Don d’organes : un père partage son expérience pour sensibiliser à Noël\n\nUn père, dont la fille de 17 ans a pu donner ses organes, encourage les familles à en parler pendant les fêtes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
-      },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
