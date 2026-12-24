@@ -1,60 +1,34 @@
 {
-  "date": "2026-12-24T06:37:02.592Z",
-  "edition": "7 h",
-  "fluxTotal": 128,
-  "fluxActifs": 121,
+  "date": "2026-12-24T14:00:11.111Z",
+  "edition": "17 h",
+  "fluxTotal": 127,
+  "fluxActifs": 124,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
-    "https://www.directvelo.com/feed",
-    "https://trustmyscience.com/feed/",
-    "https://www.actu-environnement.com/rss/flux.xml",
-    "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 12,
-  "articlesTotal": 38,
-  "photosArticles": 38,
-  "illustrationsIA": 34,
+  "nouveauxArticles": 6,
+  "articlesTotal": 33,
+  "photosArticles": 33,
+  "illustrationsIA": 30,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
-    "[france] Oubliez les boules de Noël ! Cet accessoire méconnu les remplace et fait sensation auprès ",
-    "[france] \"Ce n'est pas normal\"&#xA0;: priv&#xE9;s d'eau potable, des habitants de la Ni&#xE8;vre se",
-    "[regions] Cros de retour avec Toulouse avant la venue de Toulon - Eurosport",
-    "[europe] Il y a de bonnes nouvelles pour les voitures en Europe - Motor1.com France",
-    "[europe] iCAUR : une nouvelle marque chinoise débarque en Belgique en 2027 (découverte exclusive) -",
-    "[sport] TOUR DE LA PLANÈTE BAD – Lundi 21 décembre",
+    "[france] Messe de minuit 2026 : A quelle heure et où la suivre à Paris ?",
+    "[france] Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la pr&#xE",
+    "[regions] Avignon. Rue de la République : Acuitis, une nouvelle enseigne à la place de Pimkie - Le D",
+    "[europe] VIDÉO. Résident à Monaco, Sebastian Steudtner sauve la vie d’un collègue surfeur prisonnie",
+    "[sport] Au Japon, la Fédération de keirin, victime d'une cyberattaque, annule ses épreuves",
+    "[sport] Grippe aviaire : plus aucun foyer actif en France mais le niveau de risque reste élevé - S",
     "[innovation] Ces Américains qui se préparent à l’apocalypse numérique",
-    "[ecologie] Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
-    "[ecologie] Notre poster pour répondre aux climatosceptiques avec science et style",
-    "[sante] Une petite fille de quatre ans décède dans un cabinet médical en Corrèze malgré l'interven",
-    "[solidarite] « Nous sommes 150 bénévoles dans la paroisse » : Qui sont ces petites mains qui font vivre",
-    "[solidarite] Sauvetage sportif : les MNSL Sète lancent leur saison avec une belle réussite - Midi Libre",
-    "[culture] &quot;On parle de santé mentale, des conséquences psychiques et sur le corps&quot; : un ro",
-    "[insolite] Aux archives départementales, à la découverte des faits divers insolites qui ont marqué la",
-    "[insolite] Les brunchs insolites de Paris et d'Ile-de-France, nos bonnes adresses originales - Sortir"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Noël : Amiens sur le podium d’un classement des villes où il fait bon vieillir",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "énergie : Reykjavík garde 70 000 m² de trottoirs sans glace grâce à une eau recy",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "En Europe, des ateliers pour libérer la parole masculine",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[innovation] SpaceX a r&#xE9;cup&#xE9;r&#xE9; le deuxi&#xE8;me &#xE9;tage de sa m&#xE9;gafus&#xE9;e Sta",
+    "[ecologie] Énergies renouvelables : la Région Pays de la Loire a un peu de retard sur ses objectifs -",
+    "[sante] Prolonger la durée de vie en bonne santé nécessite plus que simplement inverser le vieilli",
+    "[solidarite] À Noël, mets du cœur dans ta hotte",
+    "[solidarite] « Sauver un monastère des flammes, ça ne s’oublie pas » : ces pompiers racontent leur comb",
+    "[culture] “Jouer Stallone m’a demandé un an et demi de musculation” : Anthony Ippolito, bluffant dan",
+    "[culture] &quot;Ça reste un plat très cher&quot; : le cabri a-t-il toujours la cote pour le repas de",
+    "[insolite] Araignée blanche, eau rouge dans la rade et guitare de Robert Smith : voici les cinq actua"
+  ]
 }
