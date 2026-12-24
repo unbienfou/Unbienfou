@@ -1,35 +1,60 @@
 {
-  "date": "2026-12-23T20:36:55.775Z",
-  "edition": "17 h",
-  "fluxTotal": 129,
-  "fluxActifs": 125,
+  "date": "2026-12-24T06:37:02.592Z",
+  "edition": "7 h",
+  "fluxTotal": 128,
+  "fluxActifs": 121,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://www.dna.fr/rss",
     "https://www.fftri.com/actualite/feed/",
+    "https://www.directvelo.com/feed",
+    "https://trustmyscience.com/feed/",
+    "https://www.actu-environnement.com/rss/flux.xml",
+    "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 6,
-  "articlesTotal": 33,
-  "photosArticles": 33,
-  "illustrationsIA": 31,
+  "nouveauxArticles": 12,
+  "articlesTotal": 38,
+  "photosArticles": 38,
+  "illustrationsIA": 34,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Oubliez les boules de Noël ! Cet accessoire méconnu les remplace et fait sensation auprès ",
-    "[france] Si vous avez encore ces décos de Noël chez vous, vos invités vous trouvent sûrement ringar",
-    "[regions] Bas-Rhin. Disparition de Luka : ce que l’on sait des recherches et de sa dernière nuit au ",
-    "[europe] Union européenne - Mauritanie : Communiqué de presse - Programme « Pour un partenariat glo",
-    "[europe] Kiev frappée par la Russie juste avant la trêve de Noël",
-    "[sport] Cérans-Foulletourte. Un tournoi amical au badminton - Ouest-France",
-    "[innovation] Quatre États américains portent plainte contre les géants de l&#8217;IA pour exiger davant",
-    "[innovation] Avoir l’esprit clair sur les drogues",
-    "[ecologie] Matinée technique : Le solaire thermique dans l'industrie agroalimentaire - Actu-Environne",
-    "[sante] Au Royaume-Uni, l’interdiction de fumer pour les personnes nées après 2008 va entrer en vi",
-    "[solidarite] Islande : « Des méthodes archaïques »… La Fondation Brigitte Bardot furax après la mort de",
-    "[solidarite] Camp des Milles et Auschwitz-Birkenau : un parcours mémoriel pour les filleuls Télémaque",
-    "[culture] Mort de Clint Eastwood : les chaînes bousculent leurs programmes pour lui rendre hommage",
-    "[insolite] « Dune 3 » : Un train du désert transformé en « Shai-Hulud », le ver des sables de la saga",
-    "[insolite] VIDÉO - La découverte passionne les chercheurs : comment une épée vieille de 3 300 ans ret"
-  ]
+    "[france] \"Ce n'est pas normal\"&#xA0;: priv&#xE9;s d'eau potable, des habitants de la Ni&#xE8;vre se",
+    "[regions] Cros de retour avec Toulouse avant la venue de Toulon - Eurosport",
+    "[europe] Il y a de bonnes nouvelles pour les voitures en Europe - Motor1.com France",
+    "[europe] iCAUR : une nouvelle marque chinoise débarque en Belgique en 2027 (découverte exclusive) -",
+    "[sport] TOUR DE LA PLANÈTE BAD – Lundi 21 décembre",
+    "[innovation] Ces Américains qui se préparent à l’apocalypse numérique",
+    "[ecologie] Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
+    "[ecologie] Notre poster pour répondre aux climatosceptiques avec science et style",
+    "[sante] Une petite fille de quatre ans décède dans un cabinet médical en Corrèze malgré l'interven",
+    "[solidarite] « Nous sommes 150 bénévoles dans la paroisse » : Qui sont ces petites mains qui font vivre",
+    "[solidarite] Sauvetage sportif : les MNSL Sète lancent leur saison avec une belle réussite - Midi Libre",
+    "[culture] &quot;On parle de santé mentale, des conséquences psychiques et sur le corps&quot; : un ro",
+    "[insolite] Aux archives départementales, à la découverte des faits divers insolites qui ont marqué la",
+    "[insolite] Les brunchs insolites de Paris et d'Ile-de-France, nos bonnes adresses originales - Sortir"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "Noël : Amiens sur le podium d’un classement des villes où il fait bon vieillir",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "énergie : Reykjavík garde 70 000 m² de trottoirs sans glace grâce à une eau recy",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "En Europe, des ateliers pour libérer la parole masculine",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }

@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1797403097992,
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0l5ZUlja3YtV3pETnZ3RFYxVmwyNldUbXBVaG9Yal81Vmw0TGhqaUdfTG9ON0VoRGdjSkdEM2gtUFBpYmFJLUhreUpRNUx6Vms2VUJpSG1UeGExMm54cDR6OGZJYkFhNzRQNmZUdTRYank4RmdPR09tSWRBOU44eU44UWVLUDg0eUlMREhoVG1tNVdMOHJyVXVB?oc=5",
-    "texte": "cyclisme : Yann Schrub sacré champion d'Europe de cross Le Français a remporté le titre européen en cross-country, confirmant sa domination sur la scène internationale. Une victoire qui s'ajoute à son palmarès déjà impressionnant."
-  },
-  {
-    "ts": 1797403097992,
-    "url": "https://www.franceinfo.fr/sciences/espace/le-systeme-europeen-de-navigation-par-satellite-galileo-fete-ses-dix-ans-qu-est-ce-qui-le-distingue-de-ses-concurrents_8330268.html",
-    "texte": "innovation : le système Galileo fête ses dix ans et se distingue des autres systèmes de navigation Le système européen de navigation par satellite, Galileo, célèbre une décennie d'existence. Une réussite technologique qui place l'Europe à la pointe de l'innovation spatiale."
-  },
-  {
-    "ts": 1797403097992,
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOERfSk50Z3I3MnduNXM5LTd3VzBFdmR5dWt2cGFreDFTYU5KQmtTRC1qR3V2UFR4emtnajRueGtDd3ZodGRpTDdIMmhZZVZRVkpJWHRkZTY0QVdJQTBaWGtjN0RmRnk3SGlyMGl2dG1CTVdjTkpOdEhHYWpTdjVXQTg3cllLSFduQ0tUVkNhaGZRSTBhUXNPNnJQZERWU1ppMUJoaDlOekdaRm9fQVA0ODFmaV8telVNdDMzMTNrRWs3N0RpSjRnc0Fya1g1LUs2U21DejFBOFdDSXBhY21FeFk1Ni1aY1dLdkE?oc=5",
-    "texte": "solidarité : une brocante solidaire de l'Eure offre 13 000 euros à cinq associations Une brocante organisée dans l'Eure a permis de récolter 13 000 euros pour soutenir des projets locaux. Une belle preuve de générosité collective."
-  },
-  {
     "ts": 1797489498652,
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ3AwanBYY3hNenlTbnhCX21wQkFvUWt5d21UaE9CRS1abHpBSlNscTVMTWUtaDVsaDd6djNyVHVWdXBMeFp4MlI3RzdfVWJxZ0taTHJ4QU5GNHlVbFZWN3RpYWZUbDFQRXVMMjh0bHR2R3pWbDZ4RGpRWEVZdDM4QTJ2c1JlZzZacnE1dXlkbm1EeVFoMzN1dVZiTElVNVpPTEhYZHk0UjJ0Xy00Q2pCWHFJLWxZWU5keUVLWlZEQXVlQTU0LWlTNDlLUnl4eUJodFFDZTVwbk40LV81LTJCQjJMOFYxY2l2VGhmRGFPWQ?oc=5",
     "texte": "innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup Une école de la Nièvre a remporté 10 000 € pour le développement d'une application aidant les lycéens à choisir leur orientation."
@@ -118,5 +103,20 @@
     "ts": 1798007769209,
     "url": "https://www.rfi.fr/fr/sports/20261222-handballeur-star-de-la-rdc-gauthier-mvumbi-prend-sa-retraite-l-important-c-est-que-j-ai-%C3%A9t%C3%A9-moi-m%C3%AAme",
     "texte": "Handball : un joueur congolais prend sa retraite en ayant vécu pleinement sa carrière Gauthier Mvumbi met un terme à sa carrière de handballeur. Le joueur congolais quitte les terrains avec le sentiment d'avoir été fidèle à lui-même."
+  },
+  {
+    "ts": 1798094226188,
+    "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/amiens/la-convivialite-et-la-vie-sociale-ont-ete-recompensees-amiens-sur-le-podium-d-un-classement-des-villes-ou-il-fait-bon-vieillir-3469703.html",
+    "texte": "Noël : Amiens sur le podium d’un classement des villes où il fait bon vieillir Amiens a été récompensée pour sa convivialité et sa vie sociale. Une reconnaissance qui met en avant la qualité de vie des seniors dans la ville."
+  },
+  {
+    "ts": 1798094226188,
+    "url": "https://sciencepost.fr/reykjavik-garde-70-000-m%c2%b2-de-trottoirs-et-de-rues-sans-glace-avec-une-eau-qui-a-deja-servi/",
+    "texte": "énergie : Reykjavík garde 70 000 m² de trottoirs sans glace grâce à une eau recyclée La capitale islandaise utilise une eau déjà utilisée pour chauffer les trottoirs et éviter la formation de verglas. Une solution durable et économique."
+  },
+  {
+    "ts": 1798094226188,
+    "url": "https://www.courrierinternational.com/article/societe-de-berlin-a-amsterdam-des-seances-de-larmes-contre-la-masculinite-toxique_244786_1",
+    "texte": "En Europe, des ateliers pour libérer la parole masculine Des groupes de parole se multiplient pour aider les hommes à exprimer leurs émotions. Une initiative qui gagne du terrain entre Berlin et Amsterdam."
   }
 ]
