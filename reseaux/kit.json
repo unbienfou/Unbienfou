@@ -13,7 +13,11 @@
         "x": "Grand Est : Strasbourg célèbre un Noël record avec plus de 5 000 commandes à la Halle du Marché Gare\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Grand Est : Strasbourg célèbre un Noël record avec plus de 5 000 commandes à la Halle du Marché Gare\n\nLa Halle du Marché Gare de Strasbourg a enregistré un record de commandes pour les fêtes de fin d’année : plus de 5 000 festins préparés et livrés en quelques jours.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "handball : la France s’impose face à l’Allemagne avec 16 arrêts décisifs",
@@ -27,7 +31,11 @@
         "x": "Handball : la France s’impose face à l’Allemagne avec 16 arrêts décisifs\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Handball : la France s’impose face à l’Allemagne avec 16 arrêts décisifs\n\nL’équipe de France masculine de handball a remporté une victoire serrée contre l’Allemagne (28-18) lors d’un match où le gardien a réalisé 16 arrêts.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "cinéma : six films milliardaires au box-office français en 2026, une première depuis le Covid",
@@ -41,7 +49,11 @@
         "x": "Cinéma : six films milliardaires au box-office français en 2026, une première depuis le Covid\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Cinéma : six films milliardaires au box-office français en 2026, une première depuis le Covid\n\nEn 2026, six films ont dépassé le milliard de dollars de recettes au box-office mondial.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
