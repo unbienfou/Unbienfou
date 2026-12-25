@@ -26,15 +26,16 @@ jobs:
                    fonts-Gelasio-Bold-e0ef3add.ttf.b64 \
                    musique-noel.wav.part00.b64 musique-noel.wav.part01.b64 \
                    musique-noel.wav.part02.b64 musique-noel.wav.part03.b64; do
-            [ -f "$f" ] || { echo "INPUT MANQUANT: $f" >> ERREUR.log; cat ERREUR.log; exit 1; }
+            [ -f "$f" ] || { echo "INPUT MANQUANT: $f" >> ../film-noel/PROGRESSION.log; exit 1; }
           done
-          echo "GARDE INPUTS OK"
+          echo "$(date -u +%T) garde inputs OK" >> ../film-noel/PROGRESSION.log
 
       - name: ffmpeg + pillow
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg
           pip install pillow
+          echo "$(date -u +%T) ffmpeg+pillow OK" >> render/film-noel/PROGRESSION.log
 
       - name: Décodage b64
         run: |
@@ -50,20 +51,21 @@ jobs:
           cat ../inputs/musique-noel.wav.part00.b64 ../inputs/musique-noel.wav.part01.b64 \
               ../inputs/musique-noel.wav.part02.b64 ../inputs/musique-noel.wav.part03.b64 \
               | base64 -d > musique-noel.wav
-          echo "DECODAGE OK"
+          echo "$(date -u +%T) decodage OK" >> PROGRESSION.log
 
       - name: Intégrité md5
         run: |
           cd render/film-noel
           md5sum -c attendus.md5
+          echo "$(date -u +%T) md5 OK" >> PROGRESSION.log
 
       - name: Rendu 720 frames
         run: |
           cd render/film-noel
           python gen_film_noel_action.py 1.0 frames 1
           n=$(ls frames | wc -l)
-          [ "$n" -eq 720 ] || { echo "NB FRAMES=$n (attendu 720)" >> ERREUR.log; cat ERREUR.log; exit 1; }
-          echo "RENDU OK: $n frames"
+          [ "$n" -eq 720 ] || { echo "NB FRAMES=$n (attendu 720)" >> ERREUR.log; exit 1; }
+          echo "$(date -u +%T) rendu OK ($n frames)" >> PROGRESSION.log
 
       - name: Encodage MP4
         run: |
@@ -76,7 +78,7 @@ jobs:
             -c:a aac -b:a 128k \
             -movflags +faststart -t 24.0 out/film-noel-25-12.mp4
           md5sum out/film-noel-25-12.mp4 > out/MP4.md5
-          echo "ENCODAGE OK $(stat -c%s out/film-noel-25-12.mp4) octets"
+          echo "$(date -u +%T) encodage OK $(stat -c%s out/film-noel-25-12.mp4) octets" >> PROGRESSION.log
 
       - name: Commit MP4
         run: |
@@ -85,14 +87,17 @@ jobs:
           git add render/film-noel/out/film-noel-25-12.mp4 render/film-noel/out/MP4.md5
           git commit -m "video: film-noel-25-12.mp4 (motion design Noël, 720 frames @30fps)" || echo "rien à committer"
           git push
+          echo "$(date -u +%T) commit MP4 OK" >> render/film-noel/PROGRESSION.log
 
-      - name: Journal d'échec
-        if: failure()
+      - name: Trace et commit final (toujours)
+        if: always()
         run: |
-          { echo "ECHEC $(date -u +%FT%TZ)"; ls -la render/film-noel 2>/dev/null; } > render/film-noel/ERREUR.log
+          { echo "=== TRACE $(date -u +%FT%TZ) ==="; cat render/film-noel/PROGRESSION.log 2>/dev/null || echo "aucune étape atteinte";
+            echo "--- out:"; ls -la render/film-noel/out 2>/dev/null;
+            echo "--- nb frames: $(ls render/film-noel/frames 2>/dev/null | wc -l)"; } > render/film-noel/TRACE.log
           git config user.name "robot-video"
           git config user.email "robot@unbienfou.fr"
-          git add render/film-noel/ERREUR.log 2>/dev/null || true
-          git commit -m "diag: ERREUR.log rendu film-noel-25-12" 2>/dev/null || true
+          git add render/film-noel/TRACE.log render/film-noel/out/ 2>/dev/null || true
+          git commit -m "diag: TRACE.log rendu film-noel-25-12 (état des étapes)" 2>/dev/null || true
           git push 2>/dev/null || true
-          cat render/film-noel/ERREUR.log
+          cat render/film-noel/TRACE.log
