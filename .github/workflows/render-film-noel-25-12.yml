@@ -5,10 +5,13 @@ on:
       - 'render/inputs/GO.txt'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 35
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -39,7 +42,7 @@ jobs:
           for f in ../inputs/*.b64; do
             n=$(basename "$f" .b64)
             case "$n" in
-              musique-noel.wav.part*) ;;   # assemblées après
+              musique-noel.wav.part*) ;;
               fonts-*) mkdir -p fonts; base64 -d "$f" > "fonts/${n#fonts-}" ;;
               *) base64 -d "$f" > "$n" ;;
             esac
@@ -69,10 +72,11 @@ jobs:
           ffmpeg -y -framerate 30 -i frames/f%04d.jpg -i musique-noel.wav \
             -vf "fade=t=in:st=0:d=0.5,fade=t=out:st=23.3:d=0.7,format=yuv420p" \
             -af "afade=t=out:st=21.5:d=2.5" \
-            -c:v libx264 -crf 31 -preset slow -c:a aac -b:a 128k \
+            -c:v libx264 -crf 29 -preset veryfast -tune film \
+            -c:a aac -b:a 128k \
             -movflags +faststart -t 24.0 out/film-noel-25-12.mp4
           md5sum out/film-noel-25-12.mp4 > out/MP4.md5
-          echo "ENCODAGE OK"
+          echo "ENCODAGE OK $(stat -c%s out/film-noel-25-12.mp4) octets"
 
       - name: Commit MP4
         run: |
@@ -85,11 +89,10 @@ jobs:
       - name: Journal d'échec
         if: failure()
         run: |
-          cd render/film-noel 2>/dev/null || cd .
-          { echo "ECHEC $(date -u +%FT%TZ)"; ls -la; } > ERREUR.log
+          { echo "ECHEC $(date -u +%FT%TZ)"; ls -la render/film-noel 2>/dev/null; } > render/film-noel/ERREUR.log
           git config user.name "robot-video"
           git config user.email "robot@unbienfou.fr"
-          git add ERREUR.log 2>/dev/null || true
+          git add render/film-noel/ERREUR.log 2>/dev/null || true
           git commit -m "diag: ERREUR.log rendu film-noel-25-12" 2>/dev/null || true
           git push 2>/dev/null || true
-          cat ERREUR.log
+          cat render/film-noel/ERREUR.log
