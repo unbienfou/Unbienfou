@@ -172,14 +172,43 @@ def enseigne(img, cx, cy, w, ang=0, label=False):
 
 SOURCES = [Image.open(f'j{i}.jpg').convert('RGB') for i in range(1, 7)]
 
+# --- OPTIM v2 (après timeout run 1) : base par plan pré-calculée UNE fois (LANCZOS),
+# overlays figés dedans ; chaque frame = crop bilinéaire rapide + textes/neige/grain. ---
+BASES = []
+_SCRIM = {0: 135, 1: 135, 3: 130, 5: 150}
+def build_bases():
+    for p in range(6):
+        img = warm(cover(SOURCES[p], W, H, zoom=1.0))
+        if p in _SCRIM:
+            img = scrim(img, _SCRIM[p])
+        elif p == 4:
+            layer = Image.new('RGBA', img.size, (28, 25, 23, 0))
+            dl = ImageDraw.Draw(layer, 'RGBA')
+            dl.rectangle([0, int(H * 0.30), W, int(H * 0.76)], fill=(28, 25, 23, 115))
+            layer = layer.filter(ImageFilter.GaussianBlur(30 * SCALE))
+            img = Image.alpha_composite(img.convert('RGBA'), layer).convert('RGB')
+        BASES.append(img)
+build_bases()
+
+def plan_crop(p, zoom=1.0, dx=0, dy=0):
+    base = BASES[p]
+    z = max(1.0, zoom)
+    if z <= 1.001 and dx == 0 and dy == 0:
+        return base
+    cw, ch = W / z, H / z
+    cx, cy = base.width / 2 + dx, base.height / 2 + dy
+    x0 = min(max(0, cx - cw / 2), base.width - cw)
+    y0 = min(max(0, cy - ch / 2), base.height - ch)
+    return base.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BILINEAR)
+
+
+
 def plan_frame(p, t):
     """p: 0..5, t: temps local en secondes 0..4"""
     k = t / PLAN
-    src = SOURCES[p]
     if p == 0:
-        img = cover(src, W, H, zoom=1.00 + 0.07 * ease(k), dy=-30 * SCALE * k)
-        img = warm(img); img = enseigne(img, 540, 700, 240, ang=-2)
-        img = scrim(img, 135)
+        img = plan_crop(0, 1.00 + 0.07 * ease(k), 0, -26 * SCALE * k)
+        img = enseigne(img, 540, 700, 240, ang=-2)
         d = ImageDraw.Draw(img, 'RGBA')
         fk = F(GEL_B, 36); kt = '25 DÉCEMBRE · MATIN DE NOËL'
         a = int(255 * ease((t - 0.3) / 0.4))
@@ -188,9 +217,8 @@ def plan_frame(p, t):
         words_rise(d, "Le kiosque de Gaspard ouvre ses portes.", F(GEL_I, 42), int(H * 0.66) + int(330 * SCALE), 1.3, t, (255, 240, 220))
         snow(img, t)
     elif p == 1:
-        img = cover(src, W, H, zoom=1.04, dx=(ease(k) - 0.5) * 80 * SCALE)
-        img = warm(img); img = enseigne(img, 540, 240, 300, ang=-2)
-        img = scrim(img, 135)
+        img = plan_crop(1, 1.05, (ease(k) - 0.5) * 38 * SCALE, 0)
+        img = enseigne(img, 540, 240, 300, ang=-2)
         d = ImageDraw.Draw(img, 'RGBA')
         fk = F(GEL_B, 36); kt = 'AU KIOSQUE DE GASPARD'
         a = int(255 * ease((t - 0.3) / 0.4))
@@ -200,8 +228,7 @@ def plan_frame(p, t):
         words_rise(d, "Même un 25 décembre.", F(GEL_I, 42), int(H * 0.66) + int(380 * SCALE), 1.8, t, (255, 240, 220))
         snow(img, t, 34)
     elif p == 2:
-        img = cover(src, W, H, zoom=1.00 + 0.06 * ease(k))
-        img = warm(img); img = scrim(img, 135)
+        img = plan_crop(2, 1.00 + 0.06 * ease(k))
         # cactus entre en courant depuis la gauche (spring + rebond)
         ch = int(460 * SCALE)
         sp = spring(max(0.0, (t - 0.4) / 1.8))
@@ -216,9 +243,8 @@ def plan_frame(p, t):
         words_rise(d, "arrive en courant.", F(GEL_BI, 92), int(H * 0.66) + int(204 * SCALE), 1.4, t, (255, 214, 168), (60, 30, 10))
         snow(img, t)
     elif p == 3:
-        img = cover(src, W, H, zoom=1.00 + 0.09 * ease(k))
-        img = warm(img); img = enseigne(img, 540, 950, 380, ang=-3, label=True)
-        img = scrim(img, 130)
+        img = plan_crop(3, 1.00 + 0.09 * ease(k))
+        img = enseigne(img, 540, 950, 380, ang=-3, label=True)
         d = ImageDraw.Draw(img, 'RGBA')
         fk = F(GEL_B, 36); kt = 'UN CADEAU SUR LE COMPTOIR'
         a = int(255 * ease((t - 0.3) / 0.4))
@@ -229,13 +255,7 @@ def plan_frame(p, t):
         sparkles(img, t, W / 2, H * 0.38, W * 0.30)
         snow(img, t, 30)
     elif p == 4:
-        img = cover(src, W, H, zoom=1.02 + 0.04 * ease(k), dy=20 * SCALE * (1 - k))
-        img = warm(img)
-        layer = Image.new('RGBA', img.size, (28, 25, 23, 0))
-        dl = ImageDraw.Draw(layer, 'RGBA')
-        dl.rectangle([0, int(H * 0.30), W, int(H * 0.76)], fill=(28, 25, 23, 115))
-        layer = layer.filter(ImageFilter.GaussianBlur(30 * SCALE))
-        img = Image.alpha_composite(img.convert('RGBA'), layer).convert('RGB')
+        img = plan_crop(4, 1.02 + 0.04 * ease(k), 0, 18 * SCALE * (1 - k))
         d = ImageDraw.Draw(img, 'RGBA')
         ft = F(GEL_BI, 138)
         txt = 'Joyeux Noël.'
@@ -247,9 +267,8 @@ def plan_frame(p, t):
         words_rise(d, "de la part du média positif", F(GEL_BI, 60), int(H * 0.50) + int(130 * SCALE), 1.0, t, (255, 226, 190))
         snow(img, t, 26)
     else:  # p == 5 end card
-        img = cover(src, W, H, zoom=1.05 - 0.03 * ease(k))
-        img = warm(img); img = enseigne(img, 540, 940, 360, ang=-2)
-        img = scrim(img, 150)
+        img = plan_crop(5, 1.05 - 0.03 * ease(k))
+        img = enseigne(img, 540, 940, 360, ang=-2)
         d = ImageDraw.Draw(img, 'RGBA')
         ls = int(200 * SCALE)
         sp = spring(max(0.0, (t - 0.25) / 0.7))
