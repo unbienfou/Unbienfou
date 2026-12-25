@@ -1,55 +1,33 @@
 {
-  "date": "2026-12-25T06:35:18.772Z",
-  "edition": "7 h",
-  "fluxTotal": 118,
-  "fluxActifs": 116,
+  "date": "2026-12-25T13:55:05.462Z",
+  "edition": "17 h",
+  "fluxTotal": 128,
+  "fluxActifs": 126,
   "fluxMorts": [
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 11,
-  "articlesTotal": 36,
-  "photosArticles": 35,
-  "illustrationsIA": 33,
+  "nouveauxArticles": 17,
+  "articlesTotal": 38,
+  "photosArticles": 31,
+  "illustrationsIA": 31,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Messe de minuit 2026 : A quelle heure et où la suivre à Paris ?",
-    "[france] Directive IED : la Commission abaisse les seuils de déclaration pour l’ammoniac",
-    "[regions] Crise de l&apos;eau en Guadeloupe : une bataille constitutionnelle à la veille du lancemen",
+    "[france] Les chr&#xE9;tiens de plus en plus minoritaires au Proche-Orient",
+    "[regions] La librairie Pages d’encre touchée par un incendie à Amiens, les messages de solidarité af",
     "[europe] Les bourses en direct | Le Bel 20 et l’Europe en réussite pour le premier jour du rallye d",
-    "[europe] L’incroyable collection de lettres d’amour des archives de Coblence",
-    "[sport] Coupe de France : le rêve continue pour nos clubs ! - Ligue Bourgogne Franche-Comté",
-    "[innovation] Ces Américains qui se préparent à l’apocalypse numérique",
-    "[innovation] Avoir l’esprit clair sur les drogues",
-    "[ecologie] «Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à ",
-    "[sante] Certaines techniques de respiration induisent des effets semblables à ceux des psychotrope",
-    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
-    "[solidarite] « Ça pique les jambes, ça serre le cœur, mais le défi est relevé » : 120 personnes au bain",
-    "[culture] « Retrouver la plume avec laquelle j’ai eu tant de plaisir à écrire » : Olivier Norek nous",
-    "[culture] \"Quatre mois, c'est trop court\"&#xA0;: aux Philippines, le No&#xEB;l le plus long du monde",
-    "[insolite] Insolite. Sourd et star des réseaux sociaux, le chat Donut décroche le record du miaulemen"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "cyclisme : Tadej Pogacar et Nils Politt, une amitié qui dépasse la rivalité sur ",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "biologie : des chercheurs découvrent comment déclencher le rajeunissement d’une ",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Solidarité en action : des milliers de messages et cadeaux pour les plus fragile",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[sport] Cristiano Ronaldo pourrait quitter d&#8217;Al-Nassr cet hiver !",
+    "[sport] Saint-Parres-aux-Tertres : une journée 100 % féminine autour du tennis de table avec Isà C",
+    "[innovation] Cette molécule cachée dans l&#8217;ail vieilli pourrait aider les muscles à lutter contre ",
+    "[ecologie] \"No&#xEB;l 2026 est dans la lign&#xE9;e de l'ann&#xE9;e, c'est-&#xE0;-dire qu'on &#xE9;tab",
+    "[ecologie] &quot;Chaque objet chez nous est unique &quot;: des cadeaux de Noël de seconde main, c&#03",
+    "[sante] Cancer du pancr&#xE9;as&#xA0;: l'association Espoir Pancr&#xE9;as \"tr&#xE8;s confiante\" po",
+    "[solidarite] Parcoursup 2027 : comment Télémaque accompagne les jeunes dans leurs choix d&#8217;orienta",
+    "[solidarite] Sylia, alumni Télémaque, participe à Question(s) de Génération avec Claire Thoury",
+    "[culture] Calendrier de l’Avent, jour 24 : on regarde quoi en attendant Noël ?",
+    "[insolite] Que faire à Paris et en Île-de-France ce 25 décembre 2026 : les idées de sorties pour prof",
+    "[insolite] Les Français passent \"seulement\" 11 jours par an en voiture, une bonne nouvelle ? - Auto P"
+  ]
 }
