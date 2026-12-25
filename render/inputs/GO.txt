@@ -1,1 +1,2 @@
-GO rendu film « Joyeux Noël du kiosque » du 25/12/2026 — tentative 5 (GO Tony du 25/12). Workflow v5 : MARQUEUR de démarrage committé immédiatement + trace après chaque étape (rendu, encodage). Objectif : identifier où s'arrêtent les runs silencieux. 720 frames @30fps, veryfast crf 29, musique de Noël maison, enseignes Un bien fou. Branche isolée, main intact.
+GO rendu film-noel-25-12 — tentative 6, 2026-12-25T18:44Z.
+Correctif v6 : checkout en HEAD detache sur evenement push => git push origin HEAD:video-film-noel-25-12 explicite a chaque etape.
