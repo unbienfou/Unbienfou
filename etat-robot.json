@@ -1,33 +1,38 @@
 {
-  "date": "2026-12-25T13:55:05.462Z",
+  "date": "2026-12-25T20:33:43.310Z",
   "edition": "17 h",
-  "fluxTotal": 128,
-  "fluxActifs": 126,
+  "fluxTotal": 129,
+  "fluxActifs": 127,
   "fluxMorts": [
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 17,
-  "articlesTotal": 38,
-  "photosArticles": 31,
-  "illustrationsIA": 31,
-  "gatesNiveau1": [],
+  "nouveauxArticles": 9,
+  "articlesTotal": 37,
+  "photosArticles": 34,
+  "illustrationsIA": 32,
+  "gatesNiveau1": [
+    {
+      "titre": "Tir sportif : Prisca Vicot devient championne du monde",
+      "raisons": "titre sportif sans discipline nommee"
+    }
+  ],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Messe de minuit 2026 : A quelle heure et où la suivre à Paris ?",
-    "[france] Les chr&#xE9;tiens de plus en plus minoritaires au Proche-Orient",
-    "[regions] La librairie Pages d’encre touchée par un incendie à Amiens, les messages de solidarité af",
-    "[europe] Les bourses en direct | Le Bel 20 et l’Europe en réussite pour le premier jour du rallye d",
-    "[sport] Cristiano Ronaldo pourrait quitter d&#8217;Al-Nassr cet hiver !",
-    "[sport] Saint-Parres-aux-Tertres : une journée 100 % féminine autour du tennis de table avec Isà C",
+    "[france] France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+    "[regions] Consommation. Après Noël, revendre ses cadeaux devient une affaire de budget",
+    "[europe] PetiteKnit, la Danoise qui a transformé le tricot en un business très fructueux",
+    "[sport] Relevé des décisions CACCP : décembre 2026",
+    "[sport] Handball. Metz confirme l’arrivée de Danila So Delgado à partir de 2027 et signe un grand ",
     "[innovation] Cette molécule cachée dans l&#8217;ail vieilli pourrait aider les muscles à lutter contre ",
-    "[ecologie] \"No&#xEB;l 2026 est dans la lign&#xE9;e de l'ann&#xE9;e, c'est-&#xE0;-dire qu'on &#xE9;tab",
-    "[ecologie] &quot;Chaque objet chez nous est unique &quot;: des cadeaux de Noël de seconde main, c&#03",
-    "[sante] Cancer du pancr&#xE9;as&#xA0;: l'association Espoir Pancr&#xE9;as \"tr&#xE8;s confiante\" po",
-    "[solidarite] Parcoursup 2027 : comment Télémaque accompagne les jeunes dans leurs choix d&#8217;orienta",
-    "[solidarite] Sylia, alumni Télémaque, participe à Question(s) de Génération avec Claire Thoury",
-    "[culture] Calendrier de l’Avent, jour 24 : on regarde quoi en attendant Noël ?",
-    "[insolite] Que faire à Paris et en Île-de-France ce 25 décembre 2026 : les idées de sorties pour prof",
-    "[insolite] Les Français passent \"seulement\" 11 jours par an en voiture, une bonne nouvelle ? - Auto P"
+    "[ecologie] M&#xE9;t&#xE9;o France 2 du Vendredi 25 d&#xE9;cembre 2026 &#xE0; 21h00",
+    "[ecologie] \"C'est tellement &#xE9;loign&#xE9; de la v&#xE9;rit&#xE9;\" : le loup d'Intermarch&#xE9; ag",
+    "[sante] Rasonque : un m&#xE9;dicament qui redonne espoir aux personnes atteintes du cancer du panc",
+    "[solidarite] Cyberattaque : Le service de paiement en ligne des contraventions suspendu",
+    "[solidarite] Appel au renforcement du soutien de la France aux populations et universitaires de la band",
+    "[culture] &quot;Ça a fait un énorme bruit de marteau-piqueur&quot; : un feu de cave se déclare dans ",
+    "[insolite] Météo : 24,8 °C à Eus, 24,1 °C à Estoher... C'est dans cette petite partie des Pyrénées-Or",
+    "[insolite] VIDÉO - La découverte passionne les chercheurs : comment une épée vieille de 3 300 ans ret"
   ]
 }
