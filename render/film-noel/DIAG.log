@@ -1,0 +1,6 @@
+=== 2026-12-25T19:05:17Z run 24 event=push ref=refs/heads/video-film-noel-25-12 ===
+[video-film-noel-25-12 5c733cd] diag: MARQUEUR demarrage run 24
+ 1 file changed, 1 insertion(+)
+ create mode 100644 render/film-noel/MARQUEUR.txt
+To https://github.com/unbienfou/Unbienfou
+   3e1a12c..5c733cd  HEAD -> video-film-noel-25-12
