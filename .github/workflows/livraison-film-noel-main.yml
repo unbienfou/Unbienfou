@@ -1,0 +1,48 @@
+name: Livraison film Noel vers main (GO Tony)
+on:
+  push:
+    branches: [video-film-noel-25-12]
+    paths: ['render/inputs/GO-MAIN.txt']
+
+permissions:
+  contents: write
+
+jobs:
+  livrer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Garde MP4 present
+        run: |
+          set -e
+          test -s render/film-noel/out/film-noel-25-12.mp4 || { echo "MP4 ABSENT"; exit 1; }
+          echo "MP4 OK $(stat -c%s render/film-noel/out/film-noel-25-12.mp4) octets"
+
+      - name: Push MP4 vers main via API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          B=$(base64 -w0 < render/film-noel/out/film-noel-25-12.mp4)
+          printf '{\"message\":\"video: film-noel-25-12.mp4 (Joyeux Noel du kiosque, 24s 1080x1920)\",\"content\":\"%s\",\"branch\":\"main\"}' "$B" > /tmp/p.json
+          curl -sS -f -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/unbienfou/Unbienfou/contents/static/films/film-noel-25-12.mp4 \
+            -d @/tmp/p.json | head -c 200
+          B2=$(base64 -w0 < render/film-noel/out/MP4.md5)
+          curl -sS -f -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/unbienfou/Unbienfou/contents/static/films/MP4-film-noel-25-12.md5 \
+            -d "{\"message\":\"video: checksum film-noel-25-12\",\"content\":\"$B2\",\"branch\":\"main\"}" | head -c 200
+
+      - name: Trace (toujours)
+        if: always()
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          { echo "=== $(date -u +%FT%TZ) livraison main run $GITHUB_RUN_NUMBER ==="; } > render/film-noel/LIVRAISON-MAIN.log
+          B=$(base64 -w0 < render/film-noel/LIVRAISON-MAIN.log)
+          curl -s -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/unbienfou/Unbienfou/contents/render/film-noel/LIVRAISON-MAIN.log \
+            -d "{\"message\":\"diag: LIVRAISON-MAIN.log\",\"content\":\"$B\",\"branch\":\"video-film-noel-25-12\"}" || true
