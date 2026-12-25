@@ -4,6 +4,9 @@ on:
     branches: [video-film-noel-25-12]
     paths: ['render/inputs/GO.txt']
 
+permissions:
+  contents: write
+
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -13,6 +16,8 @@ jobs:
 
       - name: Marqueur demarrage (git + API, non bloquant)
         continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           {
             echo "=== $(date -u +%FT%TZ) run $GITHUB_RUN_NUMBER event=$GITHUB_EVENT_NAME ref=$GITHUB_REF ==="
@@ -93,6 +98,8 @@ jobs:
 
       - name: Commit MP4 (git, non bloquant) puis API si echec
         continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cd render/film-noel
           git config user.name "ubf-render-bot"
@@ -116,6 +123,8 @@ jobs:
       - name: Trace finale (toujours, via API)
         if: always()
         continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           { echo "=== TRACE $(date -u +%FT%TZ) run $GITHUB_RUN_NUMBER ==="; cat render/film-noel/PROGRESSION.log 2>/dev/null || echo "PROGRESSION absent"; } > render/film-noel/TRACE.log
           B=$(base64 -w0 < render/film-noel/TRACE.log)
