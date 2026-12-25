@@ -23,7 +23,7 @@ jobs:
           git config user.email "robot@unbienfou.fr"
           git add render/film-noel/MARQUEUR.txt
           git commit -m "diag: MARQUEUR demarrage (test declenchement workflow)"
-          git push
+          git push origin HEAD:video-film-noel-25-12
 
       - name: Garde inputs (lecon 51 : vrais noms)
         run: |
@@ -81,7 +81,7 @@ jobs:
           echo "$(date -u +%T) rendu $n frames" > PROGRESSION-live.txt
           git add PROGRESSION-live.txt
           git commit -m "diag: rendu 720 frames OK" || true
-          git push || true
+          git push origin HEAD:video-film-noel-25-12 || true
 
       - name: Encodage MP4
         run: |
@@ -102,7 +102,7 @@ jobs:
           git config user.email "robot@unbienfou.fr"
           git add render/film-noel/out/film-noel-25-12.mp4 render/film-noel/out/MP4.md5
           git commit -m "video: film-noel-25-12.mp4 (motion design Noel, 720 frames @30fps)" || echo "rien a committer"
-          git push
+          git push origin HEAD:video-film-noel-25-12
 
       - name: Trace et commit final (toujours)
         if: always()
@@ -112,5 +112,5 @@ jobs:
           git config user.email "robot@unbienfou.fr"
           git add render/film-noel/TRACE.log 2>/dev/null || true
           git commit -m "diag: TRACE.log rendu film-noel-25-12" 2>/dev/null || true
-          git push 2>/dev/null || true
+          git push origin HEAD:video-film-noel-25-12 2>/dev/null || true
           cat render/film-noel/TRACE.log
