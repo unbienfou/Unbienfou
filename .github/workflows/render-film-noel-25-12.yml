@@ -2,32 +2,36 @@ name: Rendu film Joyeux Noël du kiosque 25/12
 on:
   push:
     branches: [video-film-noel-25-12]
-    paths:
-      - 'render/inputs/GO.txt'
-  workflow_dispatch:
-
-permissions:
-  contents: write
+    paths: ['render/inputs/GO.txt']
 
 jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Marquer démarrage (test déclenchement)
+      - name: Marqueur demarrage (git + API, non bloquant)
+        continue-on-error: true
         run: |
-          echo "DEMARRAGE $(date -u +%FT%TZ)" > render/film-noel/MARQUEUR.txt
-          git config user.name "robot-video"
-          git config user.email "robot@unbienfou.fr"
-          git add render/film-noel/MARQUEUR.txt
-          git commit -m "diag: MARQUEUR demarrage (test declenchement workflow)"
-          git push origin HEAD:video-film-noel-25-12
+          {
+            echo "=== $(date -u +%FT%TZ) run $GITHUB_RUN_NUMBER event=$GITHUB_EVENT_NAME ref=$GITHUB_REF ==="
+            git config user.name "ubf-render-bot"
+            git config user.email "actions@users.noreply.github.com"
+            echo "DEMARRAGE $(date -u +%FT%TZ)" > render/film-noel/MARQUEUR.txt
+            git add render/film-noel/MARQUEUR.txt
+            git commit -m "diag: MARQUEUR demarrage run $GITHUB_RUN_NUMBER" 2>&1 || echo "COMMIT KO"
+            git push origin HEAD:video-film-noel-25-12 2>&1 || echo "PUSH KO (erreur ci-dessus)"
+          } > render/film-noel/DIAG.log 2>&1
+          B=$(base64 -w0 < render/film-noel/DIAG.log)
+          curl -s -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/unbienfou/Unbienfou/contents/render/film-noel/DIAG.log \
+            -d "{\"message\":\"diag: DIAG.log run $GITHUB_RUN_NUMBER\",\"content\":\"$B\",\"branch\":\"video-film-noel-25-12\"}" > /tmp/api1.json 2>&1 || true
+          head -c 400 /tmp/api1.json >> render/film-noel/DIAG-API.log || true
 
-      - name: Garde inputs (lecon 51 : vrais noms)
+      - name: Garde inputs
         run: |
+          set -e
           cd render/inputs
           for f in j1.jpg.b64 j2.jpg.b64 j3.jpg.b64 j4.jpg.b64 j5.jpg.b64 j6.jpg.b64 \
                    logo240.png.b64 cactus-cut.png.b64 \
@@ -36,19 +40,20 @@ jobs:
                    fonts-Gelasio-Bold-e0ef3add.ttf.b64 \
                    musique-noel.wav.part00.b64 musique-noel.wav.part01.b64 \
                    musique-noel.wav.part02.b64 musique-noel.wav.part03.b64; do
-            [ -f "$f" ] || { echo "INPUT MANQUANT: $f"; exit 1; }
+            [ -s "$f" ] || { echo "INPUT MANQUANT: $f"; exit 1; }
           done
           echo "$(date -u +%T) garde inputs OK" >> ../film-noel/PROGRESSION.log
 
       - name: ffmpeg + pillow
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
-          pip install pillow --break-system-packages || pip install pillow
+          set -e
+          if ! command -v ffmpeg >/dev/null 2>&1; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          python3 -m pip install --quiet --disable-pip-version-check pillow 2>/dev/null || pip install pillow --break-system-packages || pip install pillow
           echo "$(date -u +%T) ffmpeg+pillow OK" >> render/film-noel/PROGRESSION.log
 
-      - name: Decodage b64
+      - name: Decodage b64 + integrite
         run: |
+          set -e
           cd render/film-noel
           for f in ../inputs/*.b64; do
             n=$(basename "$f" .b64)
@@ -61,57 +66,60 @@ jobs:
           cat ../inputs/musique-noel.wav.part00.b64 ../inputs/musique-noel.wav.part01.b64 \
               ../inputs/musique-noel.wav.part02.b64 ../inputs/musique-noel.wav.part03.b64 \
               | base64 -d > musique-noel.wav
-          echo "$(date -u +%T) decodage OK" >> PROGRESSION.log
-
-      - name: Integrite md5
-        run: |
-          cd render/film-noel
           md5sum -c attendus.md5
-          echo "$(date -u +%T) md5 OK" >> PROGRESSION.log
+          echo "$(date -u +%T) decodage+md5 OK" >> PROGRESSION.log
 
       - name: Rendu 720 frames
         run: |
+          set -e
           cd render/film-noel
-          python gen_film_noel_action.py 1.0 frames 1
+          python3 gen_film_noel_action.py 1.0 frames 1
           n=$(ls frames | wc -l)
           [ "$n" -eq 720 ] || { echo "NB FRAMES=$n (attendu 720)"; exit 1; }
           echo "$(date -u +%T) rendu OK ($n frames)" >> PROGRESSION.log
-          # trace intermédiaire pour suivre le rendu
-          git config user.name "robot-video"
-          git config user.email "robot@unbienfou.fr"
-          echo "$(date -u +%T) rendu $n frames" > PROGRESSION-live.txt
-          git add PROGRESSION-live.txt
-          git commit -m "diag: rendu 720 frames OK" || true
-          git push origin HEAD:video-film-noel-25-12 || true
 
       - name: Encodage MP4
         run: |
+          set -e
           cd render/film-noel
           mkdir -p out
           ffmpeg -y -framerate 30 -i frames/f%04d.jpg -i musique-noel.wav \
             -vf "fade=t=in:st=0:d=0.5,fade=t=out:st=23.3:d=0.7,format=yuv420p" \
             -af "afade=t=out:st=21.5:d=2.5" \
             -c:v libx264 -crf 29 -preset veryfast -tune film \
-            -c:a aac -b:a 128k \
-            -movflags +faststart -t 24.0 out/film-noel-25-12.mp4
+            -c:a aac -b:a 128k -movflags +faststart -t 24.0 out/film-noel-25-12.mp4 2> encode.log
           md5sum out/film-noel-25-12.mp4 > out/MP4.md5
           echo "$(date -u +%T) encodage OK $(stat -c%s out/film-noel-25-12.mp4) octets" >> PROGRESSION.log
 
-      - name: Commit MP4
+      - name: Commit MP4 (git, non bloquant) puis API si echec
+        continue-on-error: true
         run: |
-          git config user.name "robot-video"
-          git config user.email "robot@unbienfou.fr"
-          git add render/film-noel/out/film-noel-25-12.mp4 render/film-noel/out/MP4.md5
-          git commit -m "video: film-noel-25-12.mp4 (motion design Noel, 720 frames @30fps)" || echo "rien a committer"
-          git push origin HEAD:video-film-noel-25-12
+          cd render/film-noel
+          git config user.name "ubf-render-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A out/ && git commit -m "video: film-noel-25-12.mp4 (720 frames @30fps)" 2>&1 || echo "rien a committer"
+          if git push origin HEAD:video-film-noel-25-12 2>&1; then
+            echo "$(date -u +%T) MP4 pousse via git" >> PROGRESSION.log
+          else
+            echo "$(date -u +%T) git push MP4 KO, bascule API" >> PROGRESSION.log
+            B=$(base64 -w0 < out/film-noel-25-12.mp4)
+            printf '{\"message\":\"video: film-noel-25-12.mp4 via API\",\"content\":\"%s\",\"branch\":\"video-film-noel-25-12\"}' "$B" > /tmp/payload.json
+            curl -s -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
+              https://api.github.com/repos/unbienfou/Unbienfou/contents/render/film-noel/out/film-noel-25-12.mp4 \
+              -d @/tmp/payload.json | head -c 300 > out/API-MP4.log
+            B2=$(base64 -w0 < out/MP4.md5)
+            curl -s -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
+              https://api.github.com/repos/unbienfou/Unbienfou/contents/render/film-noel/out/MP4.md5 \
+              -d "{\"message\":\"video: MP4.md5\",\"content\":\"$B2\",\"branch\":\"video-film-noel-25-12\"}" > /dev/null || true
+          fi
 
-      - name: Trace et commit final (toujours)
+      - name: Trace finale (toujours, via API)
         if: always()
+        continue-on-error: true
         run: |
-          { echo "=== TRACE $(date -u +%FT%TZ) ==="; cat render/film-noel/PROGRESSION.log 2>/dev/null || echo "aucune etape atteinte"; } > render/film-noel/TRACE.log
-          git config user.name "robot-video"
-          git config user.email "robot@unbienfou.fr"
-          git add render/film-noel/TRACE.log 2>/dev/null || true
-          git commit -m "diag: TRACE.log rendu film-noel-25-12" 2>/dev/null || true
-          git push origin HEAD:video-film-noel-25-12 2>/dev/null || true
+          { echo "=== TRACE $(date -u +%FT%TZ) run $GITHUB_RUN_NUMBER ==="; cat render/film-noel/PROGRESSION.log 2>/dev/null || echo "PROGRESSION absent"; } > render/film-noel/TRACE.log
+          B=$(base64 -w0 < render/film-noel/TRACE.log)
+          curl -s -X PUT -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/unbienfou/Unbienfou/contents/render/film-noel/TRACE.log \
+            -d "{\"message\":\"diag: TRACE.log run $GITHUB_RUN_NUMBER\",\"content\":\"$B\",\"branch\":\"video-film-noel-25-12\"}" || true
           cat render/film-noel/TRACE.log
