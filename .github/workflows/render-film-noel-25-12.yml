@@ -1,0 +1,95 @@
+name: Rendu film Joyeux Noël du kiosque 25/12
+on:
+  push:
+    paths:
+      - 'render/inputs/GO.txt'
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Garde inputs (leçon 51 : vrais noms)
+        run: |
+          cd render/inputs
+          for f in j1.jpg.b64 j2.jpg.b64 j3.jpg.b64 j4.jpg.b64 j5.jpg.b64 j6.jpg.b64 \
+                   logo240.png.b64 cactus-cut.png.b64 \
+                   fonts-Gelasio-BoldItalic-aa87e21b.ttf.b64 \
+                   fonts-Gelasio-Italic-1d8bda4f.ttf.b64 \
+                   fonts-Gelasio-Bold-e0ef3add.ttf.b64 \
+                   musique-noel.wav.part00.b64 musique-noel.wav.part01.b64 \
+                   musique-noel.wav.part02.b64 musique-noel.wav.part03.b64; do
+            [ -f "$f" ] || { echo "INPUT MANQUANT: $f" >> ERREUR.log; cat ERREUR.log; exit 1; }
+          done
+          echo "GARDE INPUTS OK"
+
+      - name: ffmpeg + pillow
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install pillow
+
+      - name: Décodage b64
+        run: |
+          cd render/film-noel
+          for f in ../inputs/*.b64; do
+            n=$(basename "$f" .b64)
+            case "$n" in
+              musique-noel.wav.part*) ;;   # assemblées après
+              fonts-*) mkdir -p fonts; base64 -d "$f" > "fonts/${n#fonts-}" ;;
+              *) base64 -d "$f" > "$n" ;;
+            esac
+          done
+          cat ../inputs/musique-noel.wav.part00.b64 ../inputs/musique-noel.wav.part01.b64 \
+              ../inputs/musique-noel.wav.part02.b64 ../inputs/musique-noel.wav.part03.b64 \
+              | base64 -d > musique-noel.wav
+          echo "DECODAGE OK"
+
+      - name: Intégrité md5
+        run: |
+          cd render/film-noel
+          md5sum -c attendus.md5
+
+      - name: Rendu 720 frames
+        run: |
+          cd render/film-noel
+          python gen_film_noel_action.py 1.0 frames 1
+          n=$(ls frames | wc -l)
+          [ "$n" -eq 720 ] || { echo "NB FRAMES=$n (attendu 720)" >> ERREUR.log; cat ERREUR.log; exit 1; }
+          echo "RENDU OK: $n frames"
+
+      - name: Encodage MP4
+        run: |
+          cd render/film-noel
+          mkdir -p out
+          ffmpeg -y -framerate 30 -i frames/f%04d.jpg -i musique-noel.wav \
+            -vf "fade=t=in:st=0:d=0.5,fade=t=out:st=23.3:d=0.7,format=yuv420p" \
+            -af "afade=t=out:st=21.5:d=2.5" \
+            -c:v libx264 -crf 31 -preset slow -c:a aac -b:a 128k \
+            -movflags +faststart -t 24.0 out/film-noel-25-12.mp4
+          md5sum out/film-noel-25-12.mp4 > out/MP4.md5
+          echo "ENCODAGE OK"
+
+      - name: Commit MP4
+        run: |
+          git config user.name "robot-video"
+          git config user.email "robot@unbienfou.fr"
+          git add render/film-noel/out/film-noel-25-12.mp4 render/film-noel/out/MP4.md5
+          git commit -m "video: film-noel-25-12.mp4 (motion design Noël, 720 frames @30fps)" || echo "rien à committer"
+          git push
+
+      - name: Journal d'échec
+        if: failure()
+        run: |
+          cd render/film-noel 2>/dev/null || cd .
+          { echo "ECHEC $(date -u +%FT%TZ)"; ls -la; } > ERREUR.log
+          git config user.name "robot-video"
+          git config user.email "robot@unbienfou.fr"
+          git add ERREUR.log 2>/dev/null || true
+          git commit -m "diag: ERREUR.log rendu film-noel-25-12" 2>/dev/null || true
+          git push 2>/dev/null || true
+          cat ERREUR.log
