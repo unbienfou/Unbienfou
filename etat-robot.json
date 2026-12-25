@@ -1,34 +1,55 @@
 {
-  "date": "2026-12-24T20:36:26.939Z",
-  "edition": "17 h",
-  "fluxTotal": 129,
-  "fluxActifs": 126,
+  "date": "2026-12-25T06:35:18.772Z",
+  "edition": "7 h",
+  "fluxTotal": 118,
+  "fluxActifs": 116,
   "fluxMorts": [
-    "https://www.dna.fr/rss",
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 9,
-  "articlesTotal": 40,
-  "photosArticles": 40,
-  "illustrationsIA": 37,
+  "nouveauxArticles": 11,
+  "articlesTotal": 36,
+  "photosArticles": 35,
+  "illustrationsIA": 33,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Messe de minuit 2026 : A quelle heure et où la suivre à Paris ?",
-    "[france] Moselle : la ville de Dieuze offre 1&#xA0;000 euros par naissance pour inciter les famille",
-    "[regions] Que faire pour le week-end de Noël à Lille ? Nos 15 idées de sorties - Actu.fr",
-    "[europe] Les Pays-Bas plongés dans le brouillard, pour combien de temps encore ?",
-    "[sport] “La Coupe de France, ça se joue dans son stade”: la déception des fans de Concarneau après",
-    "[sport] Tennis : à Rodez, une édition record pour le tournoi pré-qualificatif des Petits As - Cent",
-    "[innovation] « Un accélérateur pour la suite » : basée à Crozon, la start-up Nereïs Ocean décroche un p",
-    "[ecologie] &quot;Si le contrat saute, je ne sais pas quoi faire&quot; : l&#039;Etat veut rompre son e",
-    "[ecologie] Pourquoi la France est un paradis fiscal",
-    "[sante] Des scientifiques cartographient l'impact du design spatial sur la santé mentale des astro",
-    "[solidarite] Le plus grand télescope public de France dans le Morvan ? Un appel à la solidarité lancé, ",
-    "[solidarite] Rassemblement pour la Palestine - France Palestine Solidarité",
-    "[culture] La FNCH présente 2026 comme une année en mouvement - Province Courses",
-    "[insolite] Disneyland Paris : une fréquentation record en 2026 mais des difficultés financières toujo",
-    "[insolite] Versailles oubliée, cocasse ou nostalgique : une exposition vous emmène sur les traces de "
-  ]
+    "[france] Directive IED : la Commission abaisse les seuils de déclaration pour l’ammoniac",
+    "[regions] Crise de l&apos;eau en Guadeloupe : une bataille constitutionnelle à la veille du lancemen",
+    "[europe] Les bourses en direct | Le Bel 20 et l’Europe en réussite pour le premier jour du rallye d",
+    "[europe] L’incroyable collection de lettres d’amour des archives de Coblence",
+    "[sport] Coupe de France : le rêve continue pour nos clubs ! - Ligue Bourgogne Franche-Comté",
+    "[innovation] Ces Américains qui se préparent à l’apocalypse numérique",
+    "[innovation] Avoir l’esprit clair sur les drogues",
+    "[ecologie] «Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à ",
+    "[sante] Certaines techniques de respiration induisent des effets semblables à ceux des psychotrope",
+    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
+    "[solidarite] « Ça pique les jambes, ça serre le cœur, mais le défi est relevé » : 120 personnes au bain",
+    "[culture] « Retrouver la plume avec laquelle j’ai eu tant de plaisir à écrire » : Olivier Norek nous",
+    "[culture] \"Quatre mois, c'est trop court\"&#xA0;: aux Philippines, le No&#xEB;l le plus long du monde",
+    "[insolite] Insolite. Sourd et star des réseaux sociaux, le chat Donut décroche le record du miaulemen"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "cyclisme : Tadej Pogacar et Nils Politt, une amitié qui dépasse la rivalité sur ",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "biologie : des chercheurs découvrent comment déclencher le rajeunissement d’une ",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "Solidarité en action : des milliers de messages et cadeaux pour les plus fragile",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }

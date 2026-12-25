@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1797489498652,
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ3AwanBYY3hNenlTbnhCX21wQkFvUWt5d21UaE9CRS1abHpBSlNscTVMTWUtaDVsaDd6djNyVHVWdXBMeFp4MlI3RzdfVWJxZ0taTHJ4QU5GNHlVbFZWN3RpYWZUbDFQRXVMMjh0bHR2R3pWbDZ4RGpRWEVZdDM4QTJ2c1JlZzZacnE1dXlkbm1EeVFoMzN1dVZiTElVNVpPTEhYZHk0UjJ0Xy00Q2pCWHFJLWxZWU5keUVLWlZEQXVlQTU0LWlTNDlLUnl4eUJodFFDZTVwbk40LV81LTJCQjJMOFYxY2l2VGhmRGFPWQ?oc=5",
-    "texte": "innovation : une application mobile primée pour aider les lycéens indécis sur Parcoursup Une école de la Nièvre a remporté 10 000 € pour le développement d'une application aidant les lycéens à choisir leur orientation."
-  },
-  {
-    "ts": 1797489498652,
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUUxbkRWNm9rQUNNZ05uSGlKZ1pkOHFtendfMkxhUHliVFNvTXBMWDhnbkU2VE9JMFNaa1dSNnJUSXdvelpYYmZZNkJ0ZVBBMWFpTDVrczhrc3VSOWw3NFVSNWN6Q3dGRE5WendlbndQMU1rVmpQRk9wN0xONGpxeXd1NFBiMjR4d1RaV0xlN3dVanFLTTdoZ1FVRzRhX2xja2ZadVpTVzk0NUxpNzRiT2ZWSjlveEs1U0ZKd1RIMnV6N3plNEpnYWI0OEI?oc=5",
-    "texte": "santé : un traitement atteint 96 % de guérison pour le cancer de la grossesse Une équipe médicale française a mis au point un traitement révolutionnaire contre le cancer de la grossesse."
-  },
-  {
-    "ts": 1797489498652,
-    "url": "https://www.franceinfo.fr/culture/series/les-stars-d-emily-in-paris-entrent-au-musee-grevin_8332422.html",
-    "texte": "culture : les stars d'\"Emily in Paris\" entrent au Musée Grévin Les personnages emblématiques de la série \"Emily in Paris\" sont désormais immortalisés au Musée Grévin."
-  },
-  {
     "ts": 1797575815531,
     "url": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/de-la-rue-aux-salles-des-ventes-a-nancy-le-street-art-s-invite-pour-la-premiere-fois-aux-encheres-3468047.html",
     "texte": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères Pour la première fois, des œuvres de street art issues de la rue sont proposées aux enchères à Nancy. Une initiative qui valorise l’art urbain et soutient les artistes locaux."
@@ -118,5 +103,20 @@
     "ts": 1798094226188,
     "url": "https://www.courrierinternational.com/article/societe-de-berlin-a-amsterdam-des-seances-de-larmes-contre-la-masculinite-toxique_244786_1",
     "texte": "En Europe, des ateliers pour libérer la parole masculine Des groupes de parole se multiplient pour aider les hommes à exprimer leurs émotions. Une initiative qui gagne du terrain entre Berlin et Amsterdam."
+  },
+  {
+    "ts": 1798180526879,
+    "url": "https://rmcsport.bfmtv.com/cyclisme/c-est-de-la-folie-pourquoi-nils-politt-ne-voudrait-pas-se-retrouver-a-la-place-de-son-equipier-tadej-pogacar_AV-202612240431.html",
+    "texte": "cyclisme : Tadej Pogacar et Nils Politt, une amitié qui dépasse la rivalité sur le Tour Le Slovène Tadej Pogacar et l’Allemand Nils Politt, deux stars du cyclisme, ont partagé un moment fort en marge du Tour de France. Une preuve que le sport peut rassembler au-delà des compétitions."
+  },
+  {
+    "ts": 1798180526879,
+    "url": "https://www.futura-sciences.com/planete/actualites/meduse-cette-meduse-immortelle-chercheurs-ont-decouvert-declencher-son-rajeunissement-140132/",
+    "texte": "biologie : des chercheurs découvrent comment déclencher le rajeunissement d’une méduse immortelle Des scientifiques ont identifié le mécanisme permettant à une méduse de rajeunir. Cette découverte ouvre des perspectives pour la recherche sur le vieillissement."
+  },
+  {
+    "ts": 1798180526879,
+    "url": "http://www.lunion.fr/id848572/article/2026-12-24/plus-de-4-000-lettres-dessins-et-objets-collectes-pour-les-enfants-hospitalises",
+    "texte": "Solidarité en action : des milliers de messages et cadeaux pour les plus fragiles Une mobilisation citoyenne exceptionnelle a permis de rassembler des milliers de créations pour égayer le quotidien des enfants hospitalisés et des résidents des Ehpad. Ces gestes simples mais puissants rappellent la force du lien social."
   }
 ]
