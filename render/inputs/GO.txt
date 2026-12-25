@@ -1,2 +1,2 @@
-GO rendu film-noel-25-12 — tentative 8, 2026-12-25T19:15Z.
-Workflow v8 : copie config 22/12 (sans permissions key) + canal secours API Contents (DIAG.log/TRACE.log/MP4).
+GO rendu film-noel-25-12 — tentative 9, 2026-12-25T19:25Z.
+Workflow v9 : GITHUB_TOKEN mappe via env (secrets.GITHUB_TOKEN) aux 3 etapes API (run #23 a rendu+encode avec succes mais les PUT API etaient en 401).
