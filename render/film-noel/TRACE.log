@@ -1,0 +1,7 @@
+=== TRACE 2026-12-25T19:07:13Z run 24 ===
+19:05:20 garde inputs OK
+19:05:34 ffmpeg+pillow OK
+19:05:34 decodage+md5 OK
+19:07:01 rendu OK (720 frames)
+19:07:09 encodage OK 2341565 octets
+19:07:10 git push MP4 KO, bascule API
