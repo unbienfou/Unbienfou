@@ -13,7 +13,11 @@
         "x": "Bourgogne-Franche-Comté : six projets agricoles labellisés pour 29 millions d’euros d’investissement\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Bourgogne-Franche-Comté : six projets agricoles labellisés pour 29 millions d’euros d’investissement\n\nLa région Bourgogne-Franche-Comté soutient six projets innovants en agriculture, avec un financement total de 29 millions d’euros.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la sécheresse",
@@ -27,7 +31,11 @@
         "x": "Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la sécheresse\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la sécheresse\n\nL’État débloque une enveloppe exceptionnelle de 15 000 euros par exploitation agricole en Guyane pour soutenir les producteurs touchés par la sécheresse.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Pointe-à-Pitre : une centaine de repas de Noël offerts aux plus démunis",
@@ -41,7 +49,11 @@
         "x": "Pointe-à-Pitre : une centaine de repas de Noël offerts aux plus démunis\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Pointe-à-Pitre : une centaine de repas de Noël offerts aux plus démunis\n\nÀ Pointe-à-Pitre, une association locale a préparé une centaine de repas festifs pour les personnes exclues des festivités de Noël.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
