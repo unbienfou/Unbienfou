@@ -1,6 +1,7 @@
 name: Rendu film Joyeux Noël du kiosque 25/12
 on:
   push:
+    branches: [video-film-noel-25-12]
     paths:
       - 'render/inputs/GO.txt'
   workflow_dispatch:
