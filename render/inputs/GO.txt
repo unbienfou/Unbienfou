@@ -1,2 +1,2 @@
-GO rendu film-noel-25-12 — tentative 7, 2026-12-25T19:05Z.
-Workflow v7 : branches filter [video-film-noel-25-12] (copie de la config du 22/12 qui a fonctionne) + git push origin HEAD:video-film-noel-25-12.
+GO rendu film-noel-25-12 — tentative 8, 2026-12-25T19:15Z.
+Workflow v8 : copie config 22/12 (sans permissions key) + canal secours API Contents (DIAG.log/TRACE.log/MP4).
