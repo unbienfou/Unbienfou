@@ -1,11 +1,14 @@
 {
-  "date": "2026-12-26T13:11:50.323Z",
+  "date": "2026-12-26T19:25:45.944Z",
   "edition": "17 h",
-  "fluxTotal": 125,
-  "fluxActifs": 122,
+  "fluxTotal": 131,
+  "fluxActifs": 125,
   "fluxMorts": [
-    "https://www.dna.fr/rss",
     "https://www.fftri.com/actualite/feed/",
+    "https://www.directvelo.com/feed",
+    "https://trustmyscience.com/feed/",
+    "https://www.actu-environnement.com/rss/flux.xml",
+    "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
   "nouveauxArticles": 0,
@@ -15,20 +18,20 @@
   "gatesNiveau1": [],
   "titresEcartes": [
     "[france] Quels sont les bienfaits de la noix de muscade ?",
-    "[france] Les sujets qui ont marqu&#xE9; l'ann&#xE9;e sur les r&#xE9;seaux sociaux&#xA0;: La \"Skibid",
+    "[france] REPORTAGE. \"Il faut qu'on s'aime\"&#xA0;: apr&#xE8;s 800&#xA0;km parcourus, la marche Marse",
     "[regions] Fort-de-France : pour Noël, l'association Chalenj Lanmou distribue des repas de fête et de",
     "[europe] «Made in Europe»: exclure le Maroc serait une erreur stratégique pour l’Union européenne -",
-    "[europe] Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
-    "[sport] « Les joueurs ont pris plaisir à se rencontrer » : à Ligné, le badminton, terrain de renco",
-    "[innovation] Innovation : trois aides France 2030 ouvertes jusqu’en 2027 - Guadeloupe Actu",
-    "[innovation] Quatrième épisode de notre série sur les esthètes oubliés du foot : Michael Laudrup, le me",
-    "[ecologie] &#xC9;tats-Unis : de fortes intemp&#xE9;ries paralysent le pays",
-    "[sante] Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs - Courrier int",
-    "[sante] Nouvelles baisses du taux de remboursement de l’Assurance Maladie - LesFurets.com",
-    "[solidarite] Le soutien européen aux actions de Télémaque s’étend aux Hauts-de-France",
-    "[culture] Ian Manook&#xA0;: \"J'aurais ador&#xE9; &#xE9;crire des feuilletons, comme au XIXe&#xA0;si&",
-    "[culture] Ce thriller psychologique est le roman le plus lu par les Français en 2026 (sur liseuse to",
-    "[insolite] Une cinquantaine de bénévoles réunis : à Saint-Malo, l'émouvant au revoir d'Agnès Hautefeu"
+    "[sport] Relevé des décisions CACCP : décembre 2026",
+    "[sport] Saint-Paul-en-Jarez. « On est un peu fous » : Laurent Brunel ou le pari réussi d’un présid",
+    "[innovation] Les vaisseaux sanguins du cerveau ne font pas que l’alimenter : ils influent sur le câblag",
+    "[innovation] tech&amp;fest 2027 : deux jours au cœur de l'innovation - Alliancy",
+    "[ecologie] Le programme communiste c'est l'Energie : souveraineté, monopole public unifié, rôle strat",
+    "[sante] Qu'est-ce qu'on mange quand il fait froid ?",
+    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
+    "[solidarite] Cyberattaque : Le service de paiement en ligne des contraventions suspendu",
+    "[culture] “La Belle et la Bête”, de Jean Cocteau : genèse d’un chef-d’œuvre à l’inventivité folle",
+    "[insolite] Elle achète une Ford d’occasion et fait une découverte qu’elle n’oubliera jamais - Auto Pl",
+    "[insolite] Après La France a un incroyable talent, l’humoriste Berruyer « Lapin » poursuit sa route -"
   ],
-  "raison": "IA sans article exploitable (269 titres collectes)"
+  "raison": "IA sans article exploitable (274 titres collectes)"
 }
