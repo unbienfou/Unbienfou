@@ -1,10 +1,11 @@
 {
-  "date": "2026-12-26T06:35:06.859Z",
+  "date": "2026-12-26T11:37:53.179Z",
   "edition": "7 h",
-  "fluxTotal": 121,
-  "fluxActifs": 119,
+  "fluxTotal": 129,
+  "fluxActifs": 126,
   "fluxMorts": [
     "https://www.fftri.com/actualite/feed/",
+    "https://www.directvelo.com/feed",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
   "nouveauxArticles": 0,
@@ -15,41 +16,19 @@
   "titresEcartes": [
     "[france] Messe de minuit 2026 : A quelle heure et où la suivre à Paris ?",
     "[france] France: le groupe Canal+ va voir sa TVA doubler début 2027",
-    "[regions] Noël solidaire à Pointe-à-Pitre : une centaine de repas préparés pour les plus démunis - O",
+    "[regions] Alsace. Marchés de Noël, Cuvée givrée, sentiers de Noël, etc. : nos propositions de sortie",
     "[europe] L'Italie craint une augmentation de la pression migratoire depuis la Libye - RFI",
-    "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
-    "[sport] Prisca Vicot : la première Française championne du monde au Mexique - Presse Agence",
-    "[innovation] Les 10 articles que vous avez préférés en 2026",
+    "[sport] OL : Une première recrue validée",
+    "[sport] JO de Paris, finale de la Coupe du monde de foot, XV de France... Le top 30 historique des",
+    "[innovation] Acheté en 1924, ce fossile dormait dans les réserves d'un musée de Londres : c'est une nou",
     "[ecologie] Que faire de votre sapin après les fêtes ? A Besançon, où et comment jeter son arbre de No",
-    "[ecologie] Moulin de Courteron : 10 ans d'hydroélectricité - Canal 32",
+    "[ecologie] « Créer un cadre moderne » : les travaux de reconstruction du collège de Saint-Nicolas-du-",
     "[sante] Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs",
-    "[sante] « Vide mental » : que se passe-t-il dans notre cerveau quand on ne pense à rien ?",
-    "[solidarite] « Bien plus qu’un simple repas » : le restaurant d’entreprise de la MAIF a accueilli une c",
-    "[culture] Quinté+ du 26/12/2026 à Paris-Vincennes : La course visée pour Hamilton du Ham - ParisTurf",
-    "[culture] À Bethléem, la Vierge Marie recoiffée d'un keffieh sur la barrière de séparation entre Isr",
-    "[insolite] Avec 7 diplômes et 20 disciplines enseignées dans sa carrière, cette professeure de 40 ans"
+    "[sante] Cancer du sein : pourra-t-on bientôt se passer de la chimiothérapie ?",
+    "[solidarite] Dany Boon met le Nord à l'honneur sur France 2 : une soirée de stars placée sous le signe ",
+    "[culture] “Les Nouvelles Mésaventures de Cliff Booth”, un film “cool comme un congrès de boomers en ",
+    "[culture] Une maison à vendre pour un euro avec des travaux : &quot;pour quelqu&#039;un si possible ",
+    "[insolite] On a trouvé 3 Airbnb en France tellement insolites qu'on aurait presque du mal à croire qu"
   ],
-  "raison": "IA sans article exploitable (267 titres collectes)",
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "agriculture : des vaches allaitantes en hausse, un signe de vitalité pour le che",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "environnement : la dernière super Lune de l'année illumine le ciel mondial",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Volley-ball : le GFCA remporte une victoire décisive",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+  "raison": "IA sans article exploitable (269 titres collectes)"
 }
