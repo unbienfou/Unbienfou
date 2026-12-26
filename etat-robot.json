@@ -1,9 +1,10 @@
 {
-  "date": "2026-12-26T06:35:06.859Z",
-  "edition": "7 h",
-  "fluxTotal": 121,
-  "fluxActifs": 119,
+  "date": "2026-12-26T13:11:50.323Z",
+  "edition": "17 h",
+  "fluxTotal": 125,
+  "fluxActifs": 122,
   "fluxMorts": [
+    "https://www.dna.fr/rss",
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
@@ -13,43 +14,21 @@
   "rubriquesVides": [],
   "gatesNiveau1": [],
   "titresEcartes": [
-    "[france] Messe de minuit 2026 : A quelle heure et où la suivre à Paris ?",
-    "[france] France: le groupe Canal+ va voir sa TVA doubler début 2027",
-    "[regions] Noël solidaire à Pointe-à-Pitre : une centaine de repas préparés pour les plus démunis - O",
-    "[europe] L'Italie craint une augmentation de la pression migratoire depuis la Libye - RFI",
-    "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
-    "[sport] Prisca Vicot : la première Française championne du monde au Mexique - Presse Agence",
-    "[innovation] Les 10 articles que vous avez préférés en 2026",
-    "[ecologie] Que faire de votre sapin après les fêtes ? A Besançon, où et comment jeter son arbre de No",
-    "[ecologie] Moulin de Courteron : 10 ans d'hydroélectricité - Canal 32",
-    "[sante] Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs",
-    "[sante] « Vide mental » : que se passe-t-il dans notre cerveau quand on ne pense à rien ?",
-    "[solidarite] « Bien plus qu’un simple repas » : le restaurant d’entreprise de la MAIF a accueilli une c",
-    "[culture] Quinté+ du 26/12/2026 à Paris-Vincennes : La course visée pour Hamilton du Ham - ParisTurf",
-    "[culture] À Bethléem, la Vierge Marie recoiffée d'un keffieh sur la barrière de séparation entre Isr",
-    "[insolite] Avec 7 diplômes et 20 disciplines enseignées dans sa carrière, cette professeure de 40 ans"
+    "[france] Quels sont les bienfaits de la noix de muscade ?",
+    "[france] Les sujets qui ont marqu&#xE9; l'ann&#xE9;e sur les r&#xE9;seaux sociaux&#xA0;: La \"Skibid",
+    "[regions] Fort-de-France : pour Noël, l'association Chalenj Lanmou distribue des repas de fête et de",
+    "[europe] «Made in Europe»: exclure le Maroc serait une erreur stratégique pour l’Union européenne -",
+    "[europe] Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+    "[sport] « Les joueurs ont pris plaisir à se rencontrer » : à Ligné, le badminton, terrain de renco",
+    "[innovation] Innovation : trois aides France 2030 ouvertes jusqu’en 2027 - Guadeloupe Actu",
+    "[innovation] Quatrième épisode de notre série sur les esthètes oubliés du foot : Michael Laudrup, le me",
+    "[ecologie] &#xC9;tats-Unis : de fortes intemp&#xE9;ries paralysent le pays",
+    "[sante] Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs - Courrier int",
+    "[sante] Nouvelles baisses du taux de remboursement de l’Assurance Maladie - LesFurets.com",
+    "[solidarite] Le soutien européen aux actions de Télémaque s’étend aux Hauts-de-France",
+    "[culture] Ian Manook&#xA0;: \"J'aurais ador&#xE9; &#xE9;crire des feuilletons, comme au XIXe&#xA0;si&",
+    "[culture] Ce thriller psychologique est le roman le plus lu par les Français en 2026 (sur liseuse to",
+    "[insolite] Une cinquantaine de bénévoles réunis : à Saint-Malo, l'émouvant au revoir d'Agnès Hautefeu"
   ],
-  "raison": "IA sans article exploitable (267 titres collectes)",
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "agriculture : des vaches allaitantes en hausse, un signe de vitalité pour le che",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "environnement : la dernière super Lune de l'année illumine le ciel mondial",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Volley-ball : le GFCA remporte une victoire décisive",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+  "raison": "IA sans article exploitable (269 titres collectes)"
 }
