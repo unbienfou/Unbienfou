@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1797575815531,
-    "url": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/de-la-rue-aux-salles-des-ventes-a-nancy-le-street-art-s-invite-pour-la-premiere-fois-aux-encheres-3468047.html",
-    "texte": "Grand Est : à Nancy, le street art s’invite pour la première fois aux enchères Pour la première fois, des œuvres de street art issues de la rue sont proposées aux enchères à Nancy. Une initiative qui valorise l’art urbain et soutient les artistes locaux."
-  },
-  {
-    "ts": 1797575815531,
-    "url": "https://la1ere.franceinfo.fr/a-dakar-la-cheffe-d-entreprise-martiniquaise-amandine-pinto-inscrit-son-activite-dans-le-secteur-du-luxe-africain-1766492.html",
-    "texte": "Outre-mer : à Dakar, une entrepreneuse martiniquaise s’impose dans le luxe africain Amandine Pinto, cheffe d’entreprise martiniquaise, a choisi Dakar pour développer son activité dans le secteur du luxe africain. Une réussite qui illustre l’attractivité du continent et la diversité des talents francophones."
-  },
-  {
-    "ts": 1797575815531,
-    "url": "https://www.telemaque.org/2026/12/17/financement-fse-hauts-de-france-telemaque/",
-    "texte": "éducation : Télémaque étend son soutien aux Hauts-de-France Le programme Télémaque, qui accompagne des jeunes issus de milieux modestes, étend son action aux Hauts-de-France. Une initiative qui renforce l’égalité des chances."
-  },
-  {
     "ts": 1797662117195,
     "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/villages-illumines-balades-a-la-lanterne-gourmandises-un-noel-en-alsace_8335491.html",
     "texte": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël Les marchés de Noël alsaciens brillent de mille feux. Les villages se parent de guirlandes et de sapins géants."
@@ -118,5 +103,20 @@
     "ts": 1798180526879,
     "url": "http://www.lunion.fr/id848572/article/2026-12-24/plus-de-4-000-lettres-dessins-et-objets-collectes-pour-les-enfants-hospitalises",
     "texte": "Solidarité en action : des milliers de messages et cadeaux pour les plus fragiles Une mobilisation citoyenne exceptionnelle a permis de rassembler des milliers de créations pour égayer le quotidien des enfants hospitalisés et des résidents des Ehpad. Ces gestes simples mais puissants rappellent la force du lien social."
+  },
+  {
+    "ts": 1798266910868,
+    "url": "https://www.lafranceagricole.fr/conjoncture-viandes/article/907856/le-cheptel-de-vaches-allaitantes-poursuit-sa-hausse-en-novembre",
+    "texte": "agriculture : des vaches allaitantes en hausse, un signe de vitalité pour le cheptel français Le nombre de vaches allaitantes a augmenté en novembre. Cette tendance positive reflète la bonne santé du secteur de l'élevage."
+  },
+  {
+    "ts": 1798266910868,
+    "url": "https://www.franceinfo.fr/sciences/astronomie/la-derniere-super-lune-de-l-annee-illumine-le-ciel-a-travers-le-monde_8343245.html",
+    "texte": "environnement : la dernière super Lune de l'année illumine le ciel mondial La super Lune de décembre a offert un spectacle céleste visible depuis plusieurs continents. Des milliers de passionnés ont levé les yeux."
+  },
+  {
+    "ts": 1798266910868,
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc210dk1uTFc2RnpKWEplbTA1UTBYNXl2M25GMWc4QWlmTXR4eHRVUzRLQmM2bzB5enVsRTBUcW9zR21CZmxadVhfMzZsMzdrUUJLVGY3ZERPUjNYLUJjeHNHdzNiVVZKS29adFZoelpldTFzbGV6VWRSQ0hOaWlxV01WaEZsNDhlM254TllXa3F1WFZEYXRGblp1Qjdkb0ZDZzhOdFltbjQwSDQ?oc=5",
+    "texte": "Volley-ball : le GFCA remporte une victoire décisive Le GFCA s'impose avec brio dans un match serré. Une performance qui confirme sa place parmi les meilleurs clubs de volley-ball."
   }
 ]
