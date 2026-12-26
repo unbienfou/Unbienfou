@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "visuels": [
     {
-      "titre": "Bourgogne-Franche-Comté : six projets agricoles labellisés pour 29 millions d’euros d’investissement",
-      "rubrique": "ecologie",
-      "source": "Le Journal des Entreprises",
-      "imagePath": "static/reseaux/2026-12-25.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-25.jpg",
-      "altText": "Illustration Un bien fou : Bourgogne-Franche-Comté : six projets agricoles labellisés pour 29 millions d’euros d’investissement",
+      "titre": "basket : les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans un remake des finales NBA",
+      "rubrique": "sport",
+      "source": "France Info",
+      "imagePath": "static/reseaux/2026-12-26.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-26.jpg",
+      "altText": "Illustration Un bien fou : Basket : les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans un remake des finales NBA",
       "legendes": {
-        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Bourgogne-Franche-Comté : six projets agricoles labellisés pour 29 millions d’euros d’investissement »\n\nLa région Bourgogne-Franche-Comté soutient six projets innovants en agriculture, avec un financement total de 29 millions d’euros.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Bourgogne-Franche-Comté : six projets agricoles labellisés pour 29 millions d’euros d’investissement\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Bourgogne-Franche-Comté : six projets agricoles labellisés pour 29 millions d’euros d’investissement\n\nLa région Bourgogne-Franche-Comté soutient six projets innovants en agriculture, avec un financement total de 29 millions d’euros.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Sport — une bonne nouvelle vérifiée.\n\n« Basket : les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans un remake des finales NBA »\n\nLes Spurs de Victor Wembanyama ont remporté une victoire décisive face aux New York Knicks.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Basket : les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans un remake des finales NBA\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Basket : les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans un remake des finales NBA\n\nLes Spurs de Victor Wembanyama ont remporté une victoire décisive face aux New York Knicks.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la sécheresse",
-      "rubrique": "regions",
-      "source": "la1ere.franceinfo.fr",
-      "imagePath": "static/reseaux/2026-12-25-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-25-2.jpg",
-      "altText": "Illustration Un bien fou : Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la sécheresse",
+      "titre": "Guadeloupe : Noël en musique avec le Nwel Kaz an Kaz à Bouillante",
+      "rubrique": "culture",
+      "source": "La 1ère France Info Guadeloupe",
+      "imagePath": "static/reseaux/2026-12-26-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-26-2.jpg",
+      "altText": "Illustration Un bien fou : Guadeloupe : Noël en musique avec le Nwel Kaz an Kaz à Bouillante",
       "legendes": {
-        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la sécheresse »\n\nL’État débloque une enveloppe exceptionnelle de 15 000 euros par exploitation agricole en Guyane pour soutenir les producteurs touchés par la sécheresse.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la sécheresse\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la sécheresse\n\nL’État débloque une enveloppe exceptionnelle de 15 000 euros par exploitation agricole en Guyane pour soutenir les producteurs touchés par la sécheresse.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Culture — une bonne nouvelle vérifiée.\n\n« Guadeloupe : Noël en musique avec le Nwel Kaz an Kaz à Bouillante »\n\nLe quartier de Monchy à Bouillante a vibré au rythme des cantiques traditionnels.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Guadeloupe : Noël en musique avec le Nwel Kaz an Kaz à Bouillante\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Guadeloupe : Noël en musique avec le Nwel Kaz an Kaz à Bouillante\n\nLe quartier de Monchy à Bouillante a vibré au rythme des cantiques traditionnels.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Pointe-à-Pitre : une centaine de repas de Noël offerts aux plus démunis",
-      "rubrique": "regions",
-      "source": "Outre-mer La 1ère",
-      "imagePath": "static/reseaux/2026-12-25-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-25-3.jpg",
-      "altText": "Illustration Un bien fou : Pointe-à-Pitre : une centaine de repas de Noël offerts aux plus démunis",
+      "titre": "Italie : une commune envisage de reconnaître des droits aux abeilles, une première en Europe",
+      "rubrique": "europe",
+      "source": "Huffington Post",
+      "imagePath": "static/reseaux/2026-12-26-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-26-3.jpg",
+      "altText": "Illustration Un bien fou : Italie : une commune envisage de reconnaître des droits aux abeilles, une première en Europe",
       "legendes": {
-        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Pointe-à-Pitre : une centaine de repas de Noël offerts aux plus démunis »\n\nÀ Pointe-à-Pitre, une association locale a préparé une centaine de repas festifs pour les personnes exclues des festivités de Noël.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Pointe-à-Pitre : une centaine de repas de Noël offerts aux plus démunis\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Pointe-à-Pitre : une centaine de repas de Noël offerts aux plus démunis\n\nÀ Pointe-à-Pitre, une association locale a préparé une centaine de repas festifs pour les personnes exclues des festivités de Noël.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Europe — une bonne nouvelle vérifiée.\n\n« Italie : une commune envisage de reconnaître des droits aux abeilles, une première en Europe »\n\nLa commune italienne de Nonantola pourrait devenir la première en Europe à accorder des droits juridiques aux abeilles.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Italie : une commune envisage de reconnaître des droits aux abeilles, une première en Europe\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Italie : une commune envisage de reconnaître des droits aux abeilles, une première en Europe\n\nLa commune italienne de Nonantola pourrait devenir la première en Europe à accorder des droits juridiques aux abeilles.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
