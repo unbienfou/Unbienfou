@@ -1,11 +1,15 @@
 {
-  "date": "2026-12-27T13:25:24.935Z",
+  "date": "2026-12-27T19:39:42.499Z",
   "edition": "17 h",
-  "fluxTotal": 129,
-  "fluxActifs": 127,
+  "fluxTotal": 131,
+  "fluxActifs": 125,
   "fluxMorts": [
+    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
     "https://www.fftri.com/actualite/feed/",
-    "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
+    "https://www.directvelo.com/feed",
+    "https://trustmyscience.com/feed/",
+    "https://www.actu-environnement.com/rss/flux.xml",
+    "https://www.notre-planete.info/rss.xml"
   ],
   "nouveauxArticles": 0,
   "articlesTotal": 37,
@@ -14,20 +18,20 @@
   "gatesNiveau1": [],
   "titresEcartes": [
     "[france] Quels sont les bienfaits de la noix de muscade ?",
-    "[france] \"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour d",
-    "[regions] Long format. Incendie de Crans-Montana : un an après la mort du jeune Noa, le combat d’un ",
-    "[europe] L'Italie craint une augmentation de la pression migratoire depuis la Libye - RFI",
-    "[sport] OM : Bruno Genesio réclame cette star de Ligue 1 !",
-    "[sport] WTT Champions 2026 : des hauts et des bas pour les pongistes français - En Commun",
-    "[innovation] Près du Cap-Vert, une montagne sous-marine cachait deux animaux blindés au détail très étr",
-    "[ecologie] 14 à 24 milliards d’euros perdus chaque année&#160;: comment les multinationales évitent l",
-    "[ecologie] Intransigeante avec HugoDécrypte, aveugle face à CNews&#160;: le pluralisme à deux vitesse",
-    "[sante] Azerbaïdjan interdit les réseaux sociaux aux moins de 16 ans, une tendance mondiale",
-    "[solidarite] Parcoursup 2027 : comment Télémaque accompagne les jeunes dans leurs choix d&#8217;orienta",
-    "[solidarite] « Roulez plus vite, il reste encore de la place au cimetière » : Le drôle de panneau d’un ",
-    "[culture] 125 hectares de b&#xE2;timents en glace&#xA0;: en Chine, le festival de Harbin dresse un v",
-    "[insolite] \"C'était comme un frère\" : à Nantes, l'hommage émouvant pour la mort de Romuald, sans-abri",
-    "[insolite] Après l’Alsace, la Bretagne veut aussi son couple de Playmobil en costume traditionnel"
+    "[france] Avec la revue « Esprit » repenser l’écologie à l’heure du changement climatique",
+    "[regions] Noël solidaire à Pointe-à-Pitre : une centaine de repas préparés pour les plus démunis - O",
+    "[europe] Ces villages européens à découvrir loin des sentiers battus - SoSoir",
+    "[sport] Relevé des décisions CACCP : décembre 2026",
+    "[sport] Athlétisme. Agathe Guillemot s’impose sur le 5 km de la Corrida de Houilles et passe tout ",
+    "[innovation] Étoiles à neutrons : le futur télescope Einstein pourrait capter un phénomène jamais confi",
+    "[ecologie] Vert grandit et vous présente ses nouvelles plumes",
+    "[ecologie] «Les fêtes sont un exercice mental de patience» : les astuces des lecteurs de Vert pour pa",
+    "[sante] \"Le SAMU n'est pas un secrétariat médical\" : il faudra désormais appeler le 15 avant d'all",
+    "[solidarite] SERAPHIN OBSERVE DES ORQUES EN NORVEGE",
+    "[solidarite] Clermont-Ferrand : Marie-France Besse honorée pour 65 ans de bénévolat avec la médaille de",
+    "[culture] Dix excellents programmes télé à regarder la semaine du 27 décembre au 2 janvier",
+    "[insolite] Elle achète une Ford d’occasion et fait une découverte qu’elle n’oubliera jamais - Auto Pl",
+    "[insolite] « Un truc incroyable, comme un rêve qui n’existe pas » : un an après la performance de la "
   ],
-  "raison": "IA sans article exploitable (272 titres collectes)"
+  "raison": "IA sans article exploitable (274 titres collectes)"
 }
