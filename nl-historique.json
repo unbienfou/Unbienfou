@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1797662117195,
-    "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/villages-illumines-balades-a-la-lanterne-gourmandises-un-noel-en-alsace_8335491.html",
-    "texte": "Grand Est : les villages illuminés et les balades à la lanterne enchantent Noël Les marchés de Noël alsaciens brillent de mille feux. Les villages se parent de guirlandes et de sapins géants."
-  },
-  {
-    "ts": 1797662117195,
-    "url": "https://www.rfi.fr/fr/sports/20261218-euro-de-hand-h%C3%A9ro%C3%AFques-les-bleues-s-offrent-la-norv%C3%A8ge-et-une-place-en-finale",
-    "texte": "handball : les Bleues réalisent l’exploit face à la Norvège en demi-finale de l’Euro Les Françaises battent la Norvège 33 à 32 dans les dernières secondes. Une qualification historique pour la finale."
-  },
-  {
-    "ts": 1797662117195,
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmY1bktRaXM2dVMtZHZwaHpfTHRvbVBodk53SWVSb2UxaFlHekZKdHIzTU1aeV9zOE0xcko1b1RIVzlhZUJuQml5U0g2VEUtT1NkQ1FMRUFfZ0VSV1ZWU1dVNmxxRDl4a0staE55WkVHMF80YzJ1TVI0WUZfQzNIR1ZPS1BlTmlob2JsX1c5bmFaSmdTajN3UUhOWFdnX1pKZFh5RXV5Y0p5QnhsTHktZG1ZWkZxdkt2NWdqRW8xNV9RRURUQ2lsZkZJaVlaQ1NkS1d4MDBvMWJlVVZEblpV?oc=5",
-    "texte": "France : des œufs sans poule produits à Moissy-Cramayel séduisent les boulangers Une startup française produit des œufs sans poule, à base de protéines végétales. Une alternative durable pour l’industrie agroalimentaire."
-  },
-  {
     "ts": 1797748632467,
     "url": "https://la1ere.franceinfo.fr/guadeloupe/a-capesterre-belle-eau-une-exceptionnelle-recolte-d-ignames-jaunes-a-l-approche-de-noel-1768940.html",
     "texte": "Guadeloupe : une exceptionnelle récolte d’ignames jaunes à l’approche de Noël Les agriculteurs de Capesterre-Belle-Eau célèbrent une récolte record d’ignames jaunes, un tubercule traditionnel des fêtes. Cette année, les rendements dépassent les attentes grâce à des conditions climatiques favorables."
@@ -118,5 +103,20 @@
     "ts": 1798266910868,
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc210dk1uTFc2RnpKWEplbTA1UTBYNXl2M25GMWc4QWlmTXR4eHRVUzRLQmM2bzB5enVsRTBUcW9zR21CZmxadVhfMzZsMzdrUUJLVGY3ZERPUjNYLUJjeHNHdzNiVVZKS29adFZoelpldTFzbGV6VWRSQ0hOaWlxV01WaEZsNDhlM254TllXa3F1WFZEYXRGblp1Qjdkb0ZDZzhOdFltbjQwSDQ?oc=5",
     "texte": "Volley-ball : le GFCA remporte une victoire décisive Le GFCA s'impose avec brio dans un match serré. Une performance qui confirme sa place parmi les meilleurs clubs de volley-ball."
+  },
+  {
+    "ts": 1798353333634,
+    "url": "https://la1ere.franceinfo.fr/guyane/jusqu-a-15-000-euros-par-exploitation-l-aide-de-l-etat-pour-les-agriculteurs-de-guyane-face-a-la-secheresse-est-disponible-1770392.html",
+    "texte": "Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la sécheresse L’État débloque une enveloppe exceptionnelle de 15 000 euros par exploitation agricole en Guyane pour soutenir les producteurs touchés par la sécheresse. Une mesure d’urgence pour préserver les cultures et les élevages."
+  },
+  {
+    "ts": 1798353333634,
+    "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/insolite-des-dessins-d-enfants-de-ce2-transformes-en-feves-de-porcelaine-l-initiative-originale-d-un-boulanger-pres-de-montpellier-3471302.html",
+    "texte": "Occitanie : des dessins d’enfants transformés en fèves de porcelaine par un boulanger près de Montpellier Une initiative originale et solidaire qui donne une seconde vie aux créations des plus jeunes. Une façon de mêler art et tradition."
+  },
+  {
+    "ts": 1798353333634,
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVEU2eFUwYVpNck11Zms3M2trOS1CUlN1T3pSaXc1MzZMR0ZpdnlYTjhhRlEtR0taZWRnMUFOQ1UtV2hhdzdTRFZQWHluTUhBNnBSRkQxbUlIcnRkUUdMWU9CeW1XbmZPVjdTTFhKZU0zd2RFNTRMTm5pOUlNMzcySmp1bFZDaWd4OFBlaE40U1VXTnZHZ08zYjRKaXhGcmE4bzMwQlRyMEZ3elpGTlAtaGc3b1V4SnJsT3FuNnJ5NE1sRndrUm1pSzRHajFaUVB6TU9JRDVhNGV3VFZTWHc?oc=5",
+    "texte": "Morvan : la remorque Maxicargo électrique, une invention made in France qui révolutionne le transport La remorque Maxicargo, conçue en Morvan, est une innovation française qui combine 10 brevets et une motorisation électrique. Un outil révolutionnaire pour les professionnels."
   }
 ]

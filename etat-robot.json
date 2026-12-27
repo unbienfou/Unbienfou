@@ -1,14 +1,10 @@
 {
-  "date": "2026-12-26T19:25:45.944Z",
-  "edition": "17 h",
-  "fluxTotal": 131,
-  "fluxActifs": 125,
+  "date": "2026-12-27T06:35:29.484Z",
+  "edition": "7 h",
+  "fluxTotal": 121,
+  "fluxActifs": 119,
   "fluxMorts": [
     "https://www.fftri.com/actualite/feed/",
-    "https://www.directvelo.com/feed",
-    "https://trustmyscience.com/feed/",
-    "https://www.actu-environnement.com/rss/flux.xml",
-    "https://www.notre-planete.info/rss.xml",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
   "nouveauxArticles": 0,
@@ -19,19 +15,41 @@
   "titresEcartes": [
     "[france] Quels sont les bienfaits de la noix de muscade ?",
     "[france] REPORTAGE. \"Il faut qu'on s'aime\"&#xA0;: apr&#xE8;s 800&#xA0;km parcourus, la marche Marse",
-    "[regions] Fort-de-France : pour Noël, l'association Chalenj Lanmou distribue des repas de fête et de",
-    "[europe] «Made in Europe»: exclure le Maroc serait une erreur stratégique pour l’Union européenne -",
-    "[sport] Relevé des décisions CACCP : décembre 2026",
-    "[sport] Saint-Paul-en-Jarez. « On est un peu fous » : Laurent Brunel ou le pari réussi d’un présid",
-    "[innovation] Les vaisseaux sanguins du cerveau ne font pas que l’alimenter : ils influent sur le câblag",
-    "[innovation] tech&amp;fest 2027 : deux jours au cœur de l'innovation - Alliancy",
-    "[ecologie] Le programme communiste c'est l'Energie : souveraineté, monopole public unifié, rôle strat",
-    "[sante] Qu'est-ce qu'on mange quand il fait froid ?",
-    "[sante] Secrets des zones bleues : les aînés sardes restent vifs et heureux en vieillissant",
-    "[solidarite] Cyberattaque : Le service de paiement en ligne des contraventions suspendu",
-    "[culture] “La Belle et la Bête”, de Jean Cocteau : genèse d’un chef-d’œuvre à l’inventivité folle",
-    "[insolite] Elle achète une Ford d’occasion et fait une découverte qu’elle n’oubliera jamais - Auto Pl",
-    "[insolite] Après La France a un incroyable talent, l’humoriste Berruyer « Lapin » poursuit sa route -"
+    "[regions] Noël solidaire à Pointe-à-Pitre : une centaine de repas préparés pour les plus démunis - O",
+    "[europe] OSCE : accord préliminaire sur quatre présidences jusqu’en 2030 - Libnanews",
+    "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+    "[sport] Cooper Flagg et les Mavericks montent en puissance dans la Conférence Ouest - L'Équipe",
+    "[innovation] Ces Américains qui se préparent à l’apocalypse numérique",
+    "[innovation] Les carpes centenaires du Missouri",
+    "[ecologie] Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
+    "[sante] Des Cévennes à France 2030, la Box médicale fait son chemin - Midi Libre",
+    "[sante] Dans la tête d’une personne atteinte de TDAH",
+    "[solidarite] \"Il y a davantage de familles monoparentales, d'étudiants et de personnes avec des petites",
+    "[culture] Elle appelle à voter LFI en recevant son prix littéraire : le maire de Pessac retire le so",
+    "[culture] “Harry Potter”, le désenchantement : “Avant, j’aurais été surexcitée par la série, aujourd",
+    "[insolite] Côte d’Ivoire : Les images du concert du rappeur Tiakola, stoppé après des évanouissements"
   ],
-  "raison": "IA sans article exploitable (274 titres collectes)"
+  "raison": "IA sans article exploitable (265 titres collectes)",
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la séche",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "Occitanie : des dessins d’enfants transformés en fèves de porcelaine par un boul",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "Morvan : la remorque Maxicargo électrique, une invention made in France qui révo",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }
