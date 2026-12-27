@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-27T06:35:29.484Z",
-  "edition": "7 h",
-  "fluxTotal": 121,
-  "fluxActifs": 119,
+  "date": "2026-12-27T13:25:24.935Z",
+  "edition": "17 h",
+  "fluxTotal": 129,
+  "fluxActifs": 127,
   "fluxMorts": [
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
@@ -14,42 +14,20 @@
   "gatesNiveau1": [],
   "titresEcartes": [
     "[france] Quels sont les bienfaits de la noix de muscade ?",
-    "[france] REPORTAGE. \"Il faut qu'on s'aime\"&#xA0;: apr&#xE8;s 800&#xA0;km parcourus, la marche Marse",
-    "[regions] Noël solidaire à Pointe-à-Pitre : une centaine de repas préparés pour les plus démunis - O",
-    "[europe] OSCE : accord préliminaire sur quatre présidences jusqu’en 2030 - Libnanews",
-    "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
-    "[sport] Cooper Flagg et les Mavericks montent en puissance dans la Conférence Ouest - L'Équipe",
-    "[innovation] Ces Américains qui se préparent à l’apocalypse numérique",
-    "[innovation] Les carpes centenaires du Missouri",
-    "[ecologie] Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
-    "[sante] Des Cévennes à France 2030, la Box médicale fait son chemin - Midi Libre",
-    "[sante] Dans la tête d’une personne atteinte de TDAH",
-    "[solidarite] \"Il y a davantage de familles monoparentales, d'étudiants et de personnes avec des petites",
-    "[culture] Elle appelle à voter LFI en recevant son prix littéraire : le maire de Pessac retire le so",
-    "[culture] “Harry Potter”, le désenchantement : “Avant, j’aurais été surexcitée par la série, aujourd",
-    "[insolite] Côte d’Ivoire : Les images du concert du rappeur Tiakola, stoppé après des évanouissements"
+    "[france] \"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour d",
+    "[regions] Long format. Incendie de Crans-Montana : un an après la mort du jeune Noa, le combat d’un ",
+    "[europe] L'Italie craint une augmentation de la pression migratoire depuis la Libye - RFI",
+    "[sport] OM : Bruno Genesio réclame cette star de Ligue 1 !",
+    "[sport] WTT Champions 2026 : des hauts et des bas pour les pongistes français - En Commun",
+    "[innovation] Près du Cap-Vert, une montagne sous-marine cachait deux animaux blindés au détail très étr",
+    "[ecologie] 14 à 24 milliards d’euros perdus chaque année&#160;: comment les multinationales évitent l",
+    "[ecologie] Intransigeante avec HugoDécrypte, aveugle face à CNews&#160;: le pluralisme à deux vitesse",
+    "[sante] Azerbaïdjan interdit les réseaux sociaux aux moins de 16 ans, une tendance mondiale",
+    "[solidarite] Parcoursup 2027 : comment Télémaque accompagne les jeunes dans leurs choix d&#8217;orienta",
+    "[solidarite] « Roulez plus vite, il reste encore de la place au cimetière » : Le drôle de panneau d’un ",
+    "[culture] 125 hectares de b&#xE2;timents en glace&#xA0;: en Chine, le festival de Harbin dresse un v",
+    "[insolite] \"C'était comme un frère\" : à Nantes, l'hommage émouvant pour la mort de Romuald, sans-abri",
+    "[insolite] Après l’Alsace, la Bretagne veut aussi son couple de Playmobil en costume traditionnel"
   ],
-  "raison": "IA sans article exploitable (265 titres collectes)",
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Guyane : jusqu’à 15 000 euros d’aide par exploitation pour faire face à la séche",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Occitanie : des dessins d’enfants transformés en fèves de porcelaine par un boul",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Morvan : la remorque Maxicargo électrique, une invention made in France qui révo",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+  "raison": "IA sans article exploitable (272 titres collectes)"
 }
