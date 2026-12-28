@@ -1,51 +1,32 @@
 {
-  "date": "2026-12-28T06:35:25.331Z",
-  "edition": "7 h",
-  "fluxTotal": 116,
-  "fluxActifs": 113,
+  "date": "2026-12-28T14:08:45.232Z",
+  "edition": "17 h",
+  "fluxTotal": 128,
+  "fluxActifs": 127,
   "fluxMorts": [
-    "https://news.google.com/rss/search?q=recrutement+France+OR+embauche+re",
-    "https://www.dna.fr/rss",
     "https://www.fftri.com/actualite/feed/"
   ],
-  "nouveauxArticles": 0,
-  "articlesTotal": 37,
-  "photosArticles": 34,
-  "rubriquesVides": [],
+  "nouveauxArticles": 14,
+  "articlesTotal": 38,
+  "photosArticles": 33,
+  "illustrationsIA": 30,
   "gatesNiveau1": [],
+  "rubriquesVides": [],
   "titresEcartes": [
     "[france] Quels sont les bienfaits de la noix de muscade ?",
-    "[france] Oubliez les boules de Noël ! Cet accessoire méconnu les remplace et fait sensation auprès ",
-    "[regions] La loutre d'Europe fait son retour en Alsace, et c'est grâce à ses crottes qu'on le sait -",
-    "[europe] L'Italie craint une augmentation de la pression migratoire depuis la Libye - RFI",
-    "[europe] 12/27/26 - Le Centrisme",
+    "[france] Cannabis, coca&#xEF;ne&#x2026; Les laboratoires clandestins se multiplient dans les commun",
+    "[regions] Ciguatera : en Martinique, les pêcheurs confrontés à la méfiance des consommateurs dénonce",
+    "[regions] Le glacier Toscani prépare sa deuxième boutique de glaces artisanales à Strasbourg - jds.f",
+    "[europe] Les Pays-Bas interdisent la vente d’un lot de poivrons marocains - Bladi.net",
     "[sport] Sport: Paul Seixas a été élu «Champion des champions France 2026» - Cyclism'Actu",
-    "[innovation] L'&#xE9;pop&#xE9;e du poulet",
-    "[ecologie] M&#xE9;t&#xE9;o France 2 du Lundi 28 d&#xE9;cembre 2026 &#xE0; 03h05",
-    "[ecologie] Que faire de votre sapin après les fêtes ? A Besançon, où et comment jeter son arbre de No",
+    "[innovation] B-noodle : cette batterie comestible en forme de nouille pourrait révolutionner les implan",
+    "[innovation] Étoiles à neutrons : le futur télescope Einstein pourrait capter un phénomène jamais confi",
+    "[ecologie] Une jeune baleine morte s'est &#xE9;chou&#xE9;e sur la plage de Bidart, dans les Pyr&#xE9;",
     "[sante] RDC-Ebola: le premier essai clinique mondial pour un vaccin contre la Bundibugyo - Abidjan",
-    "[sante] Angèle Malâtre-Lansac : « En dix ans, le sujet de la santé mentale, qui était tabou, s’est",
-    "[solidarite] Camp des Milles et Auschwitz-Birkenau : un parcours mémoriel pour les filleuls Télémaque",
-    "[culture] PORTRAIT. À 14 ans, ce collégien collectionne les trésors rares de son idole Napoléon : &q",
-    "[culture] À Bethléem, la Vierge Marie recoiffée d'un keffieh sur la barrière de séparation entre Isr",
-    "[insolite] Côte d’Ivoire : Les images du concert du rappeur Tiakola, stoppé après des évanouissements"
-  ],
-  "raison": "IA sans article exploitable (266 titres collectes)",
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Bretagne : après l'Alsace, la Bretagne veut aussi son couple de Playmobil en cos",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Millam : la restauration de la « petite cathédrale des Flandres » entre dans une",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[sante] La lumière rouge, une piste prometteuse contre le déclin cognitif",
+    "[solidarite] Outre-Mer - En Nouvelle-Calédonie, des centaines de convives réunis pour un réveillon soli",
+    "[culture] La malédiction des batteurs de “Spinal Tap” démentie par la science",
+    "[culture] Les Notes des partants du Quinté+ de ce dimanche 27 décembre - Equidia",
+    "[insolite] \"C'était comme un frère\" : à Nantes, l'hommage émouvant pour la mort de Romuald, sans-abri"
+  ]
 }
