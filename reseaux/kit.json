@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "visuels": [
     {
-      "titre": "basket : les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans un remake des finales NBA",
-      "rubrique": "sport",
+      "titre": "Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique",
+      "rubrique": "solidarite",
       "source": "France Info",
-      "imagePath": "static/reseaux/2026-12-27.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-27.jpg",
-      "altText": "Illustration Un bien fou : Basket : les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans un remake des finales NBA",
+      "imagePath": "static/reseaux/2026-12-28.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-28.jpg",
+      "altText": "Illustration Un bien fou : Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique",
       "legendes": {
-        "linkedin": "☀️ Sport — une bonne nouvelle vérifiée.\n\n« Basket : les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans un remake des finales NBA »\n\nLes Spurs de Victor Wembanyama ont remporté une victoire décisive face aux New York Knicks.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Basket : les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans un remake des finales NBA\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Basket : les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans un remake des finales NBA\n\nLes Spurs de Victor Wembanyama ont remporté une victoire décisive face aux New York Knicks.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Solidarité — une bonne nouvelle vérifiée.\n\n« Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique »\n\nLe village breton de Tréguier a été distingué par l'Organisation des Nations unies pour ses efforts en matière de tourisme durable.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique\n\nLe village breton de Tréguier a été distingué par l'Organisation des Nations unies pour ses efforts en matière de tourisme durable.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Guadeloupe : Noël en musique avec le Nwel Kaz an Kaz à Bouillante",
-      "rubrique": "culture",
-      "source": "La 1ère France Info Guadeloupe",
-      "imagePath": "static/reseaux/2026-12-27-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-27-2.jpg",
-      "altText": "Illustration Un bien fou : Guadeloupe : Noël en musique avec le Nwel Kaz an Kaz à Bouillante",
+      "titre": "Massangis : le vent et le soleil font la richesse d'une commune bourguignonne",
+      "rubrique": "ecologie",
+      "source": "L'Yonne Républicaine",
+      "imagePath": "static/reseaux/2026-12-28-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-28-2.jpg",
+      "altText": "Illustration Un bien fou : Massangis : le vent et le soleil font la richesse d'une commune bourguignonne",
       "legendes": {
-        "linkedin": "☀️ Culture — une bonne nouvelle vérifiée.\n\n« Guadeloupe : Noël en musique avec le Nwel Kaz an Kaz à Bouillante »\n\nLe quartier de Monchy à Bouillante a vibré au rythme des cantiques traditionnels.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Guadeloupe : Noël en musique avec le Nwel Kaz an Kaz à Bouillante\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Guadeloupe : Noël en musique avec le Nwel Kaz an Kaz à Bouillante\n\nLe quartier de Monchy à Bouillante a vibré au rythme des cantiques traditionnels.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Massangis : le vent et le soleil font la richesse d'une commune bourguignonne »\n\nLa commune de Massangis, en Bourgogne, mise sur les énergies renouvelables pour dynamiser son économie locale.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Massangis : le vent et le soleil font la richesse d'une commune bourguignonne\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Massangis : le vent et le soleil font la richesse d'une commune bourguignonne\n\nLa commune de Massangis, en Bourgogne, mise sur les énergies renouvelables pour dynamiser son économie locale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Italie : une commune envisage de reconnaître des droits aux abeilles, une première en Europe",
-      "rubrique": "europe",
-      "source": "Huffington Post",
-      "imagePath": "static/reseaux/2026-12-27-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-27-3.jpg",
-      "altText": "Illustration Un bien fou : Italie : une commune envisage de reconnaître des droits aux abeilles, une première en Europe",
+      "titre": "paracétamol : une usine en Isère relance la production française du médicament",
+      "rubrique": "sante",
+      "source": "France 3 Régions",
+      "imagePath": "static/reseaux/2026-12-28-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-28-3.jpg",
+      "altText": "Illustration Un bien fou : Paracétamol : une usine en Isère relance la production française du médicament",
       "legendes": {
-        "linkedin": "☀️ Europe — une bonne nouvelle vérifiée.\n\n« Italie : une commune envisage de reconnaître des droits aux abeilles, une première en Europe »\n\nLa commune italienne de Nonantola pourrait devenir la première en Europe à accorder des droits juridiques aux abeilles.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Italie : une commune envisage de reconnaître des droits aux abeilles, une première en Europe\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Italie : une commune envisage de reconnaître des droits aux abeilles, une première en Europe\n\nLa commune italienne de Nonantola pourrait devenir la première en Europe à accorder des droits juridiques aux abeilles.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Paracétamol : une usine en Isère relance la production française du médicament »\n\nUne usine située en Isère va produire du paracétamol « made in France » dès juillet 2027.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Paracétamol : une usine en Isère relance la production française du médicament\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Paracétamol : une usine en Isère relance la production française du médicament\n\nUne usine située en Isère va produire du paracétamol « made in France » dès juillet 2027.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
