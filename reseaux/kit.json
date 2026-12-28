@@ -13,7 +13,11 @@
         "x": "Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique\n\nLe village breton de Tréguier a été distingué par l'Organisation des Nations unies pour ses efforts en matière de tourisme durable.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Massangis : le vent et le soleil font la richesse d'une commune bourguignonne",
@@ -27,7 +31,11 @@
         "x": "Massangis : le vent et le soleil font la richesse d'une commune bourguignonne\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Massangis : le vent et le soleil font la richesse d'une commune bourguignonne\n\nLa commune de Massangis, en Bourgogne, mise sur les énergies renouvelables pour dynamiser son économie locale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "paracétamol : une usine en Isère relance la production française du médicament",
@@ -41,7 +49,11 @@
         "x": "Paracétamol : une usine en Isère relance la production française du médicament\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Paracétamol : une usine en Isère relance la production française du médicament\n\nUne usine située en Isère va produire du paracétamol « made in France » dès juillet 2027.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
