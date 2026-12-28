@@ -901,7 +901,7 @@
   .av-arch { color:#ffe9cf; } .av-psst { color:#a9b8c9; }
   @media (min-width:1240px){
     .avent { position:fixed; right:16px; left:auto; top:68px; width:256px; max-width:calc(100vw - 36px); max-height:calc(100vh - 92px); overflow-y:auto; margin:0; padding:14px 10px 12px; border-radius:14px; z-index:60; background:linear-gradient(185deg,#16304f 0%,#1d3a5e 55%,#25476e 100%); border:2px solid #0e2036; box-shadow:0 14px 40px rgba(10,20,35,.35), 0 0 60px rgba(248,196,145,.22); }
-    body { padding-right:300px; } /* GO Tony 05/12 : rail droit réservé au calendrier, articles recentrés */
+    body.avent-on { padding-right:300px; } /* GO Tony 05/12 : rail droit réservé au calendrier, articles recentrés */
     .av-halo { width:420px; height:240px; top:-90px; background:radial-gradient(ellipse at center, rgba(255,220,160,.4) 0%, rgba(255,232,205,.14) 45%, rgba(255,232,205,0) 70%); }
     .av-brand .av-logo { width:36px; height:36px; }
     .av-name .av-n1 { font-size:16px; color:#fff; }
@@ -944,7 +944,7 @@
   .av-spark { opacity:.3; }
   /* ===== AVENT 2026 : mobile/tablette — mini-calendrier épinglé à droite, mitoyen aux articles (variante B, GO Tony 05/12) ===== */
   @media (max-width:1239px){
-    body { padding-right:132px; } /* rail droit réservé au mini-calendrier : articles recentrés, mitoyens */
+    body.avent-on { padding-right:132px; } /* rail droit réservé au mini-calendrier : articles recentrés, mitoyens */
     .avent { position:fixed; right:6px; top:44px; left:auto; width:124px; margin:0; padding:8px 6px 7px; max-width:none; max-height:calc(100vh - 58px); overflow-y:auto; border-radius:12px; z-index:60; }
     .av-halo { width:220px; height:130px; top:-60px; }
     .av-brand { gap:6px; }
@@ -1692,6 +1692,7 @@ try {
   if (!noel && (aujourdhui < debut || aujourdhui > finAvent)) return;
   if (aujourdhui > dateVal(2026,12,25)) return; // 26/12 et apres : bloc hidden, zero trace
   bloc.hidden = false;
+  document.body.classList.add('avent-on');
   if (noel){
     var bootNoel = function(){ try{ __ubfAvxRender(bloc); }catch(e){ try{ __ubfAvxFallback(bloc); }catch(e2){} } };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bootNoel);
