@@ -1,34 +1,56 @@
 {
-  "date": "2026-12-28T16:50:33.751Z",
-  "edition": "17 h",
-  "fluxTotal": 126,
-  "fluxActifs": 123,
+  "date": "2026-12-29T06:36:52.756Z",
+  "edition": "7 h",
+  "fluxTotal": 120,
+  "fluxActifs": 117,
   "fluxMorts": [
+    "https://www.estrepublicain.fr/rss",
     "https://www.fftri.com/actualite/feed/",
-    "https://www.directvelo.com/feed",
-    "https://trustmyscience.com/feed/"
+    "https://news.google.com/rss/search?q=decouverte+medicale+OR+essai+prom"
   ],
-  "nouveauxArticles": 9,
-  "articlesTotal": 39,
-  "photosArticles": 39,
-  "illustrationsIA": 36,
+  "nouveauxArticles": 11,
+  "articlesTotal": 36,
+  "photosArticles": 36,
+  "illustrationsIA": 32,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Quels sont les bienfaits de la noix de muscade ?",
-    "[france] Racisme en France: de Marseille à Trappes, la marche contre les discriminations prend fin",
-    "[regions] Meurthe-et-Moselle. Le corps repêché est « très probalement » celui de Joy : ce qu'il faut",
-    "[europe] Bpost : 350 distributeurs maintenus en 2027 - Libnanews",
+    "[france] \"On est sur un sujet de s&#xE9;curit&#xE9; routi&#xE8;re\"&#xA0;: les places de parking int",
+    "[regions] Auvergne-Rhône-Alpes peine à convaincre avec une nouvelle tarification minimum à 4€ l'unit",
+    "[europe] Des lieux, des vies: en Italie, des cours de langue pour les enfants suisses d'origine ita",
     "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
-    "[sport] Élite. « On aurait mérité de valider ça par une victoire » : Le Mans prend le derby, Chole",
-    "[innovation] Fertilité féminine : peut-on ralentir l’horloge biologique ?",
-    "[innovation] « You vs. The Universe » : un simulateur en ligne vous confronte à un astéroïde ou à une t",
+    "[sport] ATHLE.FR | Agathe Guillemot : « J’avance sur le bon chemin » - Fédération Française d'Athl",
+    "[innovation] Après 20 ans d’observations de Hubble, les astronomes découvrent ce que cache cette étrang",
+    "[ecologie] M&#xE9;t&#xE9;o France 2 du Mardi 29 d&#xE9;cembre 2026 &#xE0; 04h10",
     "[ecologie] Intransigeante avec HugoDécrypte, aveugle face à CNews&#160;: le pluralisme à deux vitesse",
-    "[sante] Le sommeil est-il meilleur quand il est partagé ?",
-    "[solidarite] SERAPHIN OBSERVE DES ORQUES EN NORVEGE",
-    "[solidarite] Toute l’info en 2 minutes : Les Etats-Unis frappent Cuba, une fillette meurt dans un manèg",
-    "[culture] De Bach à Taylor Swift, mieux apprécier la musique grâce aux maths",
-    "[insolite] Réveillon du Nouvel An 2027 à Paris : les soirées insolites en Ile-de-France - Sortir à Pa",
-    "[insolite] La France a un incroyable talent 2026 : Kader Bueno révèle comment il va dépenser ses 100 "
-  ]
+    "[sante] En Ouganda, les dérives des hôpitaux privés soutenus par l’Europe",
+    "[solidarite] Baromètre de l&#8217;engagement 2026 : des bénévoles Restos fidèles et mobilisés",
+    "[solidarite] EVA VISITE LONDRES",
+    "[culture] “Cette histoire est universelle” : sur France 3, voyage avec trois jeunes dans le pays de ",
+    "[insolite] « Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à ",
+    "[insolite] Top 14. Deux 50:22 annihilés par des ramasseurs de balle… La séquence insolite du match en"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "Outre-mer : Fort-de-France distribue des repas de fête aux sans-abri pour Noël",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "insolite : un chaton retrouvé sain et sauf au péage de l’A10 à Sorigny",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "Découvrir l'Europe autrement : des villages méconnus à explorer",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }
