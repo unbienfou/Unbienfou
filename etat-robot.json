@@ -1,56 +1,34 @@
 {
-  "date": "2026-12-29T06:36:52.756Z",
-  "edition": "7 h",
-  "fluxTotal": 120,
-  "fluxActifs": 117,
+  "date": "2026-12-29T13:31:17.354Z",
+  "edition": "17 h",
+  "fluxTotal": 129,
+  "fluxActifs": 126,
   "fluxMorts": [
-    "https://www.estrepublicain.fr/rss",
+    "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=decouverte+medicale+OR+essai+prom"
   ],
-  "nouveauxArticles": 11,
-  "articlesTotal": 36,
-  "photosArticles": 36,
-  "illustrationsIA": 32,
+  "nouveauxArticles": 6,
+  "articlesTotal": 35,
+  "photosArticles": 35,
+  "illustrationsIA": 33,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Quels sont les bienfaits de la noix de muscade ?",
-    "[france] \"On est sur un sujet de s&#xE9;curit&#xE9; routi&#xE8;re\"&#xA0;: les places de parking int",
-    "[regions] Auvergne-Rhône-Alpes peine à convaincre avec une nouvelle tarification minimum à 4€ l'unit",
-    "[europe] Des lieux, des vies: en Italie, des cours de langue pour les enfants suisses d'origine ita",
-    "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
-    "[sport] ATHLE.FR | Agathe Guillemot : « J’avance sur le bon chemin » - Fédération Française d'Athl",
-    "[innovation] Après 20 ans d’observations de Hubble, les astronomes découvrent ce que cache cette étrang",
-    "[ecologie] M&#xE9;t&#xE9;o France 2 du Mardi 29 d&#xE9;cembre 2026 &#xE0; 04h10",
-    "[ecologie] Intransigeante avec HugoDécrypte, aveugle face à CNews&#160;: le pluralisme à deux vitesse",
-    "[sante] En Ouganda, les dérives des hôpitaux privés soutenus par l’Europe",
-    "[solidarite] Baromètre de l&#8217;engagement 2026 : des bénévoles Restos fidèles et mobilisés",
-    "[solidarite] EVA VISITE LONDRES",
-    "[culture] “Cette histoire est universelle” : sur France 3, voyage avec trois jeunes dans le pays de ",
-    "[insolite] « Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à ",
-    "[insolite] Top 14. Deux 50:22 annihilés par des ramasseurs de balle… La séquence insolite du match en"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Outre-mer : Fort-de-France distribue des repas de fête aux sans-abri pour Noël",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "insolite : un chaton retrouvé sain et sauf au péage de l’A10 à Sorigny",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Découvrir l'Europe autrement : des villages méconnus à explorer",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[france] La doyenne connue des Fran&#xE7;ais, Madeleine Dellamonica, est morte &#xE0; 114&#xA0;ans",
+    "[regions] &quot;L&apos;objectif c&apos;est d&apos;avoir 50 poches par jour pour soigner les patients",
+    "[regions] Petralba - Timothée est né sur l'amulance des pompiers de Ponte-Leccia - Corse Net Infos",
+    "[europe] Des milliers de manifestants affrontent la police à Santiago contre la pollution du fleuve",
+    "[sport] TOUR DE LA PLANÈTE BAD – Lundi 21 décembre",
+    "[innovation] Quelle invention vient de votre département ? Découvrez-le avec cette carte de France des ",
+    "[innovation] À 80 ans, cet ancien gendarme, motard et pilote d’avion, a inventé l’Aquasun à Saint-Nazai",
+    "[ecologie] Marine Le Pen aime les chats, mais le RN vote pour l’élevage intensif : l’extrême droite e",
+    "[sante] Des retrait&#xE9;s expuls&#xE9;s de leur r&#xE9;sidence seniors",
+    "[sante] Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs",
+    "[solidarite] Yvelines : les clubs sportifs face au défi du bénévolat - mesinfos",
+    "[culture] Diffuser la culture coréenne, de la K-pop au patrimoine et au tourisme. - Vietnam.vn",
+    "[culture] Beaumont-de-Lomagne. Le marché des Lutins connaît un beau succès à Lestonnac - ladepeche.f",
+    "[insolite] Il passe un Noël improbable, piégé sur un îlot au milieu du fleuve à cause de la montée de"
+  ]
 }
