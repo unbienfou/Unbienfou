@@ -13,7 +13,11 @@
         "x": "Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027\n\nL’Université Côte d’Azur passe à l’autoconsommation collective avec une extension majeure de son parc solaire.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville",
@@ -27,7 +31,11 @@
         "x": "Des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville\n\nQuatre bénévoles ont été mis à l’honneur pour leur dévouement exceptionnel dans une association locale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis",
@@ -41,7 +49,11 @@
         "x": "Écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis\n\nDes chercheurs explorent une méthode prometteuse pour restaurer les récifs coralliens endommagés.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
