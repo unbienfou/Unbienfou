@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "visuels": [
     {
-      "titre": "Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique",
-      "rubrique": "solidarite",
-      "source": "France Info",
-      "imagePath": "static/reseaux/2026-12-28.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-28.jpg",
-      "altText": "Illustration Un bien fou : Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique",
-      "legendes": {
-        "linkedin": "☀️ Solidarité — une bonne nouvelle vérifiée.\n\n« Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique »\n\nLe village breton de Tréguier a été distingué par l'Organisation des Nations unies pour ses efforts en matière de tourisme durable.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Tréguier, le village touristique récompensé par l'ONU pour son engagement écologique\n\nLe village breton de Tréguier a été distingué par l'Organisation des Nations unies pour ses efforts en matière de tourisme durable.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
-      },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
-    },
-    {
-      "titre": "Massangis : le vent et le soleil font la richesse d'une commune bourguignonne",
+      "titre": "Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027",
       "rubrique": "ecologie",
-      "source": "L'Yonne Républicaine",
-      "imagePath": "static/reseaux/2026-12-28-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-28-2.jpg",
-      "altText": "Illustration Un bien fou : Massangis : le vent et le soleil font la richesse d'une commune bourguignonne",
+      "source": "Petites Affiches",
+      "imagePath": "static/reseaux/2026-12-29.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-29.jpg",
+      "altText": "Illustration Un bien fou : Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027",
       "legendes": {
-        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Massangis : le vent et le soleil font la richesse d'une commune bourguignonne »\n\nLa commune de Massangis, en Bourgogne, mise sur les énergies renouvelables pour dynamiser son économie locale.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Massangis : le vent et le soleil font la richesse d'une commune bourguignonne\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Massangis : le vent et le soleil font la richesse d'une commune bourguignonne\n\nLa commune de Massangis, en Bourgogne, mise sur les énergies renouvelables pour dynamiser son économie locale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027 »\n\nL’Université Côte d’Azur passe à l’autoconsommation collective avec une extension majeure de son parc solaire.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027\n\nL’Université Côte d’Azur passe à l’autoconsommation collective avec une extension majeure de son parc solaire.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "paracétamol : une usine en Isère relance la production française du médicament",
-      "rubrique": "sante",
-      "source": "France 3 Régions",
-      "imagePath": "static/reseaux/2026-12-28-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-28-3.jpg",
-      "altText": "Illustration Un bien fou : Paracétamol : une usine en Isère relance la production française du médicament",
+      "titre": "des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville",
+      "rubrique": "solidarite",
+      "source": "Ouest-France",
+      "imagePath": "static/reseaux/2026-12-29-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-29-2.jpg",
+      "altText": "Illustration Un bien fou : Des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville",
       "legendes": {
-        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Paracétamol : une usine en Isère relance la production française du médicament »\n\nUne usine située en Isère va produire du paracétamol « made in France » dès juillet 2027.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Paracétamol : une usine en Isère relance la production française du médicament\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Paracétamol : une usine en Isère relance la production française du médicament\n\nUne usine située en Isère va produire du paracétamol « made in France » dès juillet 2027.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Solidarité — une bonne nouvelle vérifiée.\n\n« Des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville »\n\nQuatre bénévoles ont été mis à l’honneur pour leur dévouement exceptionnel dans une association locale.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville\n\nQuatre bénévoles ont été mis à l’honneur pour leur dévouement exceptionnel dans une association locale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
+    },
+    {
+      "titre": "écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis",
+      "rubrique": "innovation",
+      "source": "Pour la Science",
+      "imagePath": "static/reseaux/2026-12-29-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-29-3.jpg",
+      "altText": "Illustration Un bien fou : Écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis",
+      "legendes": {
+        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« Écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis »\n\nDes chercheurs explorent une méthode prometteuse pour restaurer les récifs coralliens endommagés.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis\n\nDes chercheurs explorent une méthode prometteuse pour restaurer les récifs coralliens endommagés.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+      },
+      "publie": false
     }
   ]
 }
