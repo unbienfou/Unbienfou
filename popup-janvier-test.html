@@ -3,49 +3,71 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Pop-up Bonne année janvier 2027 — Un bien fou (maquette test)</title>
+<title>Pop-up Bonne année janvier 2027 — Un bien fou (maquette test v2)</title>
 <style>
-  :root{--creme:#fffaf2;--cadre:#f0dfc2;--kicker:#e88a6a;--l2:#e8a06a;--brun:#1c1917;--blanc:#fffdf8}
+  :root{--creme:#fffaf2;--cadre:#f0dfc2;--kicker:#e88a6a;--l2:#e8a06a;--brun:#1c1917;--blanc:#fffdf8;--vert:#6d8f68}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:#3a332c;font-family:Georgia,serif}
+  body{background:radial-gradient(1200px 600px at 50% 20%,#4a3b2c,#3a332c);font-family:Georgia,serif}
   .backdrop{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;position:relative}
-  .backdrop .note{position:absolute;top:14px;left:0;right:0;text-align:center;color:#d9cbb8;font-family:Helvetica,Arial,sans-serif;font-size:12px}
-  .popup{background:var(--creme);border:2px solid var(--cadre);border-radius:26px;max-width:430px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow:hidden;position:relative}
-  .close{position:absolute;top:12px;right:14px;background:none;border:none;font-size:22px;color:#a98f6f;cursor:pointer;font-family:Helvetica,Arial,sans-serif}
-  .inner{padding:30px 28px 26px;text-align:center}
-  .cac{width:110px;height:110px;margin:0 auto 6px;display:block}
-  .k{color:var(--kicker);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-family:Helvetica,Arial,sans-serif;font-weight:700}
-  h1{font-size:30px;line-height:1.15;margin:8px 0 10px;color:var(--brun)}
-  .msg{font-size:15.5px;color:#4a4238;line-height:1.5;margin-bottom:18px}
-  .news{background:var(--blanc);border:2px solid var(--cadre);border-radius:16px;padding:16px;margin-bottom:16px;text-align:left}
+  .backdrop .note{position:absolute;top:14px;left:0;right:0;text-align:center;color:#d9cbb8;font-family:Helvetica,Arial,sans-serif;font-size:12px;z-index:5}
+  .popup{background:var(--creme);border:2px solid var(--cadre);border-radius:30px;max-width:440px;width:100%;box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden;position:relative;animation:pop .55s cubic-bezier(.18,.89,.32,1.28) both}
+  @keyframes pop{from{transform:scale(.86) translateY(18px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}
+  .close{position:absolute;top:14px;right:16px;background:rgba(255,253,248,.9);border:none;font-size:20px;color:#a98f6f;cursor:pointer;font-family:Helvetica,Arial,sans-serif;width:36px;height:36px;border-radius:50%;line-height:1}
+  .hero{position:relative;padding:34px 28px 18px;text-align:center;overflow:hidden;background:radial-gradient(320px 220px at 50% 30%,#fde8cf 0%,#f8c491 55%,rgba(248,196,145,0) 72%)}
+  .garland{position:absolute;top:0;left:0;right:0;height:22px}
+  .halo{width:150px;height:150px;margin:0 auto;border-radius:50%;background:radial-gradient(circle,#fff8ea 0%,#fde8cf 60%,rgba(253,232,207,0) 75%);display:flex;align-items:center;justify-content:center;animation:float 3.5s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .halo img{width:104px;height:104px;filter:drop-shadow(0 6px 10px rgba(138,101,71,.28))}
+  .k{color:var(--kicker);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-family:Helvetica,Arial,sans-serif;font-weight:700}
+  h1{font-size:33px;line-height:1.1;margin:10px 0 2px;color:var(--brun)}
+  h1 .an{background:linear-gradient(120deg,#e88a6a,#e8a06a 60%,#f0a56a);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+  .msg{font-size:15px;color:#4a4238;line-height:1.5;margin:10px auto 18px;max-width:330px}
+  .inner{padding:0 22px 22px;text-align:center}
+  .news{background:var(--blanc);border:1.5px solid var(--cadre);border-left:4px solid var(--l2);border-radius:16px;padding:15px 16px;margin-bottom:14px;text-align:left;box-shadow:0 6px 18px rgba(28,25,23,.06)}
   .news .nk{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--l2);font-family:Helvetica,Arial,sans-serif;font-weight:700;margin-bottom:6px}
-  .news .nt{font-size:16px;line-height:1.35;font-weight:700;color:var(--brun)}
-  .news a{display:inline-block;margin-top:10px;color:var(--l2);font-weight:700;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:14px}
-  .sub{background:var(--brun);border-radius:16px;padding:18px}
+  .news .nt{font-size:15.5px;line-height:1.35;font-weight:700;color:var(--brun)}
+  .news a{display:inline-block;margin-top:9px;color:var(--l2);font-weight:700;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:13.5px}
+  .sub{background:linear-gradient(140deg,#2a241e,#1c1917);border-radius:18px;padding:18px;position:relative;overflow:hidden}
+  .sub .soleil{position:absolute;top:-30px;right:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,rgba(232,160,106,.35),rgba(232,160,106,0) 70%)}
   .sub .sk{color:var(--l2);font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-family:Helvetica,Arial,sans-serif;font-weight:700}
-  .sub p{color:var(--creme);font-size:14px;margin:8px 0 12px;font-family:Helvetica,Arial,sans-serif}
+  .sub p{color:#e6d8c4;font-size:13.5px;margin:8px 0 12px;font-family:Helvetica,Arial,sans-serif}
   .sub input{width:100%;border:none;border-radius:999px;padding:12px 16px;font-size:14px;margin-bottom:10px}
-  .sub button{width:100%;background:var(--kicker);color:#fff;border:none;border-radius:999px;padding:13px;font-size:15px;font-weight:700;cursor:pointer}
-  .sub .mini{color:#d9cbb8;font-size:11px;margin-top:10px;font-family:Helvetica,Arial,sans-serif}
-  .foot{border-top:1px solid var(--cadre);padding:12px;text-align:center;font-size:10px;letter-spacing:.14em;color:#a98f6f;font-family:Helvetica,Arial,sans-serif}
+  .sub button{width:100%;background:linear-gradient(120deg,#e88a6a,#e8a06a);color:#fff;border:none;border-radius:999px;padding:13px;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 8px 18px rgba(232,138,106,.4);transition:transform .15s}
+  .sub button:hover{transform:translateY(-2px)}
+  .sub .mini{color:#b7a690;font-size:11px;margin-top:10px;font-family:Helvetica,Arial,sans-serif}
+  .foot{border-top:1px solid var(--cadre);padding:12px;text-align:center;font-size:10px;letter-spacing:.16em;color:#a98f6f;font-family:Helvetica,Arial,sans-serif;background:var(--blanc)}
+  .conf{position:absolute;top:-12px;font-size:13px;animation:fall linear infinite;opacity:.9}
+  @keyframes fall{0%{transform:translateY(-10px) rotate(0)}100%{transform:translateY(560px) rotate(360deg)}}
 </style>
 </head>
 <body>
 <div class="backdrop">
-  <div class="note">&#129514; MAQUETTE TEST — pop-up « Bonne ann&eacute;e » janvier 2027 (visible ici en permanence ; en production : 1 affichage/jour, retrait apr&egrave;s le 31/01)</div>
+  <div class="note">&#129514; MAQUETTE TEST v2 — pop-up « Bonne ann&eacute;e » janvier 2027 (en production : 1 affichage/jour, retrait apr&egrave;s le 31/01)</div>
   <div class="popup">
     <button class="close" aria-label="Fermer">&times;</button>
-    <div class="inner">
-      <img class="cac" src="/static/newsletter/cactus.png" alt="Le cactus d'Un bien fou"/>
+    <div class="hero">
+      <svg class="garland" viewBox="0 0 440 22" preserveAspectRatio="none">
+        <path d="M0 0 Q 30 22 60 1 T 120 1 T 180 1 T 240 1 T 300 1 T 360 1 T 420 1 L 440 0 440 4 0 4Z" fill="#f0dfc2" opacity=".55"/>
+        <circle cx="40" cy="14" r="4" fill="#e88a6a"/><circle cx="110" cy="15" r="4" fill="#8aa882"/><circle cx="180" cy="14" r="4" fill="#e8a06a"/><circle cx="250" cy="15" r="4" fill="#e88a6a"/><circle cx="320" cy="14" r="4" fill="#8aa882"/><circle cx="390" cy="15" r="4" fill="#e8a06a"/>
+      </svg>
+      <span class="conf" style="left:12%;animation-duration:7s;color:#e88a6a">&#10022;</span>
+      <span class="conf" style="left:30%;animation-duration:9s;color:#8aa882">&#10023;</span>
+      <span class="conf" style="left:55%;animation-duration:8s;color:#e8a06a">&#10022;</span>
+      <span class="conf" style="left:74%;animation-duration:10s;color:#e88a6a">&#10023;</span>
+      <span class="conf" style="left:90%;animation-duration:6.5s;color:#f0a56a">&#10022;</span>
+      <div class="halo"><img src="/static/newsletter/cactus.png" alt="Le cactus d'Un bien fou"/></div>
       <div class="k">De la part du m&eacute;dia positif</div>
-      <h1>Bonne ann&eacute;e 2027 ☀️</h1>
-      <p class="msg">Le cactus vous a apport&eacute; une bonne nouvelle pour bien commencer l'ann&eacute;e. Il en apportera une chaque matin, toute l'ann&eacute;e.</p>
+      <h1>Bonne ann&eacute;e <span class="an">2027</span> ☀️</h1>
+      <p class="msg">Le cactus arrive avec une bonne nouvelle sous le bras. Il en apportera une chaque matin, toute l'ann&eacute;e.</p>
+    </div>
+    <div class="inner">
       <div class="news">
         <div class="nk">☀️ La bonne nouvelle du jour</div>
-        <div class="nt" id="newsTitle">Bretagne : le chanvre, une fili&egrave;re agricole d'avenir pour une culture plus r&eacute;siliente &agrave; l'eau</div>
+        <div class="nt">Bretagne : le chanvre, une fili&egrave;re agricole d'avenir pour une culture plus r&eacute;siliente &agrave; l'eau</div>
         <a href="#" onclick="return false">La lire &rarr;</a>
       </div>
       <div class="sub">
+        <div class="soleil"></div>
         <div class="sk">Et chaque matin dans votre bo&icirc;te mail</div>
         <p>Deux &eacute;ditions par jour, 7 h et 17 h. 100 % gratuit.</p>
         <input placeholder="Votre adresse email"/>
