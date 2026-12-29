@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pop-up Bonne année janvier 2027 — Un bien fou (maquette test)</title>
+<style>
+  :root{--creme:#fffaf2;--cadre:#f0dfc2;--kicker:#e88a6a;--l2:#e8a06a;--brun:#1c1917;--blanc:#fffdf8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#3a332c;font-family:Georgia,serif}
+  .backdrop{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;position:relative}
+  .backdrop .note{position:absolute;top:14px;left:0;right:0;text-align:center;color:#d9cbb8;font-family:Helvetica,Arial,sans-serif;font-size:12px}
+  .popup{background:var(--creme);border:2px solid var(--cadre);border-radius:26px;max-width:430px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow:hidden;position:relative}
+  .close{position:absolute;top:12px;right:14px;background:none;border:none;font-size:22px;color:#a98f6f;cursor:pointer;font-family:Helvetica,Arial,sans-serif}
+  .inner{padding:30px 28px 26px;text-align:center}
+  .cac{width:110px;height:110px;margin:0 auto 6px;display:block}
+  .k{color:var(--kicker);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-family:Helvetica,Arial,sans-serif;font-weight:700}
+  h1{font-size:30px;line-height:1.15;margin:8px 0 10px;color:var(--brun)}
+  .msg{font-size:15.5px;color:#4a4238;line-height:1.5;margin-bottom:18px}
+  .news{background:var(--blanc);border:2px solid var(--cadre);border-radius:16px;padding:16px;margin-bottom:16px;text-align:left}
+  .news .nk{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--l2);font-family:Helvetica,Arial,sans-serif;font-weight:700;margin-bottom:6px}
+  .news .nt{font-size:16px;line-height:1.35;font-weight:700;color:var(--brun)}
+  .news a{display:inline-block;margin-top:10px;color:var(--l2);font-weight:700;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:14px}
+  .sub{background:var(--brun);border-radius:16px;padding:18px}
+  .sub .sk{color:var(--l2);font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-family:Helvetica,Arial,sans-serif;font-weight:700}
+  .sub p{color:var(--creme);font-size:14px;margin:8px 0 12px;font-family:Helvetica,Arial,sans-serif}
+  .sub input{width:100%;border:none;border-radius:999px;padding:12px 16px;font-size:14px;margin-bottom:10px}
+  .sub button{width:100%;background:var(--kicker);color:#fff;border:none;border-radius:999px;padding:13px;font-size:15px;font-weight:700;cursor:pointer}
+  .sub .mini{color:#d9cbb8;font-size:11px;margin-top:10px;font-family:Helvetica,Arial,sans-serif}
+  .foot{border-top:1px solid var(--cadre);padding:12px;text-align:center;font-size:10px;letter-spacing:.14em;color:#a98f6f;font-family:Helvetica,Arial,sans-serif}
+</style>
+</head>
+<body>
+<div class="backdrop">
+  <div class="note">&#129514; MAQUETTE TEST — pop-up « Bonne ann&eacute;e » janvier 2027 (visible ici en permanence ; en production : 1 affichage/jour, retrait apr&egrave;s le 31/01)</div>
+  <div class="popup">
+    <button class="close" aria-label="Fermer">&times;</button>
+    <div class="inner">
+      <img class="cac" src="/static/newsletter/cactus.png" alt="Le cactus d'Un bien fou"/>
+      <div class="k">De la part du m&eacute;dia positif</div>
+      <h1>Bonne ann&eacute;e 2027 ☀️</h1>
+      <p class="msg">Le cactus vous a apport&eacute; une bonne nouvelle pour bien commencer l'ann&eacute;e. Il en apportera une chaque matin, toute l'ann&eacute;e.</p>
+      <div class="news">
+        <div class="nk">☀️ La bonne nouvelle du jour</div>
+        <div class="nt" id="newsTitle">Bretagne : le chanvre, une fili&egrave;re agricole d'avenir pour une culture plus r&eacute;siliente &agrave; l'eau</div>
+        <a href="#" onclick="return false">La lire &rarr;</a>
+      </div>
+      <div class="sub">
+        <div class="sk">Et chaque matin dans votre bo&icirc;te mail</div>
+        <p>Deux &eacute;ditions par jour, 7 h et 17 h. 100 % gratuit.</p>
+        <input placeholder="Votre adresse email"/>
+        <button>☀️ S'abonner</button>
+        <div class="mini">D&eacute;sinscription en 1 clic &middot; 30 secondes</div>
+      </div>
+    </div>
+    <div class="foot">UN BIEN FOU &middot; LE M&Eacute;DIA POSITIF</div>
+  </div>
+</div>
+</body>
+</html>
