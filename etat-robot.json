@@ -1,55 +1,33 @@
 {
-  "date": "2026-12-30T06:37:44.717Z",
-  "edition": "7 h",
-  "fluxTotal": 121,
-  "fluxActifs": 119,
+  "date": "2026-12-30T14:28:54.731Z",
+  "edition": "17 h",
+  "fluxTotal": 128,
+  "fluxActifs": 126,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
     "https://www.fftri.com/actualite/feed/"
   ],
-  "nouveauxArticles": 6,
-  "articlesTotal": 36,
-  "photosArticles": 36,
-  "illustrationsIA": 34,
+  "nouveauxArticles": 10,
+  "articlesTotal": 38,
+  "photosArticles": 37,
+  "illustrationsIA": 35,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Quels sont les bienfaits de la noix de muscade ?",
-    "[france] Comment ces producteurs de lait à Comté s’adaptent au défi climatique",
-    "[regions] La Jamaïque et les Iles Caïmans impactées par les annulations des vols des Etats-Unis et l",
-    "[regions] Les sapins de Noël ont pris la route en Nouvelle-Calédonie et à Wallis - Outre-mer La 1ère",
-    "[europe] Effondrement d’un immeuble en Allemagne : un résident de 56 ans soupçonné d’avoir provoqué",
-    "[sport] TOUR DE LA PLANÈTE BAD – Lundi 21 décembre",
-    "[innovation] Deux astronautes ont r&#xE9;ussi une r&#xE9;paration &#xE0; l'ext&#xE9;rieur de l'ISS apr&",
-    "[ecologie] Le grand bêtisier écolo de l’année 2026",
-    "[ecologie] Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
-    "[sante] Oui ou non, le jeûne est-il bon pour la santé ?",
-    "[solidarite] « You Can See Everything », ce docu inclassable dont le monde parle n’a pas fini de vous h",
-    "[solidarite] À Beaufou, ces bénévoles sont les anges gardiens des calvaires et des croix - maville.com",
-    "[culture] Vingt films originaux à regarder en famille, pour changer des classiques Disney",
-    "[insolite] Nourrices : l’incroyable économie des nourrices allaitantes qui a inspiré la série de Fran",
-    "[insolite] Côte d’Ivoire : Les images du concert du rappeur Tiakola, stoppé après des évanouissements"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "santé : une plateforme dédiée au Covid long enfin disponible pour les patients",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Cinq joyaux des Alpes et des Pyrénées à explorer cet hiver pour des vacances au ",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Réseaux de chaleur et de froid : l'innovation au service de l'efficacité énergét",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[france] Pourquoi « l’âge biologique » calculé par la nouvelle app « Santé » d’Apple peut faire peu",
+    "[regions] Bavans. Un corps flotte-t-il à la surface du Doubs ? Des plongeurs vont sonder la rivière",
+    "[europe] «Une étape porteuse d’espoir» : la majorité des produits issus de la déforestation interdi",
+    "[sport] Relevé des décisions CACCP : décembre 2026",
+    "[sport] Le BCTM promu en élite, Chambéry retrouve l'Europe... Revivez l'année du basket-ball, du h",
+    "[innovation] Quelle invention vient de votre département ? Découvrez-le avec cette carte de France des ",
+    "[innovation] Un projet de data center proche des jardins de Monet “inquiète la France rurale”",
+    "[ecologie] Pr&#xE9;voir la m&#xE9;t&#xE9;o jusqu'&#xE0; un mois &#xE0; l'avance : les nouvelles prome",
+    "[sante] Les gueules de bois sont-elles de plus en plus difficiles en vieillissant ?",
+    "[solidarite] Baromètre de l&#8217;engagement 2026 : des bénévoles Restos fidèles et mobilisés",
+    "[solidarite] La 42ᵉ campagne des Restos du Cœur lancée aux côtés de nos partenaires",
+    "[culture] Box-office 2026 : un très bon cru tissé par un surpuissant “Spider-Man” et la belle résist",
+    "[culture] Ventes d'albums 2026 : le rap français ne fléchit pas, Mylène Farmer et Michael Jackson to",
+    "[insolite] “Un truc de dingue” : une Cantalienne chante dans les plus grandes salles de France - La M"
+  ]
 }
