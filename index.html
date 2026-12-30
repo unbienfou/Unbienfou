@@ -1042,9 +1042,18 @@
   .v2-cols .grid { grid-template-columns:repeat(2,1fr); }
   @media (max-width:600px){ .v2-cols .grid{grid-template-columns:1fr} }
   .v2-cols .sec-title { margin-top:0; }
-  .v2-duo { display:grid; grid-template-columns:2fr 1fr; gap:28px; align-items:start; }
-  @media (max-width:760px){ .v2-duo{grid-template-columns:1fr} }
-  .v2-duo .v2-kicker { margin-top:0; }
+  .home-suite { display:block; }
+  .home-suite .v2-kicker { margin-top:0; }
+  @media (min-width:761px) {
+    .home-suite { display:grid; grid-template-columns:2fr 1fr; column-gap:28px; align-items:start; }
+    .hs-video { grid-column:1; min-width:0; }
+    .hs-aside { grid-column:2; grid-row:1; align-self:start; min-width:0; }
+    #rvCol, .hs-articles { grid-column:1 / -1; min-width:0; }
+  }
+  @media (min-width:900px) {
+    .hs-aside { grid-row:1 / span 3; position:sticky; top:20px; }
+    #rvCol, .hs-articles { grid-column:1; }
+  }
   .palmares { background:var(--card); border:1px solid var(--hair); border-radius:8px; padding:22px 24px; box-shadow:var(--shadow); }
   .palmares-t { font-family:var(--serif); font-weight:700; font-size:1.25rem; margin-bottom:8px; }
   .palmares ol { list-style:none; counter-reset:top; }
@@ -1552,9 +1561,15 @@ function renderMain() {
 
     document.getElementById("main").innerHTML =
       heroHTML +
-      '<div class="v2-duo"><div>' + videoHTML + '</div><aside class="v2-aside">' + palmaresHTML + '</aside></div>' + '<div id="rvCol"></div>' +
-      '<div class="sec-title"><h2>Tout ce qui fait du bien aujourd\'hui</h2><span class="count">' + list.length + " article(s) · deux éditions, 7h & 17h</span></div>" +
-      '<div class="grid">' + cards + "</div>" +
+      '<div class="home-suite">' +
+        '<div class="hs-video">' + videoHTML + '</div>' +
+        '<aside class="hs-aside">' + palmaresHTML + '</aside>' +
+        '<div id="rvCol"></div>' +
+        '<div class="hs-articles">' +
+          '<div class="sec-title"><h2>Tout ce qui fait du bien aujourd\'hui</h2><span class="count">' + list.length + " article(s) · deux éditions, 7h & 17h</span></div>" +
+          '<div class="grid">' + cards + "</div>" +
+        "</div>" +
+      "</div>" +
       filmsHTML +
       newsletterHTML();
     try {
