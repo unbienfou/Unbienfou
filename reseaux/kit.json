@@ -13,7 +13,11 @@
         "x": "Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels\n\nLe pôle de santé de Condé-sur-Noireau, en Normandie, a été réaménagé pour offrir plus de places aux médecins et infirmiers.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré",
@@ -27,7 +31,11 @@
         "x": "Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré\n\nÀ La Bazouge-de-Chemeré, en Mayenne, un projet innovant allie production solaire et élevage ovin.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027",
@@ -41,7 +49,11 @@
         "x": "Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027\n\nL’Union européenne interdit à partir de 2027 les produits liés à la déforestation.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
