@@ -6,16 +6,61 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:54:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:37:57 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Pyrénées : plus de 14 000 skieurs dans les stations, un record historique</title>
-      <description><![CDATA[Les stations des Pyrénées affichent une affluence record avec plus de 14 000 skieurs à Saint-Lary et 13 000 au Grand Tourmalet. Une saison qui s’annonce exceptionnelle.]]></description>
-      <link>https://www.ladepeche.fr/2026/12/29/plus-de-14-000-skieurs-a-st-lary-13-000-au-grand-tourmalet-2-000-a-val-louron-laffluence-tutoie-des-records-historiques-ce-mardi-dans-les-stations-des-13724108.php</link>
-      <guid isPermaLink="true">https://www.ladepeche.fr/2026/12/29/plus-de-14-000-skieurs-a-st-lary-13-000-au-grand-tourmalet-2-000-a-val-louron-laffluence-tutoie-des-records-historiques-ce-mardi-dans-les-stations-des-13724108.php</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="https://www.ladepeche.fr/2026/12/29/plus-de-14-000-skieurs-a-st-lary-13-000-au-grand-tourmalet-2-000-a-val-louron-laffluence-tutoie-des-records-historiques-ce-mardi-dans-les-stations-des-13724108.php">Un bien fou (La Dépêche)</source>
+      <title>Normandie : des bénévoles restaurent une école pour offrir un cadre neuf aux enfants</title>
+      <description><![CDATA[Dans le sud de la Sarthe, quatre jeunes ont repeint leur école pour Noël. Une initiative qui a permis de redonner vie à un établissement vieillissant.]]></description>
+      <link>https://actu.fr/pays-de-la-loire/la-chartre-sur-le-loir_72068/ca-nous-fait-de-largent-de-poche-juste-avant-noel-dans-le-sud-sarthe-quatre-jeunes-repeignent-lecole_65228328.html</link>
+      <guid isPermaLink="true">https://actu.fr/pays-de-la-loire/la-chartre-sur-le-loir_72068/ca-nous-fait-de-largent-de-poche-juste-avant-noel-dans-le-sud-sarthe-quatre-jeunes-repeignent-lecole_65228328.html</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Solidarité</category>
+      <source url="https://actu.fr/pays-de-la-loire/la-chartre-sur-le-loir_72068/ca-nous-fait-de-largent-de-poche-juste-avant-noel-dans-le-sud-sarthe-quatre-jeunes-repeignent-lecole_65228328.html">Un bien fou (maville.com)</source>
+    </item>
+    <item>
+      <title>Santé : une plateforme dédiée au Covid long enfin disponible pour les patients</title>
+      <description><![CDATA[Une plateforme en ligne permet désormais aux patients atteints de Covid long de trouver des informations et un suivi adapté. Une avancée majeure pour leur prise en charge.]]></description>
+      <link>https://www.franceinfo.fr/sante/maladie/coronavirus/la-plateforme-permettant-l-information-et-le-suivi-des-malades-d-un-covid-long-voit-enfin-le-jour_8348915.html</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/sante/maladie/coronavirus/la-plateforme-permettant-l-information-et-le-suivi-des-malades-d-un-covid-long-voit-enfin-le-jour_8348915.html</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://www.franceinfo.fr/sante/maladie/coronavirus/la-plateforme-permettant-l-information-et-le-suivi-des-malades-d-un-covid-long-voit-enfin-le-jour_8348915.html">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Basketball : une génération prometteuse de jeunes Français se distingue</title>
+      <description><![CDATA[Une nouvelle génération de basketteurs français émerge avec une précocité remarquable. Leur montée en puissance annonce un avenir prometteur pour le basketball tricolore.]]></description>
+      <link>https://www.franceinfo.fr/sports/seixas-malonga-fils-wembanyama-2026-annee-de-prise-de-pouvoir-de-jeunes-francais-a-la-precocite-inedite_8348573.html#xtor=RSS-3-%5Bsports%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/sports/seixas-malonga-fils-wembanyama-2026-annee-de-prise-de-pouvoir-de-jeunes-francais-a-la-precocite-inedite_8348573.html#xtor=RSS-3-%5Bsports%5D</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Sport</category>
+      <source url="https://www.franceinfo.fr/sports/seixas-malonga-fils-wembanyama-2026-annee-de-prise-de-pouvoir-de-jeunes-francais-a-la-precocite-inedite_8348573.html#xtor=RSS-3-%5Bsports%5D">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Cinq joyaux des Alpes et des Pyrénées à explorer cet hiver pour des vacances au ski inoubliables</title>
+      <description><![CDATA[Le célèbre guide Lonely Planet met en lumière des stations européennes encore méconnues, idéales pour des escapades hivernales dépaysantes. Entre paysages préservés et infrastructures adaptées, ces lieux promettent des souvenirs mémorables.]]></description>
+      <link>https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeHkyMHBEMldncDI4dzlZWlBjanozcVI3RUQyYVpNNmx1VUhvX2VMQkZpY0h1aHM0ZDI1QnN3WXRKTTIyZllSVG80RnowemJkY3Zpb0JRUW11UEUyaVBNWWlyWG1RelNtUXp1MGJUaDdqOUlNd0F0Zmk0bGF4akt6cUVpWUpFWGVVMDNlUlhQZkF3NHF4blJXRkRobUJlUUtSYWx3N2F1NnRpT1g5UzBaell2aDNsbkI2SmQtOU9CeTloQmJ2UlFaaWhWb2w2Qk4wWk53aUpsNzRuRnN1VlRQLTlJeUJOQUVWeWU5WEpJNDBMX0FBdmhBSmZ6YnFtQ0o5NFlZd0thNUI?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeHkyMHBEMldncDI4dzlZWlBjanozcVI3RUQyYVpNNmx1VUhvX2VMQkZpY0h1aHM0ZDI1QnN3WXRKTTIyZllSVG80RnowemJkY3Zpb0JRUW11UEUyaVBNWWlyWG1RelNtUXp1MGJUaDdqOUlNd0F0Zmk0bGF4akt6cUVpWUpFWGVVMDNlUlhQZkF3NHF4blJXRkRobUJlUUtSYWx3N2F1NnRpT1g5UzBaell2aDNsbkI2SmQtOU9CeTloQmJ2UlFaaWhWb2w2Qk4wWk53aUpsNzRuRnN1VlRQLTlJeUJOQUVWeWU5WEpJNDBMX0FBdmhBSmZ6YnFtQ0o5NFlZd0thNUI?oc=5</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Europe</category>
+      <source url="https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeHkyMHBEMldncDI4dzlZWlBjanozcVI3RUQyYVpNNmx1VUhvX2VMQkZpY0h1aHM0ZDI1QnN3WXRKTTIyZllSVG80RnowemJkY3Zpb0JRUW11UEUyaVBNWWlyWG1RelNtUXp1MGJUaDdqOUlNd0F0Zmk0bGF4akt6cUVpWUpFWGVVMDNlUlhQZkF3NHF4blJXRkRobUJlUUtSYWx3N2F1NnRpT1g5UzBaell2aDNsbkI2SmQtOU9CeTloQmJ2UlFaaWhWb2w2Qk4wWk53aUpsNzRuRnN1VlRQLTlJeUJOQUVWeWU5WEpJNDBMX0FBdmhBSmZ6YnFtQ0o5NFlZd0thNUI?oc=5">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Réseaux de chaleur et de froid : l'innovation au service de l'efficacité énergétique</title>
+      <description><![CDATA[Les réseaux de chaleur et de froid se réinventent pour réduire leur empreinte carbone tout en optimisant les ressources. Une solution clé pour la transition énergétique.]]></description>
+      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWtsbXFRTER3MG01RlQtaUZIc1owb0gxbUo2V0E2bjNvUGZESFh5R2NYN3Q5UFRQOGRkakVwNC1jV19OSUp4UXdqWElDVEg0RzBVSVI5YkF0RkI5ekdteDd1a1NUS2dqZVdxMHVUeGZ3WmdxVHB0WFJwUEIxckVZN21EM0dlal9sT3B2bWNmaXFUeml4cVVN?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWtsbXFRTER3MG01RlQtaUZIc1owb0gxbUo2V0E2bjNvUGZESFh5R2NYN3Q5UFRQOGRkakVwNC1jV19OSUp4UXdqWElDVEg0RzBVSVI5YkF0RkI5ekdteDd1a1NUS2dqZVdxMHVUeGZ3WmdxVHB0WFJwUEIxckVZN21EM0dlal9sT3B2bWNmaXFUeml4cVVN?oc=5</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWtsbXFRTER3MG01RlQtaUZIc1owb0gxbUo2V0E2bjNvUGZESFh5R2NYN3Q5UFRQOGRkakVwNC1jV19OSUp4UXdqWElDVEg0RzBVSVI5YkF0RkI5ekdteDd1a1NUS2dqZVdxMHVUeGZ3WmdxVHB0WFJwUEIxckVZN21EM0dlal9sT3B2bWNmaXFUeml4cVVN?oc=5">Un bien fou (Presse francaise)</source>
+    </item>
+    <item>
+      <title>Les cartes de vœux, un retour en grâce grâce à la résistance du papier</title>
+      <description><![CDATA[Alors que le numérique domine nos échanges, un format traditionnel retrouve sa place. Les cartes de vœux en papier prouvent qu'elles ont encore de beaux jours devant elles.]]></description>
+      <link>https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-format-papier-resiste-a-l-envahisseur-du-numerique-les-cartes-de-v-ux-s-offrent-une-seconde-jeunesse_8321415.html#xtor=RSS-3-%5Bculture%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-format-papier-resiste-a-l-envahisseur-du-numerique-les-cartes-de-v-ux-s-offrent-une-seconde-jeunesse_8321415.html#xtor=RSS-3-%5Bculture%5D</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-format-papier-resiste-a-l-envahisseur-du-numerique-les-cartes-de-v-ux-s-offrent-une-seconde-jeunesse_8321415.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (Presse francaise)</source>
     </item>
     <item>
       <title>Roumanie : des centaines de personnes dansent en peaux d’ours au festival des Ours dansants</title>
@@ -126,15 +171,6 @@
       <source url="https://news.google.com/rss/articles/CBMilwJBVV95cUxNOVMzWEdRSGlRcXVSUTVQTC1DdWh6NmtrTmZCRWxaVVNPdFd2X0lJOGZKWTBIeWY2dlBLQU9mblRyRFVsY09QREdXeU94SEFCOWJIam16R1VLR2ZuZ1c5TTJ4SFhpVUkwWHF0ZktRWVU3VmJSRzdrUTBwWEVSYW5XQ3NLUzRXN1ZJREFod1JKS1RQSFFlSzg3U0poRzV4OEhhZlFpd05CMHRFWF9Md3Vxc28yRmhwSHRYeDUxWFotMEZjRVVhU2s1c3h0NE51aUZEV1BFaEx3bUR2VHN6Z0pIenJDdXlFcUp3ZS1mX2pqNVllb3UyM1lhazVXTEpwTlNjWFQ1Vm50aDJOZllQMFpRLTgxZHNyQWc?oc=5">Un bien fou (Actu.fr)</source>
     </item>
     <item>
-      <title>Badminton : le badminton français sacré champion du monde</title>
-      <description><![CDATA[Le badminton français réalise un exploit historique en devenant champion du monde. Une performance qui place la France parmi les nations dominantes de ce sport.]]></description>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxPLW80SXdVU2VuTDdERHNEeVdwUDJnSWxKMFB4SnRLSG9aZ2JaNW1sUjFQbzN4TXdiVnhseW5pejliTGNlSk1DbmY3QUtUdy1YQzdwREI2Y0tmZm5HWlluOEZKRW9SMXVUeWQzQWg0QXVTWEFkeUxnRWNCQkpBdXBFLUQzS2FRZzRaSW5zLU5RMNIBlAFBVV95cUxOaW9PVzFEa1d4SFNBd1piZ3FycFNoTXQzZGRlNUtvMWhadVA2dDc4a1pYSXF1ZEN2V1JmelkyS0lQNm5YXzdUU0ZFSkpvY2Nfb0lfYXhsbkxNMUZHdV9kV0VpTmVZbWNuWHNIdzBTQktWcWdEZWdiR3dGNWc5VTBLb2YzU2RhUk5iR05WU09ZYUNCRFcx?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMijwFBVV95cUxPLW80SXdVU2VuTDdERHNEeVdwUDJnSWxKMFB4SnRLSG9aZ2JaNW1sUjFQbzN4TXdiVnhseW5pejliTGNlSk1DbmY3QUtUdy1YQzdwREI2Y0tmZm5HWlluOEZKRW9SMXVUeWQzQWg0QXVTWEFkeUxnRWNCQkpBdXBFLUQzS2FRZzRaSW5zLU5RMNIBlAFBVV95cUxOaW9PVzFEa1d4SFNBd1piZ3FycFNoTXQzZGRlNUtvMWhadVA2dDc4a1pYSXF1ZEN2V1JmelkyS0lQNm5YXzdUU0ZFSkpvY2Nfb0lfYXhsbkxNMUZHdV9kV0VpTmVZbWNuWHNIdzBTQktWcWdEZWdiR3dGNWc5VTBLb2YzU2RhUk5iR05WU09ZYUNCRFcx?oc=5</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://news.google.com/rss/articles/CBMijwFBVV95cUxPLW80SXdVU2VuTDdERHNEeVdwUDJnSWxKMFB4SnRLSG9aZ2JaNW1sUjFQbzN4TXdiVnhseW5pejliTGNlSk1DbmY3QUtUdy1YQzdwREI2Y0tmZm5HWlluOEZKRW9SMXVUeWQzQWg0QXVTWEFkeUxnRWNCQkpBdXBFLUQzS2FRZzRaSW5zLU5RMNIBlAFBVV95cUxOaW9PVzFEa1d4SFNBd1piZ3FycFNoTXQzZGRlNUtvMWhadVA2dDc4a1pYSXF1ZEN2V1JmelkyS0lQNm5YXzdUU0ZFSkpvY2Nfb0lfYXhsbkxNMUZHdV9kV0VpTmVZbWNuWHNIdzBTQktWcWdEZWdiR3dGNWc5VTBLb2YzU2RhUk5iR05WU09ZYUNCRFcx?oc=5">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
       <title>Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027</title>
       <description><![CDATA[L’Université Côte d’Azur passe à l’autoconsommation collective avec une extension majeure de son parc solaire. Une initiative qui pourrait inspirer d’autres établissements.]]></description>
       <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjM0bXVhaUNDMXZLS3A5NE9NdXVleVNaV3oxWWh3S01pZktlNlFtX3NyYkVQN2JxN204TnpWN1FBdnR6Y051VXpTS0J4RnhWMEpFM2h0NHJYVnFYMHNkZ191NFlLTGpNTW9URDlZeWVJTUZNaTdBTXAzZFdQeXRzaTNCa01wLVR4bHB3bno3Nk5Oblo0VDJZ?oc=5</link>
@@ -189,15 +225,6 @@
       <source url="https://www.franceinfo.fr/replay-radio/histoire-du-jour/mariah-carey-toujours-au-sommet-des-chansons-de-noel-claude-francois-cree-la-surprise-avec-le-mal-aime_8319870.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (France Info)</source>
     </item>
     <item>
-      <title>Badminton : 4 500 billets vendus pour les Championnats de France 2027</title>
-      <description><![CDATA[Les billets pour les Championnats de France de badminton 2027 s'arrachent déjà. Un engouement qui témoigne de l'intérêt croissant pour cette discipline.]]></description>
-      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzEzQkxlS0U4aDlQbFZyd2sybEtBZWZxNjNhRkp0Z3hCcjZfa3pnNjAyMTlqazczaTVmRTNLeHF1aFpYLVNRUWNWZ2FDajlocm5PM0t3MlU4UnROVmxEalV6RW5xTEE5TjhHYkxEcUR5NUlWUTFWaFNDSzU0dVVrZmdpbFQtZk1pZFJuTXpabEkxRjgwSHBvZlIyTnR5SmwtLVRoLWNnWEh1ZDBfTjZrVg?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzEzQkxlS0U4aDlQbFZyd2sybEtBZWZxNjNhRkp0Z3hCcjZfa3pnNjAyMTlqazczaTVmRTNLeHF1aFpYLVNRUWNWZ2FDajlocm5PM0t3MlU4UnROVmxEalV6RW5xTEE5TjhHYkxEcUR5NUlWUTFWaFNDSzU0dVVrZmdpbFQtZk1pZFJuTXpabEkxRjgwSHBvZlIyTnR5SmwtLVRoLWNnWEh1ZDBfTjZrVg?oc=5</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzEzQkxlS0U4aDlQbFZyd2sybEtBZWZxNjNhRkp0Z3hCcjZfa3pnNjAyMTlqazczaTVmRTNLeHF1aFpYLVNRUWNWZ2FDajlocm5PM0t3MlU4UnROVmxEalV6RW5xTEE5TjhHYkxEcUR5NUlWUTFWaFNDSzU0dVVrZmdpbFQtZk1pZFJuTXpabEkxRjgwSHBvZlIyTnR5SmwtLVRoLWNnWEh1ZDBfTjZrVg?oc=5">Un bien fou (Presse francaise)</source>
-    </item>
-    <item>
       <title>Mongolie : un enfant de 11 ans devient le plus jeune leader du bouddhisme tibétain</title>
       <description><![CDATA[À seulement 11 ans, un jeune Mongol a été intronisé comme leader spirituel du bouddhisme tibétain dans son pays. Une première historique qui marque un renouveau pour cette tradition.]]></description>
       <link>https://fr.euronews.com/2026/12/29/a-seulement-11-ans-il-prend-la-tete-du-bouddhisme-tibetain-en-mongolie</link>
@@ -214,15 +241,6 @@
       <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
       <category>Innovation</category>
       <source url="https://trustmyscience.com/cette-gaze-electrique-accelere-la-cicatrisation-des-plaies-deux-fois-plus-vite/">Un bien fou (Trust My Science)</source>
-    </item>
-    <item>
-      <title>Badminton : une discipline accessible et bénéfique après 50 ans</title>
-      <description><![CDATA[Le badminton se révèle être une activité idéale pour les plus de 50 ans, alliant santé et convivialité. Une pratique qui gagne en popularité dans cette tranche d'âge.]]></description>
-      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJ0QzBoZi1XZ1pzV2d1OE1uamVhbWNWMFg0RWJndkVWaHZ5TmQ3bTBOdGJFSzdPQnZfVlJwZGpvWVliUXhSUHF3TUxRRkZWQVVFR1dQRGZNaFFjY0M4czJfRTdWTFNzcTlwNkpHTXJpaXMtaTMyZnVDQ244RnZPbFgwRXRNcC15Nkt1QzhBZ2NUbVIyY2tsa2pNQlRQT2JsUDhzdzhWbzd6N0tuZGV0VF9tb1dzQ3BLeE5Da0RTV3ViWlYzVXJCYkY0VQ?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJ0QzBoZi1XZ1pzV2d1OE1uamVhbWNWMFg0RWJndkVWaHZ5TmQ3bTBOdGJFSzdPQnZfVlJwZGpvWVliUXhSUHF3TUxRRkZWQVVFR1dQRGZNaFFjY0M4czJfRTdWTFNzcTlwNkpHTXJpaXMtaTMyZnVDQ244RnZPbFgwRXRNcC15Nkt1QzhBZ2NUbVIyY2tsa2pNQlRQT2JsUDhzdzhWbzd6N0tuZGV0VF9tb1dzQ3BLeE5Da0RTV3ViWlYzVXJCYkY0VQ?oc=5</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Sport</category>
-      <source url="https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJ0QzBoZi1XZ1pzV2d1OE1uamVhbWNWMFg0RWJndkVWaHZ5TmQ3bTBOdGJFSzdPQnZfVlJwZGpvWVliUXhSUHF3TUxRRkZWQVVFR1dQRGZNaFFjY0M4czJfRTdWTFNzcTlwNkpHTXJpaXMtaTMyZnVDQ244RnZPbFgwRXRNcC15Nkt1QzhBZ2NUbVIyY2tsa2pNQlRQT2JsUDhzdzhWbzd6N0tuZGV0VF9tb1dzQ3BLeE5Da0RTV3ViWlYzVXJCYkY0VQ?oc=5">Un bien fou (Presse francaise)</source>
     </item>
     <item>
       <title>Un espoir pour les enfants atteints de malformations cardiaques grâce à une intervention médicale</title>
@@ -259,24 +277,6 @@
       <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
       <category>Régions</category>
       <source url="https://www.dna.fr/economie/2026/12/29/ce-que-nous-apprend-le-tresor-industriel-des-anciennes-glacieres-de-strasbourg">Un bien fou (dna.fr)</source>
-    </item>
-    <item>
-      <title>Outre-mer : Fort-de-France distribue des repas de fête aux sans-abri pour Noël</title>
-      <description><![CDATA[L’association Chalenj Lanmou a organisé une distribution de repas et denrées pour les plus démunis à Fort-de-France. Plusieurs centaines de personnes en ont bénéficié.]]></description>
-      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVB4S2xEOHN4NFZiaGtkZHJWRXlUbk84R044XzVrWmNJREc3dzBxYmQ2aDdsRDBieldkOEVLZi1BV2IyUzJsaDVYQVMwNHlUWkZIdC1xeW1XbUFhbzRRMWdZbXZZQ0JrNEFuZFBkWFBZYTU3VTJvQTVVdWVSQ29tenNOa2xHVHVZRFZzZVpIbWVGVVdNblVfbTYtSUZyTzhVX1p5Y0tBbUU3V1U1?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVB4S2xEOHN4NFZiaGtkZHJWRXlUbk84R044XzVrWmNJREc3dzBxYmQ2aDdsRDBieldkOEVLZi1BV2IyUzJsaDVYQVMwNHlUWkZIdC1xeW1XbUFhbzRRMWdZbXZZQ0JrNEFuZFBkWFBZYTU3VTJvQTVVdWVSQ29tenNOa2xHVHVZRFZzZVpIbWVGVVdNblVfbTYtSUZyTzhVX1p5Y0tBbUU3V1U1?oc=5</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVB4S2xEOHN4NFZiaGtkZHJWRXlUbk84R044XzVrWmNJREc3dzBxYmQ2aDdsRDBieldkOEVLZi1BV2IyUzJsaDVYQVMwNHlUWkZIdC1xeW1XbUFhbzRRMWdZbXZZQ0JrNEFuZFBkWFBZYTU3VTJvQTVVdWVSQ29tenNOa2xHVHVZRFZzZVpIbWVGVVdNblVfbTYtSUZyTzhVX1p5Y0tBbUU3V1U1?oc=5">Un bien fou (RCI)</source>
-    </item>
-    <item>
-      <title>Santé : une dose d’antibiotique réduit le risque de choléra chez les enfants</title>
-      <description><![CDATA[Une étude montre qu’une dose d’antibiotique réduit significativement le risque de choléra chez les enfants. Une avancée pour la prévention des épidémies.]]></description>
-      <link>https://sante.lefigaro.fr/social/sante-publique/une-dose-d-antibiotique-reduit-le-risque-de-cholera-chez-les-enfants-20261228</link>
-      <guid isPermaLink="true">https://sante.lefigaro.fr/social/sante-publique/une-dose-d-antibiotique-reduit-le-risque-de-cholera-chez-les-enfants-20261228</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://sante.lefigaro.fr/social/sante-publique/une-dose-d-antibiotique-reduit-le-risque-de-cholera-chez-les-enfants-20261228">Un bien fou (sante.lefigaro.fr)</source>
     </item>
   </channel>
 </rss>

@@ -1,20 +1,5 @@
 [
   {
-    "ts": 1798007769209,
-    "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/ils-rachetent-depuis-les-etats-unis-une-vieille-ferme-dans-l-yonne-et-projettent-d-y-faire-pousser-une-foret-comestible-3467507.html",
-    "texte": "Bourgogne-Franche-Comté : une forêt comestible pour redonner vie à une ferme de l’Yonne Une famille américaine a racheté une vieille ferme dans l’Yonne pour y planter une forêt comestible, un projet écologique ambitieux. Les habitants du département suivent avec intérêt cette initiative qui allie agriculture et biodiversité."
-  },
-  {
-    "ts": 1798007769209,
-    "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/il-a-signe-certains-des-meilleurs-films-de-ces-55-dernieres-annees-salue-steven-spielberg-apres-la-mort-de-clint-eastwood_8340944.html",
-    "texte": "cinéma : Steven Spielberg salue Clint Eastwood, légende du 7e art Steven Spielberg a rendu hommage à Clint Eastwood, saluant son héritage cinématographique après sa disparition. Une reconnaissance unanime pour l’acteur et réalisateur."
-  },
-  {
-    "ts": 1798007769209,
-    "url": "https://www.rfi.fr/fr/sports/20261222-handballeur-star-de-la-rdc-gauthier-mvumbi-prend-sa-retraite-l-important-c-est-que-j-ai-%C3%A9t%C3%A9-moi-m%C3%AAme",
-    "texte": "Handball : un joueur congolais prend sa retraite en ayant vécu pleinement sa carrière Gauthier Mvumbi met un terme à sa carrière de handballeur. Le joueur congolais quitte les terrains avec le sentiment d'avoir été fidèle à lui-même."
-  },
-  {
     "ts": 1798094226188,
     "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/amiens/la-convivialite-et-la-vie-sociale-ont-ete-recompensees-amiens-sur-le-podium-d-un-classement-des-villes-ou-il-fait-bon-vieillir-3469703.html",
     "texte": "Noël : Amiens sur le podium d’un classement des villes où il fait bon vieillir Amiens a été récompensée pour sa convivialité et sa vie sociale. Une reconnaissance qui met en avant la qualité de vie des seniors dans la ville."
@@ -98,5 +83,20 @@
     "ts": 1798526217798,
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV1RXUS0zUFRmRWVENS1rZGxsSXJxTEo2a3Y1NnZIaUR2ZldiQ0dCREVVNXBrbDdBWlZLQW5VcEUxRTN4OHNKbHJEMnl1VzVETFlWZzNuclpjOWxRM0lCa0MxMUJLV2Q2WEUyOUttalpvTllaRUZMSE43bEtkTmJ4UktfRkpXWTVmaXJQeDNEMUd1cXE0R20xMnJqYmZMZVRxRDY0NHh5eWxTNG1m?oc=5",
     "texte": "Découvrir l'Europe autrement : des villages méconnus à explorer Loin des foules touristiques, des villages européens préservent un charme authentique. Leur découverte offre une expérience unique, loin des sentiers battus."
+  },
+  {
+    "ts": 1798612668899,
+    "url": "https://www.franceinfo.fr/sante/maladie/coronavirus/la-plateforme-permettant-l-information-et-le-suivi-des-malades-d-un-covid-long-voit-enfin-le-jour_8348915.html",
+    "texte": "santé : une plateforme dédiée au Covid long enfin disponible pour les patients Une plateforme en ligne permet désormais aux patients atteints de Covid long de trouver des informations et un suivi adapté. Une avancée majeure pour leur prise en charge."
+  },
+  {
+    "ts": 1798612668899,
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeHkyMHBEMldncDI4dzlZWlBjanozcVI3RUQyYVpNNmx1VUhvX2VMQkZpY0h1aHM0ZDI1QnN3WXRKTTIyZllSVG80RnowemJkY3Zpb0JRUW11UEUyaVBNWWlyWG1RelNtUXp1MGJUaDdqOUlNd0F0Zmk0bGF4akt6cUVpWUpFWGVVMDNlUlhQZkF3NHF4blJXRkRobUJlUUtSYWx3N2F1NnRpT1g5UzBaell2aDNsbkI2SmQtOU9CeTloQmJ2UlFaaWhWb2w2Qk4wWk53aUpsNzRuRnN1VlRQLTlJeUJOQUVWeWU5WEpJNDBMX0FBdmhBSmZ6YnFtQ0o5NFlZd0thNUI?oc=5",
+    "texte": "Cinq joyaux des Alpes et des Pyrénées à explorer cet hiver pour des vacances au ski inoubliables Le célèbre guide Lonely Planet met en lumière des stations européennes encore méconnues, idéales pour des escapades hivernales dépaysantes. Entre paysages préservés et infrastructures adaptées, ces lieux promettent des souvenirs mémorables."
+  },
+  {
+    "ts": 1798612668899,
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWtsbXFRTER3MG01RlQtaUZIc1owb0gxbUo2V0E2bjNvUGZESFh5R2NYN3Q5UFRQOGRkakVwNC1jV19OSUp4UXdqWElDVEg0RzBVSVI5YkF0RkI5ekdteDd1a1NUS2dqZVdxMHVUeGZ3WmdxVHB0WFJwUEIxckVZN21EM0dlal9sT3B2bWNmaXFUeml4cVVN?oc=5",
+    "texte": "Réseaux de chaleur et de froid : l'innovation au service de l'efficacité énergétique Les réseaux de chaleur et de froid se réinventent pour réduire leur empreinte carbone tout en optimisant les ressources. Une solution clé pour la transition énergétique."
   }
 ]

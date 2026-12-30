@@ -1,34 +1,55 @@
 {
-  "date": "2026-12-29T21:54:15.987Z",
-  "edition": "17 h",
-  "fluxTotal": 129,
-  "fluxActifs": 126,
+  "date": "2026-12-30T06:37:44.717Z",
+  "edition": "7 h",
+  "fluxTotal": 121,
+  "fluxActifs": 119,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
-    "https://www.fftri.com/actualite/feed/",
-    "https://news.google.com/rss/search?q=decouverte+medicale+OR+essai+prom"
+    "https://www.fftri.com/actualite/feed/"
   ],
-  "nouveauxArticles": 14,
-  "articlesTotal": 37,
-  "photosArticles": 34,
-  "illustrationsIA": 31,
+  "nouveauxArticles": 6,
+  "articlesTotal": 36,
+  "photosArticles": 36,
+  "illustrationsIA": 34,
   "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Quels sont les bienfaits de la noix de muscade ?",
-    "[france] &#xC0; la une du New York Times, un village de Loire-Atlantique cherchant un acheteur pour",
-    "[regions] Disparition de Luka. L’avocate de la famille du jeune Alsacien disparu à Kehl n’a qu’une p",
-    "[europe] Le jour où l’OM a fait trembler l’Europe - Le Phocéen",
-    "[europe] Zelensky met en garde contre une frappe massive russe avant la trêve du Nouvel An",
+    "[france] Comment ces producteurs de lait à Comté s’adaptent au défi climatique",
+    "[regions] La Jamaïque et les Iles Caïmans impactées par les annulations des vols des Etats-Unis et l",
+    "[regions] Les sapins de Noël ont pris la route en Nouvelle-Calédonie et à Wallis - Outre-mer La 1ère",
+    "[europe] Effondrement d’un immeuble en Allemagne : un résident de 56 ans soupçonné d’avoir provoqué",
     "[sport] TOUR DE LA PLANÈTE BAD – Lundi 21 décembre",
-    "[innovation] L’ancêtre des plantes terrestres n’était pas une simple mousse",
-    "[innovation] L'&#xE9;pop&#xE9;e du poulet",
-    "[ecologie] M&#xE9;t&#xE9;o France 2 du Mardi 29 d&#xE9;cembre 2026 &#xE0; 18h50",
-    "[sante] \"Je voulais voir mon médecin mais il n'est pas disponible avant le 4 janvier\" : les urgenc",
-    "[sante] Intoxications alimentaires : les bons réflexes pour éviter les bactéries dans son assiette",
-    "[solidarite] VIDÉO. Un chien tombe dans un canal à Nîmes, un touriste indien le sauve de la noyade - Ou",
-    "[culture] Les pertes li&#xE9;es &#xE0; la gr&#xE8;ve &#xE0; l'Op&#xE9;ra de Paris s'&#xE9;l&#xE8;ven",
-    "[culture] Ang&#xE9;lique Kidjo et la puissance de l'espoir&#xA0;: \"Ce n'est pas de la na&#xEF;vet&#x",
-    "[insolite] Scène insolite dans le Var : un homme filmé en train de rouler sur son scooter avec un san"
-  ]
+    "[innovation] Deux astronautes ont r&#xE9;ussi une r&#xE9;paration &#xE0; l'ext&#xE9;rieur de l'ISS apr&",
+    "[ecologie] Le grand bêtisier écolo de l’année 2026",
+    "[ecologie] Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
+    "[sante] Oui ou non, le jeûne est-il bon pour la santé ?",
+    "[solidarite] « You Can See Everything », ce docu inclassable dont le monde parle n’a pas fini de vous h",
+    "[solidarite] À Beaufou, ces bénévoles sont les anges gardiens des calvaires et des croix - maville.com",
+    "[culture] Vingt films originaux à regarder en famille, pour changer des classiques Disney",
+    "[insolite] Nourrices : l’incroyable économie des nourrices allaitantes qui a inspiré la série de Fran",
+    "[insolite] Côte d’Ivoire : Les images du concert du rappeur Tiakola, stoppé après des évanouissements"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "santé : une plateforme dédiée au Covid long enfin disponible pour les patients",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "Cinq joyaux des Alpes et des Pyrénées à explorer cet hiver pour des vacances au ",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "Réseaux de chaleur et de froid : l'innovation au service de l'efficacité énergét",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }
