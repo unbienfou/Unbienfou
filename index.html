@@ -1058,10 +1058,7 @@
   .v2-vid .v2-play { width:52px; height:52px; font-size:19px; }
   .v2-vid .v2-play span { padding-left:4px; }
   .v2-vcap2 { position:absolute; bottom:0; left:0; right:0; padding:34px 14px 12px; color:#fff3de; font-size:.85rem; background:linear-gradient(transparent,rgba(28,25,23,.75)); }
-  #rvCol .palmares { margin-bottom:22px; }
-  #rvCol .rv-section { margin:0; padding-top:0; border-top:none; }
-  #rvCol .rv-card { flex-direction:column; }
-  #rvCol .rv-cover { width:110px; }
+  #rvCol .rv-section { margin-top:28px; }
   /* === NAV SOBRE v3 (retour Tony 30/12 ~20h : nav a GAUCHE sur une ligne, duo video + palmares, articles x3) === */
   header { background:var(--card); border-bottom:2px solid #f0dfc2; }
   .masthead { display:flex; align-items:center; justify-content:flex-start; gap:26px; max-width:1160px; margin:0 auto; padding:14px 24px; }
@@ -1555,7 +1552,7 @@ function renderMain() {
 
     document.getElementById("main").innerHTML =
       heroHTML +
-      '<div class="v2-duo"><div>' + videoHTML + '</div><aside class="v2-aside">' + palmaresHTML + '<div id="rvCol"></div></aside></div>' +
+      '<div class="v2-duo"><div>' + videoHTML + '</div><aside class="v2-aside">' + palmaresHTML + '</aside></div>' + '<div id="rvCol"></div>' +
       '<div class="sec-title"><h2>Tout ce qui fait du bien aujourd\'hui</h2><span class="count">' + list.length + " article(s) · deux éditions, 7h & 17h</span></div>" +
       '<div class="grid">' + cards + "</div>" +
       filmsHTML +
