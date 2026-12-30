@@ -1,0 +1,78 @@
+name: Copie video entreprises vers static (page Entreprises)
+on:
+  push:
+    branches: [site-film-entreprises]
+    paths: ['copier-video/GO.txt']
+  workflow_dispatch:
+
+jobs:
+  copie:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: site-film-entreprises
+
+      - name: Garde - inputs complets
+        run: |
+          set -e
+          test -f copier-video/poster.b64 || { echo "inputs incomplets: copier-video/poster.b64 manquant"; exit 1; }
+          touch /tmp/copie.log
+
+      - name: Recuperer le MP4 de la branche video-film-entreprises
+        run: |
+          set -o pipefail
+          git fetch origin video-film-entreprises --depth=1 2>&1 | tee -a /tmp/copie.log
+          git checkout FETCH_HEAD -- render/out/film-entreprises.mp4 render/out/MP4.md5 2>&1 | tee -a /tmp/copie.log
+          ls -la render/out/ 2>&1 | tee -a /tmp/copie.log
+
+      - name: Decoder le poster
+        run: |
+          set -o pipefail
+          base64 -d copier-video/poster.b64 > /tmp/film-entreprises-poster.jpg
+          ls -la /tmp/film-entreprises-poster.jpg | tee -a /tmp/copie.log
+
+      - name: Verifier integrite (md5 en dur)
+        run: |
+          set -o pipefail
+          printf '%s\n' \
+            "31335b50366f39df4394f68bd6d97e24  render/out/film-entreprises.mp4" \
+            "18823a7839c21c7b1acf4347474ebe2d  /tmp/film-entreprises-poster.jpg" > attendus.md5
+          md5sum -c attendus.md5 2>&1 | tee -a /tmp/copie.log
+          md5sum render/out/film-entreprises.mp4 | diff - render/out/MP4.md5 && echo "MP4.md5 coherents" | tee -a /tmp/copie.log
+
+      - name: Garde duree ffprobe (24,0 s)
+        run: |
+          set -o pipefail
+          command -v ffprobe >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
+          ffprobe -v error -show_entries format=duration -of csv=p=0 render/out/film-entreprises.mp4 | grep -E '^24\.0' | tee -a /tmp/copie.log || { echo "DUREE INATTENDUE"; exit 1; }
+
+      - name: Copier vers static/entreprises
+        run: |
+          set -o pipefail
+          mkdir -p static/entreprises
+          cp render/out/film-entreprises.mp4 static/entreprises/film-entreprises.mp4
+          cp /tmp/film-entreprises-poster.jpg static/entreprises/film-entreprises-poster.jpg
+          md5sum static/entreprises/film-entreprises.mp4 static/entreprises/film-entreprises-poster.jpg | tee -a /tmp/copie.log
+          ls -la static/entreprises/ | tee -a /tmp/copie.log
+
+      - name: Commit des fichiers statiques
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add static/entreprises/film-entreprises.mp4 static/entreprises/film-entreprises-poster.jpg
+          git commit -m "static: film entreprises (mp4 24 s + poster) pour la page Entreprises"
+          git push
+
+      - name: Commit du journal en cas d'echec
+        if: failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p copier-video
+          cp /tmp/copie.log copier-video/ERREUR.log || echo "pas de log" > copier-video/ERREUR.log
+          git add copier-video/ERREUR.log
+          git commit -m "diag: journal d'echec copie video entreprises"
+          git push || true
