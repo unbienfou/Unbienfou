@@ -1,0 +1,127 @@
+name: Rendu film entreprises (motion design 24 s)
+on:
+  push:
+    branches: [video-film-entreprises]
+    paths: ['render/inputs/GO.txt']
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: video-film-entreprises
+
+      - name: Garde - inputs complets
+        run: |
+          set -e
+          for f in animate_film.py musique_film.py; do
+            test -f "render/inputs/$f" || { echo "inputs incomplets: $f manquant"; exit 1; }
+          done
+          for f in cactus-cut.png logo240.png Gelasio-Italic-1d8bda4f.ttf Gelasio-BoldItalic-aa87e21b.ttf Gelasio-Regular-48c797fb.ttf; do
+            test -f "render/inputs/$f.b64" || { echo "inputs incomplets: $f.b64 manquant"; exit 1; }
+          done
+          touch /tmp/render.log
+
+      - name: Installer ffmpeg + python (Pillow, NumPy)
+        run: |
+          set -o pipefail
+          {
+            echo "=== ffmpeg check ==="
+            command -v ffmpeg && ffmpeg -version | head -2 || echo "FFMPEG ABSENT, installation..."
+          } 2>&1 | tee -a /tmp/render.log
+          if ! command -v ffmpeg; then
+            sudo apt-get update -qq 2>&1 | tee -a /tmp/render.log
+            sudo apt-get install -y -qq ffmpeg 2>&1 | tee -a /tmp/render.log
+          fi
+          python3 -m pip install --quiet --disable-pip-version-check pillow numpy 2>&1 | tee -a /tmp/render.log
+          ffmpeg -version | head -1 | tee -a /tmp/render.log
+          python3 -c "import PIL, numpy; print('Pillow', PIL.__version__, '| NumPy', numpy.__version__)" | tee -a /tmp/render.log
+
+      - name: Decoder les inputs binaires
+        run: |
+          set -o pipefail
+          cd render/inputs
+          base64 -d cactus-cut.png.b64 > cactus-cut.png
+          base64 -d logo240.png.b64 > logo240.png
+          base64 -d Gelasio-Italic-1d8bda4f.ttf.b64 > Gelasio-Italic-1d8bda4f.ttf
+          base64 -d Gelasio-BoldItalic-aa87e21b.ttf.b64 > Gelasio-BoldItalic-aa87e21b.ttf
+          base64 -d Gelasio-Regular-48c797fb.ttf.b64 > Gelasio-Regular-48c797fb.ttf
+          ls -la *.png *.ttf *.py 2>&1 | tee -a /tmp/render.log
+
+      - name: Verifier integrite (md5)
+        run: |
+          set -o pipefail
+          cd render/inputs
+          printf '%s\n' \
+            "977d2674a0c2c4cb4676380d56cb0bd7  animate_film.py" \
+            "72450b4a1cef3f322710f0919c28d0b7  musique_film.py" \
+            "aef6f6869548a37ed1bc31d3b53cb627  cactus-cut.png" \
+            "5a0f34b0517872bc494685ef1382db03  logo240.png" \
+            "8e57d0c4a37003f0326dd1b3a601bd00  Gelasio-Italic-1d8bda4f.ttf" \
+            "19d256bbaac7040890d5eb4a84859da9  Gelasio-BoldItalic-aa87e21b.ttf" \
+            "8a89fdaa5f95f8676c11d62f21b689f9  Gelasio-Regular-48c797fb.ttf" > attendus.md5
+          md5sum -c attendus.md5 2>&1 | tee -a /tmp/render.log
+
+      - name: Musique (synthese maison 24 s)
+        run: |
+          set -o pipefail
+          cd render/inputs
+          FONT_DIR=$PWD ASSET_DIR=$PWD python3 musique_film.py musique.wav 2>&1 | tee -a /tmp/render.log
+          md5sum musique.wav | tee -a /tmp/render.log
+
+      - name: Rendu des 720 frames (1920x1080 @ 30 fps)
+        run: |
+          set -o pipefail
+          cd render/inputs
+          FONT_DIR=$PWD ASSET_DIR=$PWD python3 animate_film.py --film /tmp/frames 2>&1 | tee -a /tmp/render.log
+          ls /tmp/frames | wc -l | tee -a /tmp/render.log
+          test -f /tmp/frames/f_0000.png -a -f /tmp/frames/f_0719.png || { echo "frames manquantes"; exit 1; }
+          du -sh /tmp/frames | tee -a /tmp/render.log
+
+      - name: Master H.264 + AAC (24,0 s)
+        run: |
+          set -o pipefail
+          mkdir -p render/out
+          ffmpeg -y -framerate 30 -i /tmp/frames/f_%04d.png -i render/inputs/musique.wav \
+            -map 0:v -map 1:a \
+            -c:v libx264 -crf 28 -preset slow -pix_fmt yuv420p -r 30 \
+            -c:a aac -b:a 128k -ar 44100 \
+            -movflags +faststart -t 24.0 \
+            render/out/film-entreprises.mp4 2>&1 | tail -12 | tee -a /tmp/render.log
+          ls -la render/out/ | tee -a /tmp/render.log
+          ffprobe -v error -show_entries format=duration,size \
+            -show_entries stream=codec_name,width,height,r_frame_rate,sample_rate \
+            -of default=noprint_wrappers=1 render/out/film-entreprises.mp4 2>&1 | tee -a /tmp/render.log
+          # duree attendue: 24,0 s, 1920x1080, 30 fps, h264+aac
+          ffprobe -v error -show_entries format=duration -of csv=p=0 render/out/film-entreprises.mp4 | grep -E '^24\.0' || { echo "DUREE INATTENDUE"; exit 1; }
+
+      - name: Stills QA (8 arrêts sur image)
+        run: |
+          set -o pipefail
+          mkdir -p render/out/qa
+          cp /tmp/frames/qa/*.jpg render/out/qa/
+          ls -la render/out/qa/ | tee -a /tmp/render.log
+
+      - name: Commit du MP4 + QA
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          md5sum render/out/film-entreprises.mp4 > render/out/MP4.md5
+          git add render/out/film-entreprises.mp4 render/out/MP4.md5 render/out/qa
+          git commit -m "video: film-entreprises.mp4 (motion design 24 s, rendu ffmpeg Actions)"
+          git push
+
+      - name: Commit du journal en cas d'echec
+        if: failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p render/out
+          cp /tmp/render.log render/out/ERREUR.log || echo "pas de log" > render/out/ERREUR.log
+          git add render/out/ERREUR.log
+          git commit -m "diag: journal d'echec du rendu film entreprises"
+          git push || true
