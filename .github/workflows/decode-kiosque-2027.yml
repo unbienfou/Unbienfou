@@ -1,0 +1,34 @@
+name: decode-kiosque-2027
+on:
+  push:
+    branches: [kiosque-2027-b64]
+    paths: [GO.txt]
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: kiosque-2027-b64 }
+      - name: Decoder b64 -> jpg
+        run: |
+          set -e
+          mkdir -p static/newsletter
+          base64 -d kiosque-2027.b64 > static/newsletter/kiosque-2027.jpg
+          head -c 3 static/newsletter/kiosque-2027.jpg | od -An -tx1 | grep -q "ff d8 ff" || { echo "ERREUR: signature JPEG absente"; exit 1; }
+          SIZE=$(wc -c < static/newsletter/kiosque-2027.jpg)
+          echo "Taille jpg: $SIZE octets"
+          [ "$SIZE" -gt 100000 ] || { echo "ERREUR: jpg trop petit"; exit 1; }
+      - name: Committer le jpg, retirer b64 + GO.txt
+        run: |
+          set -e
+          git config user.name "ubf-robot-livraison"
+          git config user.email "action@unbienfou.fr"
+          git add static/newsletter/kiosque-2027.jpg
+          git rm --cached kiosque-2027.b64 GO.txt
+          rm -f kiosque-2027.b64 GO.txt
+          git commit -m "livraison: static/newsletter/kiosque-2027.jpg (decode b64, pipeline lecon 37)" || echo "rien a committer"
+          git push origin HEAD:kiosque-2027-b64
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
