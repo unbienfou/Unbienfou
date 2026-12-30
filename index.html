@@ -712,7 +712,7 @@
   .sec .mini-new { vertical-align:middle; margin-left:6px; background:var(--gold-bg); color:#fffdf9; font-size:.42rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; border-radius:999px; }
   .count { font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
   .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
-  @media (max-width:900px){ .grid { grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:760px){ .grid { grid-template-columns:repeat(2,1fr); } }
   @media (max-width:600px){ .grid { grid-template-columns:1fr; } }
   .cat-thumb { position:relative; margin:-24px -24px 16px -24px; height:110px; overflow:hidden; border-radius:6px 6px 0 0; }
   .thumb-credit { position:absolute; bottom:0; left:0; right:0; padding:10px 8px 3px; font-size:9px; line-height:1.2; color:#fff; background:linear-gradient(transparent, rgba(0,0,0,.55)); }
@@ -1042,6 +1042,9 @@
   .v2-cols .grid { grid-template-columns:repeat(2,1fr); }
   @media (max-width:600px){ .v2-cols .grid{grid-template-columns:1fr} }
   .v2-cols .sec-title { margin-top:0; }
+  .v2-duo { display:grid; grid-template-columns:2fr 1fr; gap:28px; align-items:start; }
+  @media (max-width:760px){ .v2-duo{grid-template-columns:1fr} }
+  .v2-duo .v2-kicker { margin-top:0; }
   .palmares { background:var(--card); border:1px solid var(--hair); border-radius:8px; padding:22px 24px; box-shadow:var(--shadow); }
   .palmares-t { font-family:var(--serif); font-weight:700; font-size:1.25rem; margin-bottom:8px; }
   .palmares ol { list-style:none; counter-reset:top; }
@@ -1059,9 +1062,9 @@
   #rvCol .rv-section { margin:0; padding-top:0; border-top:none; }
   #rvCol .rv-card { flex-direction:column; }
   #rvCol .rv-cover { width:110px; }
-  /* === NAV SOBRE v2 (retour Tony 30/12 ~19h30 iPad : nav a droite sur une ligne, empilement seulement sur telephone) === */
+  /* === NAV SOBRE v3 (retour Tony 30/12 ~20h : nav a GAUCHE sur une ligne, duo video + palmares, articles x3) === */
   header { background:var(--card); border-bottom:2px solid #f0dfc2; }
-  .masthead { display:flex; align-items:center; justify-content:space-between; gap:18px; max-width:1160px; margin:0 auto; padding:14px 24px; }
+  .masthead { display:flex; align-items:center; justify-content:flex-start; gap:26px; max-width:1160px; margin:0 auto; padding:14px 24px; }
   .mh-brand { flex-direction:row; align-items:center; gap:14px; padding:0; }
   .mh-brand svg { width:52px; height:52px; flex:none; }
   .sn-id { display:flex; flex-direction:column; gap:3px; min-width:0; }
@@ -1084,7 +1087,7 @@
   .sn-cta:hover { background:var(--gold); }
   @media (max-width:1200px) {
     .mh-tag { display:none; }
-    .masthead { gap:12px; padding:12px 16px; }
+    .masthead { gap:20px; padding:12px 16px; }
     .masthead .mh-title { font-size:1.45rem; }
     .mh-brand svg { width:46px; height:46px; }
     .sn { gap:12px; font-size:.76rem; }
@@ -1092,7 +1095,7 @@
   }
   @media (max-width:600px) {
     .masthead { flex-direction:column; align-items:stretch; gap:10px; padding:12px 16px; }
-    .mh-brand { justify-content:center; }
+    .mh-brand { justify-content:flex-start; }
     .sn { gap:14px; font-size:.74rem; }
   }
 </style>
@@ -1551,11 +1554,10 @@ function renderMain() {
       "</div>";
 
     document.getElementById("main").innerHTML =
-      heroHTML + videoHTML +
-      '<div class="v2-cols"><div>' +
-        '<div class="sec-title"><h2>Tout ce qui fait du bien aujourd\'hui</h2><span class="count">' + list.length + " article(s) · deux éditions, 7h & 17h</span></div>" +
-        '<div class="grid">' + cards + "</div>" +
-      '</div><aside class="v2-aside">' + palmaresHTML + '<div id="rvCol"></div></aside></div>' +
+      heroHTML +
+      '<div class="v2-duo"><div>' + videoHTML + '</div><aside class="v2-aside">' + palmaresHTML + '<div id="rvCol"></div></aside></div>' +
+      '<div class="sec-title"><h2>Tout ce qui fait du bien aujourd\'hui</h2><span class="count">' + list.length + " article(s) · deux éditions, 7h & 17h</span></div>" +
+      '<div class="grid">' + cards + "</div>" +
       filmsHTML +
       newsletterHTML();
     try {
