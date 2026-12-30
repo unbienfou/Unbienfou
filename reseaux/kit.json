@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "visuels": [
     {
-      "titre": "Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027",
+      "titre": "Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels",
+      "rubrique": "sante",
+      "source": "Bpifrance | Presse",
+      "imagePath": "static/reseaux/2026-12-30.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-30.jpg",
+      "altText": "Illustration Un bien fou : Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels",
+      "legendes": {
+        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels »\n\nLe pôle de santé de Condé-sur-Noireau, en Normandie, a été réaménagé pour offrir plus de places aux médecins et infirmiers.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels\n\nLe pôle de santé de Condé-sur-Noireau, en Normandie, a été réaménagé pour offrir plus de places aux médecins et infirmiers.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+      },
+      "publie": false
+    },
+    {
+      "titre": "Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré",
       "rubrique": "ecologie",
-      "source": "Petites Affiches",
-      "imagePath": "static/reseaux/2026-12-29.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-29.jpg",
-      "altText": "Illustration Un bien fou : Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027",
+      "source": "Tecsol Quotidien",
+      "imagePath": "static/reseaux/2026-12-30-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-30-2.jpg",
+      "altText": "Illustration Un bien fou : Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré",
       "legendes": {
-        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027 »\n\nL’Université Côte d’Azur passe à l’autoconsommation collective avec une extension majeure de son parc solaire.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Provence-Alpes-Côte d’Azur : la boucle photovoltaïque s’étendra à tous les campus niçois en 2027\n\nL’Université Côte d’Azur passe à l’autoconsommation collective avec une extension majeure de son parc solaire.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré »\n\nÀ La Bazouge-de-Chemeré, en Mayenne, un projet innovant allie production solaire et élevage ovin.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré\n\nÀ La Bazouge-de-Chemeré, en Mayenne, un projet innovant allie production solaire et élevage ovin.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville",
-      "rubrique": "solidarite",
-      "source": "Ouest-France",
-      "imagePath": "static/reseaux/2026-12-29-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-29-2.jpg",
-      "altText": "Illustration Un bien fou : Des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville",
+      "titre": "Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027",
+      "rubrique": "ecologie",
+      "source": "Vert Le média",
+      "imagePath": "static/reseaux/2026-12-30-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-30-3.jpg",
+      "altText": "Illustration Un bien fou : Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027",
       "legendes": {
-        "linkedin": "☀️ Solidarité — une bonne nouvelle vérifiée.\n\n« Des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville »\n\nQuatre bénévoles ont été mis à l’honneur pour leur dévouement exceptionnel dans une association locale.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Des bénévoles récompensés pour leur engagement associatif à La Roche-Neuville\n\nQuatre bénévoles ont été mis à l’honneur pour leur dévouement exceptionnel dans une association locale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027 »\n\nL’Union européenne interdit à partir de 2027 les produits liés à la déforestation.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027\n\nL’Union européenne interdit à partir de 2027 les produits liés à la déforestation.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
-    },
-    {
-      "titre": "écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis",
-      "rubrique": "innovation",
-      "source": "Pour la Science",
-      "imagePath": "static/reseaux/2026-12-29-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-29-3.jpg",
-      "altText": "Illustration Un bien fou : Écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis",
-      "legendes": {
-        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« Écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis »\n\nDes chercheurs explorent une méthode prometteuse pour restaurer les récifs coralliens endommagés.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Écologie : la fusion avec des coraux sains, une piste pour régénérer les coraux blanchis\n\nDes chercheurs explorent une méthode prometteuse pour restaurer les récifs coralliens endommagés.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
-      },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
