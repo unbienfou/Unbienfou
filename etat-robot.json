@@ -1,59 +1,37 @@
 {
-  "date": "2026-12-31T06:36:54.866Z",
-  "edition": "7 h",
-  "fluxTotal": 122,
-  "fluxActifs": 118,
+  "date": "2026-12-31T13:03:37.579Z",
+  "edition": "17 h",
+  "fluxTotal": 127,
+  "fluxActifs": 121,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
     "https://www.fftri.com/actualite/feed/",
+    "https://www.directvelo.com/feed",
+    "https://trustmyscience.com/feed/",
     "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 10,
-  "articlesTotal": 39,
-  "photosArticles": 39,
-  "illustrationsIA": 38,
+  "nouveauxArticles": 8,
+  "articlesTotal": 33,
+  "photosArticles": 33,
+  "illustrationsIA": 32,
   "gatesNiveau1": [],
-  "rubriquesVides": [
-    "insolite"
-  ],
+  "rubriquesVides": [],
   "titresEcartes": [
-    "[france] Quels sont les bienfaits de la noix de muscade ?",
-    "[france] La culture peut-elle soigner ?",
-    "[regions] Alsace. Pour la meilleure sommelière de France en 2014, Caroline Furstoss, le crémant se m",
-    "[europe] « On a de quoi être fiers » : la loi anti-déforestation de l’Union européenne entre partie",
+    "[france] Relation intime : Comment réagir lorsque son partenaire insiste après un refus ?",
+    "[france] Derniers v&#x153;ux d'Emmanuel Macron : un discours &#xE0; l'heure du bilan pour le pr&#xE",
+    "[regions] Deux permis suspendus pour usage répété de drogues, même loin du volant : la Vienne expéri",
+    "[regions] Entre protection des oursins et quotas de pêche, les professionnels corses cherchent un éq",
     "[europe] Les traditions du Nouvel An les plus insolites en Europe - Les Frontaliers",
-    "[sport] Eyzin-Pinet. Le volant rime avec convivialité pour le Badminton d’Eyzin-Pinet - Le Dauphin",
-    "[innovation] Les cinq pistes poussées par la France et l'Allemagne pour doper l'innovation en Europe - ",
-    "[innovation] Un projet de data center proche des jardins de Monet “inquiète la France rurale”",
-    "[ecologie] À Lanester, retour sur l’année 2026 marquée par un nouveau mandat municipal, la fin d’une ",
-    "[sante] Manifestation en Israël, Ebola en RDC et El Niño en Bolivie : les informations de la nuit",
-    "[solidarite] Budget : La réduction d’impôt pour frais de scolarité disparaît le 1er janvier 2027",
-    "[solidarite] Où en est l’enquête après l’incendie du bar Le Constellation à Crans-Montana au Nouvel An ",
-    "[culture] John Turturro : “Les pickpockets s’habillent toujours très bien”",
-    "[insolite] Disparition de Joy Valentin : « Notre fille avait tant de rêves », l’hommage émouvant de s",
-    "[insolite] Côte d’Ivoire : Les images du concert du rappeur Tiakola, stoppé après des évanouissements"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "transplantation hépatique : une opération record en douze heures",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "musique : Angélique Kidjo, une star africaine qui conquiert le monde",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "cinéma : « You Can See Everything » cartonne aux États-Unis",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[sport] Sports - Premier League : Arsenal reprend le large après sa victoire à Fulham - France 24",
+    "[innovation] Il rêvait d’être poète, a suivi des études d’ingénieur : aujourd’hui, il crée des animaux ",
+    "[innovation] « La France a des atouts à faire valoir dans la bataille mondiale contre le cancer » - Les",
+    "[ecologie] &quot;Trois terrains de football qu&#039;on mettrait l&#039;un à côté de l&#039;autre&quot",
+    "[sante] États-Unis: des patients vont se faire injecter de l'eau de javel pour tenter de guérir du",
+    "[sante] L'&#xE9;pid&#xE9;mie de grippe marque le pas en France et le Covid recule",
+    "[solidarite] Rassemblement / Solidarité Cuba - France Palestine Solidarité",
+    "[culture] &quot;Un concert de fête, de couleurs et de rythmes&quot; : après trois mois de fermeture ",
+    "[culture] C’est le plus gros succès français de tous les temps : son remake italien a déjà deux suit",
+    "[insolite] QUIZ. Avez-vous bien suivi l’actualité du Mans en 2026 ? Commerces, record, insolite, 24 H"
+  ]
 }
