@@ -6,8 +6,98 @@
     <atom:link href="https://www.unbienfou.fr/rss.xml" rel="self" type="application/rss+xml" />
     <description>Trois bonnes nouvelles vérifiées chaque matin : santé, écologie, solidarité, sport, innovation, culture.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:17:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:37:08 GMT</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Bretagne : un record d’installations d’agriculteurs en 2026, malgré les défis climatiques</title>
+      <description><![CDATA[En 2026, la Bretagne a enregistré un nombre inédit d’installations agricoles. Les nouveaux agriculteurs misent sur l’innovation pour préserver leur santé et leur activité face aux aléas climatiques.]]></description>
+      <link>https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-challenge-est-aussi-de-s-equiper-pour-garder-la-sante-jusqu-au-bout-un-record-d-installations-d-agriculteurs-en-bretagne_8349995.html#xtor=RSS-3-%5Bfrance%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-challenge-est-aussi-de-s-equiper-pour-garder-la-sante-jusqu-au-bout-un-record-d-installations-d-agriculteurs-en-bretagne_8349995.html#xtor=RSS-3-%5Bfrance%5D</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-challenge-est-aussi-de-s-equiper-pour-garder-la-sante-jusqu-au-bout-un-record-d-installations-d-agriculteurs-en-bretagne_8349995.html#xtor=RSS-3-%5Bfrance%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Outre-mer : la Guadeloupe lance des menus de fête accessibles pour le réveillon</title>
+      <description><![CDATA[En Guadeloupe, des associations proposent des menus de fête pour le réveillon de la Saint-Sylvestre, sans exploser les budgets. Une initiative solidaire pour permettre à tous de célébrer dignement.]]></description>
+      <link>https://la1ere.franceinfo.fr/guadeloupe/reveillon-de-la-saint-sylvestre-des-menus-de-fete-sans-faire-exploser-l-addition-1772087.html</link>
+      <guid isPermaLink="true">https://la1ere.franceinfo.fr/guadeloupe/reveillon-de-la-saint-sylvestre-des-menus-de-fete-sans-faire-exploser-l-addition-1772087.html</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Régions</category>
+      <source url="https://la1ere.franceinfo.fr/guadeloupe/reveillon-de-la-saint-sylvestre-des-menus-de-fete-sans-faire-exploser-l-addition-1772087.html">Un bien fou (la1ere.franceinfo.fr)</source>
+    </item>
+    <item>
+      <title>Espace : deux astronautes réussissent une réparation de cinq heures à l’extérieur de l’ISS</title>
+      <description><![CDATA[Deux astronautes ont mené à bien une réparation de cinq heures à l’extérieur de la Station Spatiale Internationale. Une opération technique qui marque une étape importante pour la maintenance des infrastructures spatiales.]]></description>
+      <link>https://www.franceinfo.fr/sciences/espace/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss-apres-cinq-heures-d-intervention_8348963.html#xtor=RSS-3-%5Bsciences%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/sciences/espace/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss-apres-cinq-heures-d-intervention_8348963.html#xtor=RSS-3-%5Bsciences%5D</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Innovation</category>
+      <source url="https://www.franceinfo.fr/sciences/espace/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss-apres-cinq-heures-d-intervention_8348963.html#xtor=RSS-3-%5Bsciences%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Obésité : des médicaments révolutionnaires changent la donne</title>
+      <description><![CDATA[De nouveaux médicaments transforment la lutte contre l’obésité. Une avancée qui pourrait sauver des milliers de vies chaque année.]]></description>
+      <link>https://www.franceinfo.fr/sante/des-medicaments-qui-changent-tout-dans-la-lutte-contre-l-obesite_8350499.html#xtor=RSS-3-%5Bsante%5D</link>
+      <guid isPermaLink="true">https://www.franceinfo.fr/sante/des-medicaments-qui-changent-tout-dans-la-lutte-contre-l-obesite_8350499.html#xtor=RSS-3-%5Bsante%5D</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://www.franceinfo.fr/sante/des-medicaments-qui-changent-tout-dans-la-lutte-contre-l-obesite_8350499.html#xtor=RSS-3-%5Bsante%5D">Un bien fou (France Info)</source>
+    </item>
+    <item>
+      <title>Transplantation hépatique : une opération record en douze heures</title>
+      <description><![CDATA[Une transplantation hépatique a été réalisée en seulement douze heures, un record pour ce type d’intervention. Une prouesse médicale qui change le pronostic des patients.]]></description>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxNNERUR0RkUDdVdUhHcDBOcTZScHhKeERkaExPU2NQcGpWOFYzc2h5OUpiS0pMdEdzbUlLY1BXdnZTZXdERVI4ZE1WYnVRWTlHMjlPRTRmV0Vod1NDUnlRNV9SeGIxV0hRdUt2UHlrWlpkbFhRWDJOeTRISEp5T2R1LXBmWlVnWmlZMUpma2tRUzliZTg2Nll0cmZkUG42Zw?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMingFBVV95cUxNNERUR0RkUDdVdUhHcDBOcTZScHhKeERkaExPU2NQcGpWOFYzc2h5OUpiS0pMdEdzbUlLY1BXdnZTZXdERVI4ZE1WYnVRWTlHMjlPRTRmV0Vod1NDUnlRNV9SeGIxV0hRdUt2UHlrWlpkbFhRWDJOeTRISEp5T2R1LXBmWlVnWmlZMUpma2tRUzliZTg2Nll0cmZkUG42Zw?oc=5</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Santé</category>
+      <source url="https://news.google.com/rss/articles/CBMingFBVV95cUxNNERUR0RkUDdVdUhHcDBOcTZScHhKeERkaExPU2NQcGpWOFYzc2h5OUpiS0pMdEdzbUlLY1BXdnZTZXdERVI4ZE1WYnVRWTlHMjlPRTRmV0Vod1NDUnlRNV9SeGIxV0hRdUt2UHlrWlpkbFhRWDJOeTRISEp5T2R1LXBmWlVnWmlZMUpma2tRUzliZTg2Nll0cmZkUG42Zw?oc=5">Un bien fou (Entrevue.fr)</source>
+    </item>
+    <item>
+      <title>Musique : Angélique Kidjo, une star africaine qui conquiert le monde</title>
+      <description><![CDATA[Angélique Kidjo, originaire du Bénin, a conquis le monde avec sa musique. Une carrière internationale qui met en lumière la richesse culturelle africaine.]]></description>
+      <link>https://www.lefigaro.fr/musique/de-cotonou-a-paris-comment-angelique-kidjo-a-conquis-le-monde-20261230</link>
+      <guid isPermaLink="true">https://www.lefigaro.fr/musique/de-cotonou-a-paris-comment-angelique-kidjo-a-conquis-le-monde-20261230</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.lefigaro.fr/musique/de-cotonou-a-paris-comment-angelique-kidjo-a-conquis-le-monde-20261230">Un bien fou (Le Figaro)</source>
+    </item>
+    <item>
+      <title>Cinéma : « You Can See Everything » cartonne aux États-Unis</title>
+      <description><![CDATA[Le documentaire « You Can See Everything », qui raconte l’histoire d’une faussaire de la Silicon Valley, connaît un succès phénoménal aux États-Unis. Une preuve que les récits insolites captivent le public.]]></description>
+      <link>https://www.courrierinternational.com/article/cinema-you-can-see-everything-pourquoi-ce-documentaire-a-connu-un-succes-phenomenal-aux-etats-unis_293884_1</link>
+      <guid isPermaLink="true">https://www.courrierinternational.com/article/cinema-you-can-see-everything-pourquoi-ce-documentaire-a-connu-un-succes-phenomenal-aux-etats-unis_293884_1</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.courrierinternational.com/article/cinema-you-can-see-everything-pourquoi-ce-documentaire-a-connu-un-succes-phenomenal-aux-etats-unis_293884_1">Un bien fou (Courrier International)</source>
+    </item>
+    <item>
+      <title>Patrimoine : le maire de Londres plaide pour un partage des marbres du Parthénon</title>
+      <description><![CDATA[Le maire de Londres a proposé un partage des marbres du Parthénon, réclamés par la Grèce. Une initiative qui relance le débat sur la restitution des œuvres d’art.]]></description>
+      <link>https://www.lefigaro.fr/culture/patrimoine/le-maire-de-londres-plaide-pour-un-partage-des-marbres-du-parthenon-reclames-par-la-grece-20261230</link>
+      <guid isPermaLink="true">https://www.lefigaro.fr/culture/patrimoine/le-maire-de-londres-plaide-pour-un-partage-des-marbres-du-parthenon-reclames-par-la-grece-20261230</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Culture</category>
+      <source url="https://www.lefigaro.fr/culture/patrimoine/le-maire-de-londres-plaide-pour-un-partage-des-marbres-du-parthenon-reclames-par-la-grece-20261230">Un bien fou (Le Figaro)</source>
+    </item>
+    <item>
+      <title>Biodiversité : une commune italienne accorde des droits aux abeilles</title>
+      <description><![CDATA[Une commune du sud de l’Italie a adopté une résolution accordant des droits aux abeilles. Une première en Europe qui protège les pollinisateurs.]]></description>
+      <link>https://vert.eco/biodiversite/cest-une-premiere-en-europe-dans-cette-commune-du-sud-de-litalie-les-abeilles-ont-desormais-des-droits/</link>
+      <guid isPermaLink="true">https://vert.eco/biodiversite/cest-une-premiere-en-europe-dans-cette-commune-du-sud-de-litalie-les-abeilles-ont-desormais-des-droits/</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Écologie</category>
+      <source url="https://vert.eco/biodiversite/cest-une-premiere-en-europe-dans-cette-commune-du-sud-de-litalie-les-abeilles-ont-desormais-des-droits/">Un bien fou (Vert)</source>
+    </item>
+    <item>
+      <title>Badminton : les billets pour les Championnats de France 2027 s'arrachent</title>
+      <description><![CDATA[Les Championnats de France de badminton 2027 suscitent un engouement croissant. Avec 4 500 billets déjà vendus, l'événement s'annonce comme un rendez-vous majeur.]]></description>
+      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzEzQkxlS0U4aDlQbFZyd2sybEtBZWZxNjNhRkp0Z3hCcjZfa3pnNjAyMTlqazczaTVmRTNLeHF1aFpYLVNRUWNWZ2FDajlocm5PM0t3MlU4UnROVmxEalV6RW5xTEE5TjhHYkxEcUR5NUlWUTFWaFNDSzU0dVVrZmdpbFQtZk1pZFJuTXpabEkxRjgwSHBvZlIyTnR5SmwtLVRoLWNnWEh1ZDBfTjZrVg?oc=5</link>
+      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzEzQkxlS0U4aDlQbFZyd2sybEtBZWZxNjNhRkp0Z3hCcjZfa3pnNjAyMTlqazczaTVmRTNLeHF1aFpYLVNRUWNWZ2FDajlocm5PM0t3MlU4UnROVmxEalV6RW5xTEE5TjhHYkxEcUR5NUlWUTFWaFNDSzU0dVVrZmdpbFQtZk1pZFJuTXpabEkxRjgwSHBvZlIyTnR5SmwtLVRoLWNnWEh1ZDBfTjZrVg?oc=5</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Sport</category>
+      <source url="https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzEzQkxlS0U4aDlQbFZyd2sybEtBZWZxNjNhRkp0Z3hCcjZfa3pnNjAyMTlqazczaTVmRTNLeHF1aFpYLVNRUWNWZ2FDajlocm5PM0t3MlU4UnROVmxEalV6RW5xTEE5TjhHYkxEcUR5NUlWUTFWaFNDSzU0dVVrZmdpbFQtZk1pZFJuTXpabEkxRjgwSHBvZlIyTnR5SmwtLVRoLWNnWEh1ZDBfTjZrVg?oc=5">Un bien fou (Presse francaise)</source>
+    </item>
     <item>
       <title>Vendée : un cargo en détresse secouru près d’un parc éolien en mer</title>
       <description><![CDATA[Un cargo de 89 mètres à la dérive a nécessité l’intervention de moyens maritimes et aériens pour éviter une catastrophe écologique. Les équipes de secours ont réussi à le stabiliser malgré des conditions météo difficiles.]]></description>
@@ -25,15 +115,6 @@
       <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
       <category>Solidarité</category>
       <source url="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdWs4bGoyMzlQYlBHQ3JTRzd6MlFRZks0eXhFUm1pTlJZbFpnakpGcFpiMWdyQlpYZENzenktNVFEczJLS1R3UW16Wlc1aUhMT0JCNFBtS3Z4RU5GSmdzVHFZQ3c2ZnRyMnlMTTdEVzlVYXJRVU4xOUtZYjhMOTkxaTVHT3ZBQktjU1J1SUpYaFRhNU5VRUI4dmtxb1plVGJKUEk4U1haVFpFcGVmZEYzbWEteVZEbHlLTDhMRnI0TlVtc3VRdVVHTmVOT1ExYjN6Y0ZwcHI3dHZZY2NnUkRtWg?oc=5">Un bien fou (maville.com)</source>
-    </item>
-    <item>
-      <title>Musique : Angélique Kidjo, ambassadrice de la culture africaine, primée à Paris</title>
-      <description><![CDATA[La chanteuse béninoise Angélique Kidjo a reçu un prix pour son engagement en faveur de la culture africaine et de l’écologie. Son parcours inspire des milliers de personnes à travers le monde.]]></description>
-      <link>https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/angelique-kidjo-et-le-declic-ecologique-de-la-maternite-a-ce-moment-la-je-sais-que-je-dois-prendre-mes-responsabilites_8314788.html#xtor=RSS-3-%5Bculture%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/angelique-kidjo-et-le-declic-ecologique-de-la-maternite-a-ce-moment-la-je-sais-que-je-dois-prendre-mes-responsabilites_8314788.html#xtor=RSS-3-%5Bculture%5D</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Culture</category>
-      <source url="https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/angelique-kidjo-et-le-declic-ecologique-de-la-maternite-a-ce-moment-la-je-sais-que-je-dois-prendre-mes-responsabilites_8314788.html#xtor=RSS-3-%5Bculture%5D">Un bien fou (France Info)</source>
     </item>
     <item>
       <title>Littérature : le prix Goncourt booste les ventes du dernier livre de Philippe Jaenada</title>
@@ -59,7 +140,7 @@
       <link>https://sante.lefigaro.fr/medecine/ces-13-etonnantes-histoires-medicales-qui-vous-ont-peut-etre-echappe-en-2026-20261230</link>
       <guid isPermaLink="true">https://sante.lefigaro.fr/medecine/ces-13-etonnantes-histoires-medicales-qui-vous-ont-peut-etre-echappe-en-2026-20261230</guid>
       <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
+      <category>Innovation</category>
       <source url="https://sante.lefigaro.fr/medecine/ces-13-etonnantes-histoires-medicales-qui-vous-ont-peut-etre-echappe-en-2026-20261230">Un bien fou (Presse francaise)</source>
     </item>
     <item>
@@ -68,7 +149,7 @@
       <link>https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQkE1bEpvTkJqQVVQdU5JYlltQ1Zkc2NwSFdOdGNkVS1qU1hwaWl1SjFjbHhjaVhDY0ROMThCRWptNGFJay1xNzRrVWl1ZWd5OEs3SmdsZHhucF93ejhRNGZ2MWYtTkx5Y2hpNDNwMDBfeHVoa3B0ZU9uUnh0UkN5WWdRM2dGSUllallRVlFJaTRqdXdqVko2NDZYTnZMbEhWYXlIc2t0VWx4Yjl5ZnVsMjNTUzFEdU5fU0puQ3ZUUTdnWmNqVXE4ZVIzMl9sZXZVTlFnanB3TzU1N0Mzb3ZfMHBsS3p5QUFpYTZVVEUtaEJua201?oc=5</link>
       <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQkE1bEpvTkJqQVVQdU5JYlltQ1Zkc2NwSFdOdGNkVS1qU1hwaWl1SjFjbHhjaVhDY0ROMThCRWptNGFJay1xNzRrVWl1ZWd5OEs3SmdsZHhucF93ejhRNGZ2MWYtTkx5Y2hpNDNwMDBfeHVoa3B0ZU9uUnh0UkN5WWdRM2dGSUllallRVlFJaTRqdXdqVko2NDZYTnZMbEhWYXlIc2t0VWx4Yjl5ZnVsMjNTUzFEdU5fU0puQ3ZUUTdnWmNqVXE4ZVIzMl9sZXZVTlFnanB3TzU1N0Mzb3ZfMHBsS3p5QUFpYTZVVEUtaEJua201?oc=5</guid>
       <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Insolite</category>
+      <category>Écologie</category>
       <source url="https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQkE1bEpvTkJqQVVQdU5JYlltQ1Zkc2NwSFdOdGNkVS1qU1hwaWl1SjFjbHhjaVhDY0ROMThCRWptNGFJay1xNzRrVWl1ZWd5OEs3SmdsZHhucF93ejhRNGZ2MWYtTkx5Y2hpNDNwMDBfeHVoa3B0ZU9uUnh0UkN5WWdRM2dGSUllallRVlFJaTRqdXdqVko2NDZYTnZMbEhWYXlIc2t0VWx4Yjl5ZnVsMjNTUzFEdU5fU0puQ3ZUUTdnWmNqVXE4ZVIzMl9sZXZVTlFnanB3TzU1N0Mzb3ZfMHBsS3p5QUFpYTZVVEUtaEJua201?oc=5">Un bien fou (Presse francaise)</source>
     </item>
     <item>
@@ -196,87 +277,6 @@
       <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
       <category>Europe</category>
       <source url="https://fr.euronews.com/video/2026/12/29/des-centaines-de-personnes-dansent-en-peaux-dours-au-festival-des-ours-dansants-en-roumani">Un bien fou (Euronews)</source>
-    </item>
-    <item>
-      <title>Vatican : le pape Léon XIV accueille Max, un chow-chow à la crinière de lion</title>
-      <description><![CDATA[Le pape Léon XIV a accueilli Max, un chow-chow au pelage impressionnant, dans ses appartements privés. Une rencontre qui a touché les fidèles et les amateurs d’animaux.]]></description>
-      <link>https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion</link>
-      <guid isPermaLink="true">https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Régions</category>
-      <source url="https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion">Un bien fou (France 24)</source>
-    </item>
-    <item>
-      <title>Biologie : des cellules mi-animales, mi-végétales développées par des chercheurs japonais</title>
-      <description><![CDATA[Des chercheurs japonais ont créé des cellules hybrides, mi-animales, mi-végétales. Une avancée qui pourrait révolutionner la biologie et l’agriculture.]]></description>
-      <link>https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-des-chercheurs-developpent-des-cellules-mi-animales-mi-vegetales_8319738.html#xtor=RSS-3-%5Bsciences%5D</link>
-      <guid isPermaLink="true">https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-des-chercheurs-developpent-des-cellules-mi-animales-mi-vegetales_8319738.html#xtor=RSS-3-%5Bsciences%5D</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <source url="https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-des-chercheurs-developpent-des-cellules-mi-animales-mi-vegetales_8319738.html#xtor=RSS-3-%5Bsciences%5D">Un bien fou (Franceinfo)</source>
-    </item>
-    <item>
-      <title>Énergie : une batterie comestible en forme de nouille pour révolutionner les implants médicaux</title>
-      <description><![CDATA[Des chercheurs ont créé B-noodle, une batterie comestible en forme de nouille. Une solution innovante pour les implants médicaux, sans risque pour le patient.]]></description>
-      <link>https://trustmyscience.com/b-noodle-cette-batterie-comestible-en-forme-de-nouille-pourrait-revolutionner-les-implants-medicaux/</link>
-      <guid isPermaLink="true">https://trustmyscience.com/b-noodle-cette-batterie-comestible-en-forme-de-nouille-pourrait-revolutionner-les-implants-medicaux/</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Innovation</category>
-      <source url="https://trustmyscience.com/b-noodle-cette-batterie-comestible-en-forme-de-nouille-pourrait-revolutionner-les-implants-medicaux/">Un bien fou (Trust My Science)</source>
-    </item>
-    <item>
-      <title>Recyclage : des sapins recyclés à 100 % dans la plupart des communes françaises</title>
-      <description><![CDATA[La collecte des sapins de Noël a commencé dans la plupart des communes. Une initiative qui permet de recycler 100 % des arbres et de les transformer en compost ou en paillage.]]></description>
-      <link>https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/bethune/des-sapins-recycles-a-100-la-collecte-des-arbres-de-noel-commence-dans-la-plupart-des-communes-3473057.html</link>
-      <guid isPermaLink="true">https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/bethune/des-sapins-recycles-a-100-la-collecte-des-arbres-de-noel-commence-dans-la-plupart-des-communes-3473057.html</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/bethune/des-sapins-recycles-a-100-la-collecte-des-arbres-de-noel-commence-dans-la-plupart-des-communes-3473057.html">Un bien fou (France 3 Régions)</source>
-    </item>
-    <item>
-      <title>Biodiversité : victoire face au cadmium, recul de la déforestation et protection du grand tétras</title>
-      <description><![CDATA[En 2026, la France a enregistré des avancées majeures pour l’écologie : victoire contre la pollution au cadmium, recul de la déforestation et protection renforcée du grand tétras.]]></description>
-      <link>https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/</link>
-      <guid isPermaLink="true">https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/">Un bien fou (Vert.eco)</source>
-    </item>
-    <item>
-      <title>Énergies renouvelables : la boucle d’autoconsommation collective du Golfe de Saint-Tropez tire la COP du Var vers le haut</title>
-      <description><![CDATA[La boucle d’autoconsommation collective du Golfe de Saint-Tropez a permis de réduire les coûts énergétiques et de promouvoir les énergies renouvelables. Une initiative qui inspire d’autres territoires.]]></description>
-      <link>https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMUtNSC0telFkd05nOHp5V05zSnZCVGF2UVZmTmJwaV9odHNnd204TWJ5NkJPSURURjBlSElHLUJIUjhTaDd3NnM2QVJQNi15eG4wanVlSTFWMFZkWXVZUUJ1b2ZLY2k2ZTZNNGlscEhEOHV1b01RZ3RaZEVaMm9pZ193eS1RZjRpTkdsdElhM3plTVVjekVDUUZXdk1KQUh3a3pELWVoRFV4SjJmT3RIMlB4OTljWDdmQTVLdE5SNHZYa3UteVZLLXhkUlFRbzRJLThKM0lrajRNcXo1V3Etd2JvYklyUlBXajk0UV9IMXhfX2t5Wl9xOUI2X1U?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMUtNSC0telFkd05nOHp5V05zSnZCVGF2UVZmTmJwaV9odHNnd204TWJ5NkJPSURURjBlSElHLUJIUjhTaDd3NnM2QVJQNi15eG4wanVlSTFWMFZkWXVZUUJ1b2ZLY2k2ZTZNNGlscEhEOHV1b01RZ3RaZEVaMm9pZ193eS1RZjRpTkdsdElhM3plTVVjekVDUUZXdk1KQUh3a3pELWVoRFV4SjJmT3RIMlB4OTljWDdmQTVLdE5SNHZYa3UteVZLLXhkUlFRbzRJLThKM0lrajRNcXo1V3Etd2JvYklyUlBXajk0UV9IMXhfX2t5Wl9xOUI2X1U?oc=5</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Écologie</category>
-      <source url="https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMUtNSC0telFkd05nOHp5V05zSnZCVGF2UVZmTmJwaV9odHNnd204TWJ5NkJPSURURjBlSElHLUJIUjhTaDd3NnM2QVJQNi15eG4wanVlSTFWMFZkWXVZUUJ1b2ZLY2k2ZTZNNGlscEhEOHV1b01RZ3RaZEVaMm9pZ193eS1RZjRpTkdsdElhM3plTVVjekVDUUZXdk1KQUh3a3pELWVoRFV4SjJmT3RIMlB4OTljWDdmQTVLdE5SNHZYa3UteVZLLXhkUlFRbzRJLThKM0lrajRNcXo1V3Etd2JvYklyUlBXajk0UV9IMXhfX2t5Wl9xOUI2X1U?oc=5">Un bien fou (Nice-Matin)</source>
-    </item>
-    <item>
-      <title>Cardiologie : un cardiologue algérien obtient gain de cause pour exercer librement en France</title>
-      <description><![CDATA[Un cardiologue algérien, empêché d’exercer librement en France, a obtenu gain de cause devant la justice. Une victoire pour la reconnaissance des diplômes étrangers.]]></description>
-      <link>https://www.20minutes.fr/societe/4272605-20261229-cardiologue-algerien-empeche-exercer-librement-france-obtient-gain-cause-devant-justice?at_medium=display&amp;at_campaign=149</link>
-      <guid isPermaLink="true">https://www.20minutes.fr/societe/4272605-20261229-cardiologue-algerien-empeche-exercer-librement-france-obtient-gain-cause-devant-justice?at_medium=display&amp;at_campaign=149</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://www.20minutes.fr/societe/4272605-20261229-cardiologue-algerien-empeche-exercer-librement-france-obtient-gain-cause-devant-justice?at_medium=display&amp;at_campaign=149">Un bien fou (20 Minutes)</source>
-    </item>
-    <item>
-      <title>Pédiatrie : un bébé opéré dans le ventre de sa mère à 27 semaines de grossesse</title>
-      <description><![CDATA[À 27 semaines de grossesse, un bébé a été opéré dans le ventre de sa mère pour une malformation cardiaque grave. Une intervention rare et réussie qui a sauvé sa vie.]]></description>
-      <link>https://news.google.com/rss/articles/CBMiqAJBVV95cUxNU2Z2QVY5TllPbzFnVzBWNmNlQmx2T1pfeWw3M2tpWm1SN0lJZzd1dHZTVXl6QjVfS242MVNKRlZaZVZSdjJxZmF6R3ZQSk9raDdwVjhMbHlDb1YwU1JyTzdVRGhaVkJOLUpwVjBWRC1uRVR5eFo4c1ZZNS1sd19Ia2diWE5QV01EcTJOZGxVVk1oWHhQelJmYTh0ektfQlpiNzhlYUtxRkJCU0p2WlZUWm1MTVlDbXRkTnVLaUZvV1JNMHNvR2hYWno3Y0Vlb1MzLW45TndSQXItWUVoTDhJdVFpdTFKN0tROTlUaFF1RHFObm5JSTU3Rkp1UkN4QTFHSUg3WG5qb2lnSVRMb1NVNmFqeDdyU2VKTHM3TTFkNEVGRlNVZXJzSw?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMiqAJBVV95cUxNU2Z2QVY5TllPbzFnVzBWNmNlQmx2T1pfeWw3M2tpWm1SN0lJZzd1dHZTVXl6QjVfS242MVNKRlZaZVZSdjJxZmF6R3ZQSk9raDdwVjhMbHlDb1YwU1JyTzdVRGhaVkJOLUpwVjBWRC1uRVR5eFo4c1ZZNS1sd19Ia2diWE5QV01EcTJOZGxVVk1oWHhQelJmYTh0ektfQlpiNzhlYUtxRkJCU0p2WlZUWm1MTVlDbXRkTnVLaUZvV1JNMHNvR2hYWno3Y0Vlb1MzLW45TndSQXItWUVoTDhJdVFpdTFKN0tROTlUaFF1RHFObm5JSTU3Rkp1UkN4QTFHSUg3WG5qb2lnSVRMb1NVNmFqeDdyU2VKTHM3TTFkNEVGRlNVZXJzSw?oc=5</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Santé</category>
-      <source url="https://news.google.com/rss/articles/CBMiqAJBVV95cUxNU2Z2QVY5TllPbzFnVzBWNmNlQmx2T1pfeWw3M2tpWm1SN0lJZzd1dHZTVXl6QjVfS242MVNKRlZaZVZSdjJxZmF6R3ZQSk9raDdwVjhMbHlDb1YwU1JyTzdVRGhaVkJOLUpwVjBWRC1uRVR5eFo4c1ZZNS1sd19Ia2diWE5QV01EcTJOZGxVVk1oWHhQelJmYTh0ektfQlpiNzhlYUtxRkJCU0p2WlZUWm1MTVlDbXRkTnVLaUZvV1JNMHNvR2hYWno3Y0Vlb1MzLW45TndSQXItWUVoTDhJdVFpdTFKN0tROTlUaFF1RHFObm5JSTU3Rkp1UkN4QTFHSUg3WG5qb2lnSVRMb1NVNmFqeDdyU2VKTHM3TTFkNEVGRlNVZXJzSw?oc=5">Un bien fou (Ouest-France)</source>
-    </item>
-    <item>
-      <title>Sécurité : un passage de témoin réussi chez les sauveteurs en mer à La Hague</title>
-      <description><![CDATA[Les sauveteurs en mer de La Hague ont organisé un passage de témoin réussi entre deux générations de bénévoles. Une transition qui garantit la pérennité du service.]]></description>
-      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxQRnBDNjVTcGNZVkNjS0I0MDZkdDlYUGdSdUlFZkQ4MFRtTjAyY1FOcnZnUzNjOFZBSTI3WjBRdl9OVWluZ2lRY0Vrd2huRU9TMjR3cVZlUmpXMFRCU255Z1RVOU5jZVJKeWRhZFBEb28yamZUVF9FMU5SeGE2dTN6M2hGeHZkV04yZm1Db3BfS0xubTVndi1TbGJReENIT2xxbDVDNW1mUGtCUzVlZm5IY1BPUU1kdjE0VFRqbDFn?oc=5</link>
-      <guid isPermaLink="true">https://news.google.com/rss/articles/CBMivgFBVV95cUxQRnBDNjVTcGNZVkNjS0I0MDZkdDlYUGdSdUlFZkQ4MFRtTjAyY1FOcnZnUzNjOFZBSTI3WjBRdl9OVWluZ2lRY0Vrd2huRU9TMjR3cVZlUmpXMFRCU255Z1RVOU5jZVJKeWRhZFBEb28yamZUVF9FMU5SeGE2dTN6M2hGeHZkV04yZm1Db3BfS0xubTVndi1TbGJReENIT2xxbDVDNW1mUGtCUzVlZm5IY1BPUU1kdjE0VFRqbDFn?oc=5</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
-      <category>Solidarité</category>
-      <source url="https://news.google.com/rss/articles/CBMivgFBVV95cUxQRnBDNjVTcGNZVkNjS0I0MDZkdDlYUGdSdUlFZkQ4MFRtTjAyY1FOcnZnUzNjOFZBSTI3WjBRdl9OVWluZ2lRY0Vrd2huRU9TMjR3cVZlUmpXMFRCU255Z1RVOU5jZVJKeWRhZFBEb28yamZUVF9FMU5SeGE2dTN6M2hGeHZkV04yZm1Db3BfS0xubTVndi1TbGJReENIT2xxbDVDNW1mUGtCUzVlZm5IY1BPUU1kdjE0VFRqbDFn?oc=5">Un bien fou (maville.com)</source>
     </item>
   </channel>
 </rss>

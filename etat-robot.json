@@ -1,34 +1,59 @@
 {
-  "date": "2026-12-30T21:17:50.587Z",
-  "edition": "17 h",
-  "fluxTotal": 127,
-  "fluxActifs": 124,
+  "date": "2026-12-31T06:36:54.866Z",
+  "edition": "7 h",
+  "fluxTotal": 122,
+  "fluxActifs": 118,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
     "https://www.fftri.com/actualite/feed/",
+    "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 8,
-  "articlesTotal": 37,
-  "photosArticles": 37,
-  "illustrationsIA": 36,
+  "nouveauxArticles": 10,
+  "articlesTotal": 39,
+  "photosArticles": 39,
+  "illustrationsIA": 38,
   "gatesNiveau1": [],
-  "rubriquesVides": [],
+  "rubriquesVides": [
+    "insolite"
+  ],
   "titresEcartes": [
     "[france] Quels sont les bienfaits de la noix de muscade ?",
-    "[france] Allemagne : après l'effondrement d'un immeuble, un mandat d'arrêt émis contre un résident",
-    "[regions] Pont Colbert, Alpine A390, Olatein… Les tops et les flops de l’année 2026 à Dieppe - Paris",
-    "[europe] L’info du jour | 30 décembre 2026 - Soir",
-    "[europe] Une année de chaos international vue (et parodiée) par le journal russe “Izvestia”",
-    "[sport] Le XV de France tout-puissant, 2e de notre classement du Collectif français de l’année 202",
-    "[innovation] On sait enfin pourquoi la glace glisse",
-    "[innovation] L’ancêtre des plantes terrestres n’était pas une simple mousse",
-    "[ecologie] M&#xE9;t&#xE9;o France 2 du Mercredi 30 d&#xE9;cembre 2026 &#xE0; 19h55",
-    "[sante] Traitement innovant contre le cancer du pancréas : la Haute Autorité de santé rend un avis",
-    "[sante] Cancer du pancréas : la HAS favorable au remboursement du Rasonque dès janvier - TF1 Info",
-    "[solidarite] PORTAIT- Ce Toulousain a des centaines de jeux chez lui et est bénévole pour le plus grand",
-    "[culture] Nathalie Baye, Clint Eastwood, Marjane Satrapi, David Hockney, Ginette Kolinka… Ils nous o",
-    "[culture] Nathan Fielder, cor&#xE9;alisateur de \"You Can See Everything\", l&#x2019;art de jouer avec",
-    "[insolite] REPORTAGE. Navette, ouverture anticipée, parking... À Cauterets, la station s’organise fac"
-  ]
+    "[france] La culture peut-elle soigner ?",
+    "[regions] Alsace. Pour la meilleure sommelière de France en 2014, Caroline Furstoss, le crémant se m",
+    "[europe] « On a de quoi être fiers » : la loi anti-déforestation de l’Union européenne entre partie",
+    "[europe] Les traditions du Nouvel An les plus insolites en Europe - Les Frontaliers",
+    "[sport] Eyzin-Pinet. Le volant rime avec convivialité pour le Badminton d’Eyzin-Pinet - Le Dauphin",
+    "[innovation] Les cinq pistes poussées par la France et l'Allemagne pour doper l'innovation en Europe - ",
+    "[innovation] Un projet de data center proche des jardins de Monet “inquiète la France rurale”",
+    "[ecologie] À Lanester, retour sur l’année 2026 marquée par un nouveau mandat municipal, la fin d’une ",
+    "[sante] Manifestation en Israël, Ebola en RDC et El Niño en Bolivie : les informations de la nuit",
+    "[solidarite] Budget : La réduction d’impôt pour frais de scolarité disparaît le 1er janvier 2027",
+    "[solidarite] Où en est l’enquête après l’incendie du bar Le Constellation à Crans-Montana au Nouvel An ",
+    "[culture] John Turturro : “Les pickpockets s’habillent toujours très bien”",
+    "[insolite] Disparition de Joy Valentin : « Notre fille avait tant de rêves », l’hommage émouvant de s",
+    "[insolite] Côte d’Ivoire : Les images du concert du rappeur Tiakola, stoppé après des évanouissements"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "transplantation hépatique : une opération record en douze heures",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "musique : Angélique Kidjo, une star africaine qui conquiert le monde",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "cinéma : « You Can See Everything » cartonne aux États-Unis",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }
