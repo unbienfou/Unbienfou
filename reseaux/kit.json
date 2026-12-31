@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "visuels": [
     {
-      "titre": "Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels",
-      "rubrique": "sante",
-      "source": "Bpifrance | Presse",
-      "imagePath": "static/reseaux/2026-12-30.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-30.jpg",
-      "altText": "Illustration Un bien fou : Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels",
+      "titre": "Bayeux : la population augmente enfin après des années de baisse démographique",
+      "rubrique": "regions",
+      "source": "Actu.fr",
+      "imagePath": "static/reseaux/2026-12-31.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-31.jpg",
+      "altText": "Illustration Un bien fou : Bayeux : la population augmente enfin après des années de baisse démographique",
       "legendes": {
-        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels »\n\nLe pôle de santé de Condé-sur-Noireau, en Normandie, a été réaménagé pour offrir plus de places aux médecins et infirmiers.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Normandie : le pôle de santé de Condé-sur-Noireau s’agrandit pour mieux accueillir les professionnels\n\nLe pôle de santé de Condé-sur-Noireau, en Normandie, a été réaménagé pour offrir plus de places aux médecins et infirmiers.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Bayeux : la population augmente enfin après des années de baisse démographique »\n\nLa ville de Bayeux, dans le Calvados, enregistre une hausse de sa population pour la première fois depuis plusieurs années.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Bayeux : la population augmente enfin après des années de baisse démographique\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Bayeux : la population augmente enfin après des années de baisse démographique\n\nLa ville de Bayeux, dans le Calvados, enregistre une hausse de sa population pour la première fois depuis plusieurs années.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré",
+      "titre": "Var : une boucle d’autoconsommation collective booste la transition énergétique",
       "rubrique": "ecologie",
-      "source": "Tecsol Quotidien",
-      "imagePath": "static/reseaux/2026-12-30-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-30-2.jpg",
-      "altText": "Illustration Un bien fou : Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré",
+      "source": "Nice-Matin",
+      "imagePath": "static/reseaux/2026-12-31-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-31-2.jpg",
+      "altText": "Illustration Un bien fou : Var : une boucle d’autoconsommation collective booste la transition énergétique",
       "legendes": {
-        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré »\n\nÀ La Bazouge-de-Chemeré, en Mayenne, un projet innovant allie production solaire et élevage ovin.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Pays de la Loire : 30 MWc de photovoltaïque associés à un élevage de 600 brebis à La Bazouge-de-Chemeré\n\nÀ La Bazouge-de-Chemeré, en Mayenne, un projet innovant allie production solaire et élevage ovin.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Var : une boucle d’autoconsommation collective booste la transition énergétique »\n\nLe golfe de Saint-Tropez se dote d’une boucle d’autoconsommation collective d’énergies renouvelables.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Var : une boucle d’autoconsommation collective booste la transition énergétique\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Var : une boucle d’autoconsommation collective booste la transition énergétique\n\nLe golfe de Saint-Tropez se dote d’une boucle d’autoconsommation collective d’énergies renouvelables.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027",
-      "rubrique": "ecologie",
-      "source": "Vert Le média",
-      "imagePath": "static/reseaux/2026-12-30-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-30-3.jpg",
-      "altText": "Illustration Un bien fou : Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027",
+      "titre": "Corse : la solidarité ne prend pas de vacances dans le Centre Corse",
+      "rubrique": "solidarite",
+      "source": "Corse Matin",
+      "imagePath": "static/reseaux/2026-12-31-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-31-3.jpg",
+      "altText": "Illustration Un bien fou : Corse : la solidarité ne prend pas de vacances dans le Centre Corse",
       "legendes": {
-        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027 »\n\nL’Union européenne interdit à partir de 2027 les produits liés à la déforestation.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Union européenne : la majorité des produits issus de la déforestation interdits à partir de 2027\n\nL’Union européenne interdit à partir de 2027 les produits liés à la déforestation.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Solidarité — une bonne nouvelle vérifiée.\n\n« Corse : la solidarité ne prend pas de vacances dans le Centre Corse »\n\nLes habitants du Centre Corse se mobilisent pour venir en aide aux plus fragiles pendant les fêtes.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Corse : la solidarité ne prend pas de vacances dans le Centre Corse\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Corse : la solidarité ne prend pas de vacances dans le Centre Corse\n\nLes habitants du Centre Corse se mobilisent pour venir en aide aux plus fragiles pendant les fêtes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
