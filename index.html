@@ -1081,7 +1081,7 @@
   .sn-id { display:flex; flex-direction:column; gap:3px; min-width:0; }
   .masthead .mh-title { font-size:1.7rem; line-height:1.05; }
   .mh-tag { text-align:left; padding:0; }
-  .sobrenav { flex:none; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+  .sobrenav { flex:none; overflow-x:auto; scrollbar-width:none; }
   .sobrenav::-webkit-scrollbar { display:none; }
   .sn { display:flex; align-items:center; flex-wrap:nowrap; white-space:nowrap; gap:18px; font-family:var(--sans); font-size:.8rem; font-weight:500; color:var(--soft); }
   .sn-rub { position:relative; }
@@ -1404,6 +1404,12 @@ function renderNav() {
   html += '<button class="sn-cta" type="button" onclick="ubfNavAbo()">S’abonner gratuitement ☀️</button>';
   html += '</div>';
   document.getElementById("nav").innerHTML = html;
+  var sm = document.getElementById("snMenu");
+  if (sm) {
+    var copies = document.querySelectorAll("#snMenu");
+    for (var ci = 0; ci < copies.length; ci++) { if (copies[ci] !== sm && copies[ci].parentNode) copies[ci].parentNode.removeChild(copies[ci]); }
+    if (sm.parentNode !== document.body) document.body.appendChild(sm);
+  }
 }
 function ubfRubToggle(e) {
   if (e && e.stopPropagation) e.stopPropagation();
