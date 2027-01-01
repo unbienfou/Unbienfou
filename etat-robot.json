@@ -1,36 +1,35 @@
 {
-  "date": "2027-01-01T13:36:29.465Z",
+  "date": "2027-01-01T15:05:15.743Z",
   "edition": "17 h",
-  "fluxTotal": 125,
-  "fluxActifs": 122,
+  "fluxTotal": 128,
+  "fluxActifs": 124,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
     "https://www.fftri.com/actualite/feed/",
-    "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR"
+    "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
+    "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 7,
-  "articlesTotal": 33,
-  "photosArticles": 33,
-  "illustrationsIA": 30,
+  "nouveauxArticles": 10,
+  "articlesTotal": 37,
+  "photosArticles": 37,
+  "illustrationsIA": 34,
   "gatesNiveau1": [],
-  "rubriquesVides": [
-    "ecologie"
-  ],
+  "rubriquesVides": [],
   "titresEcartes": [
     "[france] Relation intime : Comment réagir lorsque son partenaire insiste après un refus ?",
-    "[france] Journal d'Outre-mer du 31 décembre 2026",
-    "[regions] Philippe Guesdon joue les prolongations jusqu'au 30 janvier - Actu.fr",
-    "[europe] Belgique: après des milliers d'accidents, les trottinettes en libre-service sont désormais",
-    "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
-    "[sport] Calendrier sportif 2027 : tous les grands événements à ne pas manquer - Charente Libre",
-    "[innovation] Un million de satellites pour l’IA en orbite : l’autorisation de SpaceX inquiète les astro",
-    "[ecologie] M&#xE9;t&#xE9;o France 2 du Vendredi 01 janvier 2027 &#xE0; 11h55",
-    "[ecologie] DIRECT. Temp&#xEA;te Eric&#xA0;: 52&#xA0;000&#xA0;foyers sont priv&#xE9;s d'&#xE9;lectrici",
-    "[sante] Effets biologiques, sant&#xE9; mentale, consommation &#xE0; long terme... Quels sont vraim",
-    "[solidarite] Après un sauvetage délicat, le cargo Vega Philippe, long de 89 mètres, a été transféré dan",
-    "[solidarite] Tempête Eric : RER, Transiliens, TER… Quelles conséquences sur les transports ?",
-    "[culture] Découvrez ces 10 grands classiques qui ont marqué l’histoire du cinéma, sur France.tv, Can",
-    "[insolite] « Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à ",
-    "[insolite] Voici ce qui vous attend pour la grande finale de « La France a un incroyable talent »… qu"
+    "[france] Avec la temp&#xEA;te Eric, les risques d'inondation sont \"d'autant plus importants que not",
+    "[regions] Météo. Tempête Éric : des vents jusqu'à 140km/h, déjà 52000 foyers sans électricité, appel",
+    "[europe] Les dossiers de Luis Campos font peur à l’Europe, bonne nouvelle pour Lamine Yamal - Foot ",
+    "[sport] Relevé des décisions CACCP : décembre 2026",
+    "[sport] Athlétisme. Anas Lagtiy-Chaoudar 2e à Barcelone puis disqualifié, Gaston Rohmer 14e - Les ",
+    "[innovation] \"Marcher sur la banquise ou boire un verre de champagne sous une aurore bor&#xE9;ale\"&#xA0",
+    "[ecologie] Incendies, sécheresse, inondations… Retrouvez toutes les conséquences d’El Niño sur notre ",
+    "[ecologie] Intransigeante avec HugoDécrypte, aveugle face à CNews&#160;: le pluralisme à deux vitesse",
+    "[sante] Hiberner comme un écureuil, survivre deux jours sans poumons… Retour sur les 13 histoires ",
+    "[solidarite] EN DIRECT Tempête Eric : Trains immobilisés, ponts fermés, inondations et neige… Il faut é",
+    "[solidarite] « On n'a pas le temps de s'ennuyer » : ces deux Bretons pratiquent le sauvetage sportif - ",
+    "[culture] Tourn&#xE9;e Oasis, nouveau \"Star Wars\", exposition Billie Holiday... Dix &#xE9;v&#xE9;nem",
+    "[insolite] Le pari insolite d’un cabaret qui déménage en terre rurale - La Gazette France",
+    "[insolite] Disparition de Joy Valentin : « Un vide immense qu’aucun mot ne saurait exprimer », l’émou"
   ]
 }
