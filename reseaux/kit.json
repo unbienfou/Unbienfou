@@ -1,59 +1,47 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "visuels": [
     {
-      "titre": "Bayeux : la population augmente enfin après des années de baisse démographique",
-      "rubrique": "regions",
-      "source": "Actu.fr",
-      "imagePath": "static/reseaux/2026-12-31.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-31.jpg",
-      "altText": "Illustration Un bien fou : Bayeux : la population augmente enfin après des années de baisse démographique",
-      "legendes": {
-        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Bayeux : la population augmente enfin après des années de baisse démographique »\n\nLa ville de Bayeux, dans le Calvados, enregistre une hausse de sa population pour la première fois depuis plusieurs années.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Bayeux : la population augmente enfin après des années de baisse démographique\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Bayeux : la population augmente enfin après des années de baisse démographique\n\nLa ville de Bayeux, dans le Calvados, enregistre une hausse de sa population pour la première fois depuis plusieurs années.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
-      },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
-    },
-    {
-      "titre": "Var : une boucle d’autoconsommation collective booste la transition énergétique",
-      "rubrique": "ecologie",
-      "source": "Nice-Matin",
-      "imagePath": "static/reseaux/2026-12-31-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-31-2.jpg",
-      "altText": "Illustration Un bien fou : Var : une boucle d’autoconsommation collective booste la transition énergétique",
-      "legendes": {
-        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Var : une boucle d’autoconsommation collective booste la transition énergétique »\n\nLe golfe de Saint-Tropez se dote d’une boucle d’autoconsommation collective d’énergies renouvelables.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Var : une boucle d’autoconsommation collective booste la transition énergétique\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Var : une boucle d’autoconsommation collective booste la transition énergétique\n\nLe golfe de Saint-Tropez se dote d’une boucle d’autoconsommation collective d’énergies renouvelables.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
-      },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
-    },
-    {
-      "titre": "Corse : la solidarité ne prend pas de vacances dans le Centre Corse",
+      "titre": "le sauvetage périlleux d'un cargo en panne au large de Noirmoutier",
       "rubrique": "solidarite",
-      "source": "Corse Matin",
-      "imagePath": "static/reseaux/2026-12-31-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2026-12-31-3.jpg",
-      "altText": "Illustration Un bien fou : Corse : la solidarité ne prend pas de vacances dans le Centre Corse",
+      "source": "franceinfo",
+      "imagePath": "static/reseaux/2027-01-01.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2027-01-01.jpg",
+      "altText": "Illustration Un bien fou : Le sauvetage périlleux d'un cargo en panne au large de Noirmoutier",
       "legendes": {
-        "linkedin": "☀️ Solidarité — une bonne nouvelle vérifiée.\n\n« Corse : la solidarité ne prend pas de vacances dans le Centre Corse »\n\nLes habitants du Centre Corse se mobilisent pour venir en aide aux plus fragiles pendant les fêtes.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Corse : la solidarité ne prend pas de vacances dans le Centre Corse\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Corse : la solidarité ne prend pas de vacances dans le Centre Corse\n\nLes habitants du Centre Corse se mobilisent pour venir en aide aux plus fragiles pendant les fêtes.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Solidarité — une bonne nouvelle vérifiée.\n\n« Le sauvetage périlleux d'un cargo en panne au large de Noirmoutier »\n\nUne opération de sauvetage complexe a permis de transférer le cargo Vega Philippe, long de 89 mètres, dans le bassin de Penhoët à Saint-Nazaire.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Le sauvetage périlleux d'un cargo en panne au large de Noirmoutier\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Le sauvetage périlleux d'un cargo en panne au large de Noirmoutier\n\nUne opération de sauvetage complexe a permis de transférer le cargo Vega Philippe, long de 89 mètres, dans le bassin de Penhoët à Saint-Nazaire.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
+    },
+    {
+      "titre": "Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal",
+      "rubrique": "culture",
+      "source": "france3-regions.franceinfo.fr",
+      "imagePath": "static/reseaux/2027-01-01-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2027-01-01-2.jpg",
+      "altText": "Illustration Un bien fou : Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal",
+      "legendes": {
+        "linkedin": "☀️ Culture — une bonne nouvelle vérifiée.\n\n« Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal »\n\nDepuis des décennies, les familles de pêcheurs de La Rochelle transmettent leur passion pour les produits de la mer.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal\n\nDepuis des décennies, les familles de pêcheurs de La Rochelle transmettent leur passion pour les produits de la mer.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+      },
+      "publie": false
+    },
+    {
+      "titre": "normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable",
+      "rubrique": "ecologie",
+      "source": "Les Echos",
+      "imagePath": "static/reseaux/2027-01-01-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2027-01-01-3.jpg",
+      "altText": "Illustration Un bien fou : Normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable",
+      "legendes": {
+        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable »\n\nLa coopérative ACTTE de Sauve a investi dans une centrale photovoltaïque pour produire une énergie 100 % locale.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable\n\nLa coopérative ACTTE de Sauve a investi dans une centrale photovoltaïque pour produire une énergie 100 % locale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+      },
+      "publie": false
     }
   ]
 }
