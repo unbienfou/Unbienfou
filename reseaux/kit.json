@@ -13,7 +13,11 @@
         "x": "Le sauvetage périlleux d'un cargo en panne au large de Noirmoutier\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Le sauvetage périlleux d'un cargo en panne au large de Noirmoutier\n\nUne opération de sauvetage complexe a permis de transférer le cargo Vega Philippe, long de 89 mètres, dans le bassin de Penhoët à Saint-Nazaire.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal",
@@ -27,7 +31,11 @@
         "x": "Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal\n\nDepuis des décennies, les familles de pêcheurs de La Rochelle transmettent leur passion pour les produits de la mer.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable",
@@ -41,7 +49,11 @@
         "x": "Normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable\n\nLa coopérative ACTTE de Sauve a investi dans une centrale photovoltaïque pour produire une énergie 100 % locale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
