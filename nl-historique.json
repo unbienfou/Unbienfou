@@ -1,35 +1,5 @@
 [
   {
-    "ts": 1798094226188,
-    "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/amiens/la-convivialite-et-la-vie-sociale-ont-ete-recompensees-amiens-sur-le-podium-d-un-classement-des-villes-ou-il-fait-bon-vieillir-3469703.html",
-    "texte": "Noël : Amiens sur le podium d’un classement des villes où il fait bon vieillir Amiens a été récompensée pour sa convivialité et sa vie sociale. Une reconnaissance qui met en avant la qualité de vie des seniors dans la ville."
-  },
-  {
-    "ts": 1798094226188,
-    "url": "https://sciencepost.fr/reykjavik-garde-70-000-m%c2%b2-de-trottoirs-et-de-rues-sans-glace-avec-une-eau-qui-a-deja-servi/",
-    "texte": "énergie : Reykjavík garde 70 000 m² de trottoirs sans glace grâce à une eau recyclée La capitale islandaise utilise une eau déjà utilisée pour chauffer les trottoirs et éviter la formation de verglas. Une solution durable et économique."
-  },
-  {
-    "ts": 1798094226188,
-    "url": "https://www.courrierinternational.com/article/societe-de-berlin-a-amsterdam-des-seances-de-larmes-contre-la-masculinite-toxique_244786_1",
-    "texte": "En Europe, des ateliers pour libérer la parole masculine Des groupes de parole se multiplient pour aider les hommes à exprimer leurs émotions. Une initiative qui gagne du terrain entre Berlin et Amsterdam."
-  },
-  {
-    "ts": 1798180526879,
-    "url": "https://rmcsport.bfmtv.com/cyclisme/c-est-de-la-folie-pourquoi-nils-politt-ne-voudrait-pas-se-retrouver-a-la-place-de-son-equipier-tadej-pogacar_AV-202612240431.html",
-    "texte": "cyclisme : Tadej Pogacar et Nils Politt, une amitié qui dépasse la rivalité sur le Tour Le Slovène Tadej Pogacar et l’Allemand Nils Politt, deux stars du cyclisme, ont partagé un moment fort en marge du Tour de France. Une preuve que le sport peut rassembler au-delà des compétitions."
-  },
-  {
-    "ts": 1798180526879,
-    "url": "https://www.futura-sciences.com/planete/actualites/meduse-cette-meduse-immortelle-chercheurs-ont-decouvert-declencher-son-rajeunissement-140132/",
-    "texte": "biologie : des chercheurs découvrent comment déclencher le rajeunissement d’une méduse immortelle Des scientifiques ont identifié le mécanisme permettant à une méduse de rajeunir. Cette découverte ouvre des perspectives pour la recherche sur le vieillissement."
-  },
-  {
-    "ts": 1798180526879,
-    "url": "http://www.lunion.fr/id848572/article/2026-12-24/plus-de-4-000-lettres-dessins-et-objets-collectes-pour-les-enfants-hospitalises",
-    "texte": "Solidarité en action : des milliers de messages et cadeaux pour les plus fragiles Une mobilisation citoyenne exceptionnelle a permis de rassembler des milliers de créations pour égayer le quotidien des enfants hospitalisés et des résidents des Ehpad. Ces gestes simples mais puissants rappellent la force du lien social."
-  },
-  {
     "ts": 1798266910868,
     "url": "https://www.lafranceagricole.fr/conjoncture-viandes/article/907856/le-cheptel-de-vaches-allaitantes-poursuit-sa-hausse-en-novembre",
     "texte": "agriculture : des vaches allaitantes en hausse, un signe de vitalité pour le cheptel français Le nombre de vaches allaitantes a augmenté en novembre. Cette tendance positive reflète la bonne santé du secteur de l'élevage."
@@ -113,5 +83,20 @@
     "ts": 1798699019929,
     "url": "https://www.courrierinternational.com/article/cinema-you-can-see-everything-pourquoi-ce-documentaire-a-connu-un-succes-phenomenal-aux-etats-unis_293884_1",
     "texte": "cinéma : « You Can See Everything » cartonne aux États-Unis Le documentaire « You Can See Everything », qui raconte l’histoire d’une faussaire de la Silicon Valley, connaît un succès phénoménal aux États-Unis. Une preuve que les récits insolites captivent le public."
+  },
+  {
+    "ts": 1798785379781,
+    "url": "https://vert.eco/biodiversite/une-etape-porteuse-despoir-la-majorite-des-produits-issus-de-la-deforestation-interdits-dans-lunion-europeenne/",
+    "texte": "écologie : la majorité des produits issus de la déforestation interdits dans l’UE L’Union européenne a interdit la majorité des produits issus de la déforestation. Une mesure historique qui vise à protéger les forêts et à lutter contre le changement climatique."
+  },
+  {
+    "ts": 1798785379781,
+    "url": "https://www.lefigaro.fr/cinema/nick-park-le-pere-de-wallace-et-gromit-distingue-par-charles-iii-20261231",
+    "texte": "France : Nick Park, créateur de Wallace et Gromit, distingué par Charles III Le célèbre animateur Nick Park, à l’origine des personnages Wallace et Gromit, a reçu une distinction honorifique de la part du roi Charles III. Une reconnaissance pour son travail exceptionnel."
+  },
+  {
+    "ts": 1798785379781,
+    "url": "https://www.franceinfo.fr/replay-radio/la-playlist-franceinfo/la-playlist-franceinfo-un-album-live-inedit-de-prince_8317542.html",
+    "texte": "cinéma : un album live inédit de Prince disponible pour la première fois France Info propose un album live inédit de Prince, enregistré lors d’un concert historique. Une rareté pour les fans."
   }
 ]

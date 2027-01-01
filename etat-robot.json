@@ -1,39 +1,62 @@
 {
-  "date": "2026-12-31T21:25:53.970Z",
-  "edition": "17 h",
-  "fluxTotal": 128,
-  "fluxActifs": 120,
+  "date": "2027-01-01T06:36:12.624Z",
+  "edition": "7 h",
+  "fluxTotal": 122,
+  "fluxActifs": 118,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
     "https://www.fftri.com/actualite/feed/",
-    "https://www.directvelo.com/feed",
-    "https://trustmyscience.com/feed/",
-    "https://www.bonpote.com/feed/",
-    "https://www.bonpote.com/feed/",
     "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 12,
+  "nouveauxArticles": 9,
   "articlesTotal": 39,
   "photosArticles": 39,
-  "illustrationsIA": 37,
-  "gatesNiveau1": [],
+  "illustrationsIA": 35,
+  "gatesNiveau1": [
+    {
+      "titre": "Course à pied : Josyan Sieurak établit un record du monde à 66 ans sur la Route 66",
+      "raisons": "titre sportif sans discipline nommee"
+    }
+  ],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Relation intime : Comment réagir lorsque son partenaire insiste après un refus ?",
     "[france] Messe de minuit 2026 : A quelle heure et où la suivre à Paris ?",
-    "[regions] Plus de deux ans après l’effondrement d’une partie de la carrière de Deshaies, la reprise ",
-    "[regions] Travaux de la RN164 en Bretagne : nouvelle mobilisation des opposants - Actu.fr",
-    "[europe] Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes",
-    "[sport] Le prix des places du 16e de finale de Coupe de France contre le PSG fait grincer les dent",
-    "[innovation] “L’Invention de la mer” sur France Culture, une fiction qui nous immerge dans un monde eng",
-    "[innovation] Avant même le début des soldes, cet aspirateur Rowenta X-Force Flex 12.60 NEO perd 70 € su",
-    "[ecologie] Seine-Maritime : une trentaine de toitures souffl&#xE9;es par le vent, la mairie soup&#xE7",
-    "[sante] Transplantation hépatique : quand douze heures suffisent à changer le destin d’un organe -",
-    "[solidarite] SERAPHIN OBSERVE DES ORQUES EN NORVEGE",
-    "[solidarite] \"Victor Hugo serait comblé\" : à Moret, des jeunes bénévoles continuent de faire vivre l'em",
-    "[culture] Nouvel An 2027&#xA0;: tour du monde des premi&#xE8;res c&#xE9;l&#xE9;brations",
-    "[culture] « Tu vas voir ce que je vais te faire » : Booba et Oli orchestrent un clash, les rappeurs ",
-    "[insolite] Dans le métro, il dit s’appeler Kylian Mbappé : les agents pensent à une blague, mais c’es"
-  ]
+    "[regions] « Acheter plus local, penser à soi, ralentir… » : quelles sont les bonnes résolutions des ",
+    "[europe] En Bulgarie, la bataille pour les archives de la police secrète communiste",
+    "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
+    "[sport] Nouvelle boulette de la FFA : à 32 ans, Bérénice Cleyet-Merle, championne de France du 1 5",
+    "[innovation] Contrebande de puces Nvidia : l’entreprise Megaspeed poursuivie à Singapour",
+    "[ecologie] ENQU&#xCA;TE. Aviation et climat&#xA0;: dans les coulisses d'une industrie qui ne veut pas",
+    "[ecologie] Inondations au Paraguay, coulées de boues au Pérou et chaleur extrême en Bolivie : le phén",
+    "[sante] Contrairement aux apparences, 2026 a aussi été porteuse de bonnes nouvelles",
+    "[solidarite] Prisons : Avec 91.606 détenus, la France bat un énième record carcéral",
+    "[solidarite] Envoyé spécial le jeudi 7 janvier à 21h10 sur France 2 - CesoirTV",
+    "[culture] Que valent les v&#xEA;tements chauffants ?",
+    "[insolite] Le pari insolite d’un cabaret qui déménage en terre rurale - La Gazette France",
+    "[insolite] La nouvelle série \"Harry Potter\" a été tournée dans ces lieux enchanteurs, dont un en Fran"
+  ],
+  "newsletter": {
+    "envoisOk": 34,
+    "envoisTentes": 34,
+    "erreurs": [],
+    "vignettes": [
+      {
+        "article": "écologie : la majorité des produits issus de la déforestation interdits dans l’U",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "France : Nick Park, créateur de Wallace et Gromit, distingué par Charles III",
+        "commons": "(illustration maison)",
+        "page": ""
+      },
+      {
+        "article": "cinéma : un album live inédit de Prince disponible pour la première fois",
+        "commons": "(illustration maison)",
+        "page": ""
+      }
+    ]
+  }
 }
