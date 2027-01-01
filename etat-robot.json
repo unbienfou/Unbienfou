@@ -1,62 +1,36 @@
 {
-  "date": "2027-01-01T06:36:12.624Z",
-  "edition": "7 h",
-  "fluxTotal": 122,
-  "fluxActifs": 118,
+  "date": "2027-01-01T13:36:29.465Z",
+  "edition": "17 h",
+  "fluxTotal": 125,
+  "fluxActifs": 122,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
     "https://www.fftri.com/actualite/feed/",
-    "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR",
-    "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
+    "https://news.google.com/rss/search?q=don+record+OR+epicerie+sociale+OR"
   ],
-  "nouveauxArticles": 9,
-  "articlesTotal": 39,
-  "photosArticles": 39,
-  "illustrationsIA": 35,
-  "gatesNiveau1": [
-    {
-      "titre": "Course à pied : Josyan Sieurak établit un record du monde à 66 ans sur la Route 66",
-      "raisons": "titre sportif sans discipline nommee"
-    }
+  "nouveauxArticles": 7,
+  "articlesTotal": 33,
+  "photosArticles": 33,
+  "illustrationsIA": 30,
+  "gatesNiveau1": [],
+  "rubriquesVides": [
+    "ecologie"
   ],
-  "rubriquesVides": [],
   "titresEcartes": [
     "[france] Relation intime : Comment réagir lorsque son partenaire insiste après un refus ?",
-    "[france] Messe de minuit 2026 : A quelle heure et où la suivre à Paris ?",
-    "[regions] « Acheter plus local, penser à soi, ralentir… » : quelles sont les bonnes résolutions des ",
-    "[europe] En Bulgarie, la bataille pour les archives de la police secrète communiste",
+    "[france] Journal d'Outre-mer du 31 décembre 2026",
+    "[regions] Philippe Guesdon joue les prolongations jusqu'au 30 janvier - Actu.fr",
+    "[europe] Belgique: après des milliers d'accidents, les trottinettes en libre-service sont désormais",
     "[sport] Première ligue féminine : tombeur du PSG, l'Olympique lyonnais sacré pour la 18e fois",
-    "[sport] Nouvelle boulette de la FFA : à 32 ans, Bérénice Cleyet-Merle, championne de France du 1 5",
-    "[innovation] Contrebande de puces Nvidia : l’entreprise Megaspeed poursuivie à Singapour",
-    "[ecologie] ENQU&#xCA;TE. Aviation et climat&#xA0;: dans les coulisses d'une industrie qui ne veut pas",
-    "[ecologie] Inondations au Paraguay, coulées de boues au Pérou et chaleur extrême en Bolivie : le phén",
-    "[sante] Contrairement aux apparences, 2026 a aussi été porteuse de bonnes nouvelles",
-    "[solidarite] Prisons : Avec 91.606 détenus, la France bat un énième record carcéral",
-    "[solidarite] Envoyé spécial le jeudi 7 janvier à 21h10 sur France 2 - CesoirTV",
-    "[culture] Que valent les v&#xEA;tements chauffants ?",
-    "[insolite] Le pari insolite d’un cabaret qui déménage en terre rurale - La Gazette France",
-    "[insolite] La nouvelle série \"Harry Potter\" a été tournée dans ces lieux enchanteurs, dont un en Fran"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "écologie : la majorité des produits issus de la déforestation interdits dans l’U",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "France : Nick Park, créateur de Wallace et Gromit, distingué par Charles III",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "cinéma : un album live inédit de Prince disponible pour la première fois",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[sport] Calendrier sportif 2027 : tous les grands événements à ne pas manquer - Charente Libre",
+    "[innovation] Un million de satellites pour l’IA en orbite : l’autorisation de SpaceX inquiète les astro",
+    "[ecologie] M&#xE9;t&#xE9;o France 2 du Vendredi 01 janvier 2027 &#xE0; 11h55",
+    "[ecologie] DIRECT. Temp&#xEA;te Eric&#xA0;: 52&#xA0;000&#xA0;foyers sont priv&#xE9;s d'&#xE9;lectrici",
+    "[sante] Effets biologiques, sant&#xE9; mentale, consommation &#xE0; long terme... Quels sont vraim",
+    "[solidarite] Après un sauvetage délicat, le cargo Vega Philippe, long de 89 mètres, a été transféré dan",
+    "[solidarite] Tempête Eric : RER, Transiliens, TER… Quelles conséquences sur les transports ?",
+    "[culture] Découvrez ces 10 grands classiques qui ont marqué l’histoire du cinéma, sur France.tv, Can",
+    "[insolite] « Je ne savais pas que j’étais filmé »… Teddy Riner s’interpose dans une bagarre de rue à ",
+    "[insolite] Voici ce qui vous attend pour la grande finale de « La France a un incroyable talent »… qu"
+  ]
 }
