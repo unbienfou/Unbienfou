@@ -1062,6 +1062,11 @@
   .palmares li::before { content:"0" counter(top); color:var(--gold-bg); font-weight:700; font-size:1.05rem; font-family:var(--sans); }
   .films-t { font-family:var(--serif); font-weight:700; font-size:1.45rem; margin-bottom:16px; }
   .v2-films { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-bottom:8px; }
+  .retro-card { display:flex; flex-direction:column; gap:6px; margin:8px 0; padding:26px 28px; background:var(--card); border:1px solid var(--hair2); border-left:3px solid var(--gold-bg); border-radius:8px; box-shadow:var(--shadow); text-decoration:none; transition:transform .15s, border-color .15s; }
+  .retro-card:hover { transform:translateY(-3px); border-color:var(--gold); }
+  .rc-k { color:var(--gold); font-size:.7rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; }
+  .rc-t { font-family:var(--serif); font-weight:700; font-size:1.5rem; color:var(--ink); }
+  .rc-s { font-size:.9rem; color:var(--soft); line-height:1.5; }
   @media (max-width:800px){ .v2-films{grid-template-columns:1fr} }
   .v2-vid { position:relative; display:block; text-decoration:none; border-radius:8px; overflow:hidden; border:1px solid var(--hair); box-shadow:var(--shadow); background:linear-gradient(160deg,#2c2620,#4a3b2c); height:150px; }
   .v2-vid .v2-play { width:52px; height:52px; font-size:19px; }
@@ -1572,6 +1577,7 @@ function renderMain() {
         "</div>" +
       "</div>" +
       filmsHTML +
+      '<a class="retro-card" href="retro-2026.html"><span class="rc-k">✨ La rétro 2026</span><span class="rc-t">L\'année 2026 en bonnes nouvelles</span><span class="rc-s">60+ jours de publication, 2 000+ nouvelles vérifiées — revoyez celles qui ont réchauffé l\'année →</span></a>' +
       newsletterHTML();
     try {
       var rvx = document.getElementById("rvLivres"), rcx = document.getElementById("rvCol");
