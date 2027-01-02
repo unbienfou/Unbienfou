@@ -1,59 +1,47 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "visuels": [
     {
-      "titre": "le sauvetage périlleux d'un cargo en panne au large de Noirmoutier",
-      "rubrique": "solidarite",
-      "source": "franceinfo",
-      "imagePath": "static/reseaux/2027-01-01.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2027-01-01.jpg",
-      "altText": "Illustration Un bien fou : Le sauvetage périlleux d'un cargo en panne au large de Noirmoutier",
+      "titre": "Guadeloupe : Lynsha, premier bébé de l’année 2027, fait ses premiers pas à la maternité",
+      "rubrique": "regions",
+      "source": "France-Antilles Guadeloupe",
+      "imagePath": "static/reseaux/2027-01-02.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2027-01-02.jpg",
+      "altText": "Illustration Un bien fou : Guadeloupe : Lynsha, premier bébé de l’année 2027, fait ses premiers pas à la maternité",
       "legendes": {
-        "linkedin": "☀️ Solidarité — une bonne nouvelle vérifiée.\n\n« Le sauvetage périlleux d'un cargo en panne au large de Noirmoutier »\n\nUne opération de sauvetage complexe a permis de transférer le cargo Vega Philippe, long de 89 mètres, dans le bassin de Penhoët à Saint-Nazaire.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Le sauvetage périlleux d'un cargo en panne au large de Noirmoutier\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Le sauvetage périlleux d'un cargo en panne au large de Noirmoutier\n\nUne opération de sauvetage complexe a permis de transférer le cargo Vega Philippe, long de 89 mètres, dans le bassin de Penhoët à Saint-Nazaire.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Régions — une bonne nouvelle vérifiée.\n\n« Guadeloupe : Lynsha, premier bébé de l’année 2027, fait ses premiers pas à la maternité »\n\nLa maternité de Pointe-à-Pitre a accueilli Lynsha, née à minuit pile le 1er janvier 2027.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Guadeloupe : Lynsha, premier bébé de l’année 2027, fait ses premiers pas à la maternité\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Guadeloupe : Lynsha, premier bébé de l’année 2027, fait ses premiers pas à la maternité\n\nLa maternité de Pointe-à-Pitre a accueilli Lynsha, née à minuit pile le 1er janvier 2027.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal",
-      "rubrique": "culture",
-      "source": "france3-regions.franceinfo.fr",
-      "imagePath": "static/reseaux/2027-01-01-2.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2027-01-01-2.jpg",
-      "altText": "Illustration Un bien fou : Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal",
+      "titre": "agriculture : au Kenya, Neremy vend ses poulets via WhatsApp et révolutionne le commerce local",
+      "rubrique": "innovation",
+      "source": "Courrier International",
+      "imagePath": "static/reseaux/2027-01-02-2.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2027-01-02-2.jpg",
+      "altText": "Illustration Un bien fou : Agriculture : au Kenya, Neremy vend ses poulets via WhatsApp et révolutionne le commerce local",
       "legendes": {
-        "linkedin": "☀️ Culture — une bonne nouvelle vérifiée.\n\n« Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal »\n\nDepuis des décennies, les familles de pêcheurs de La Rochelle transmettent leur passion pour les produits de la mer.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Nouvelle-Aquitaine : à la rochelle, des générations de pêcheurs perpétuent un savoir-faire artisanal\n\nDepuis des décennies, les familles de pêcheurs de La Rochelle transmettent leur passion pour les produits de la mer.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Innovation — une bonne nouvelle vérifiée.\n\n« Agriculture : au Kenya, Neremy vend ses poulets via WhatsApp et révolutionne le commerce local »\n\nNeremy, un éleveur kenyan, utilise WhatsApp pour vendre ses poulets à une clientèle locale et internationale.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Agriculture : au Kenya, Neremy vend ses poulets via WhatsApp et révolutionne le commerce local\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Agriculture : au Kenya, Neremy vend ses poulets via WhatsApp et révolutionne le commerce local\n\nNeremy, un éleveur kenyan, utilise WhatsApp pour vendre ses poulets à une clientèle locale et internationale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     },
     {
-      "titre": "normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable",
-      "rubrique": "ecologie",
-      "source": "Les Echos",
-      "imagePath": "static/reseaux/2027-01-01-3.jpg",
-      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2027-01-01-3.jpg",
-      "altText": "Illustration Un bien fou : Normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable",
+      "titre": "longévité : la France pourrait compter 160 000 centenaires en 2070",
+      "rubrique": "sante",
+      "source": "France Info",
+      "imagePath": "static/reseaux/2027-01-02-3.jpg",
+      "imageUrl": "https://www.unbienfou.fr/static/reseaux/2027-01-02-3.jpg",
+      "altText": "Illustration Un bien fou : Longévité : la France pourrait compter 160 000 centenaires en 2070",
       "legendes": {
-        "linkedin": "☀️ Écologie — une bonne nouvelle vérifiée.\n\n« Normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable »\n\nLa coopérative ACTTE de Sauve a investi dans une centrale photovoltaïque pour produire une énergie 100 % locale.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
-        "x": "Normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
-        "instagram": "☀️ Normandie : une centrale photovoltaïque citoyenne pour une énergie locale et durable\n\nLa coopérative ACTTE de Sauve a investi dans une centrale photovoltaïque pour produire une énergie 100 % locale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
+        "linkedin": "☀️ Santé — une bonne nouvelle vérifiée.\n\n« Longévité : la France pourrait compter 160 000 centenaires en 2070 »\n\nLes projections démographiques indiquent que la France pourrait compter 160 000 centenaires d’ici 2070.\n\nLa suite et toutes les bonnes nouvelles du jour : https://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=linkedin&utm_campaign=quotidien\n\nUn bien fou · le média positif, sourcé et vérifié. Deux éditions par jour, 7 h et 17 h.",
+        "x": "Longévité : la France pourrait compter 160 000 centenaires en 2070\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
+        "instagram": "☀️ Longévité : la France pourrait compter 160 000 centenaires en 2070\n\nLes projections démographiques indiquent que la France pourrait compter 160 000 centenaires d’ici 2070.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": true,
-      "publieReseaux": [
-        "linkedin",
-        "instagram"
-      ]
+      "publie": false
     }
   ]
 }
