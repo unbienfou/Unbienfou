@@ -13,7 +13,11 @@
         "x": "Guadeloupe : Lynsha, premier bébé de l’année 2027, fait ses premiers pas à la maternité\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Guadeloupe : Lynsha, premier bébé de l’année 2027, fait ses premiers pas à la maternité\n\nLa maternité de Pointe-à-Pitre a accueilli Lynsha, née à minuit pile le 1er janvier 2027.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "agriculture : au Kenya, Neremy vend ses poulets via WhatsApp et révolutionne le commerce local",
@@ -27,7 +31,11 @@
         "x": "Agriculture : au Kenya, Neremy vend ses poulets via WhatsApp et révolutionne le commerce local\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Agriculture : au Kenya, Neremy vend ses poulets via WhatsApp et révolutionne le commerce local\n\nNeremy, un éleveur kenyan, utilise WhatsApp pour vendre ses poulets à une clientèle locale et internationale.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     },
     {
       "titre": "longévité : la France pourrait compter 160 000 centenaires en 2070",
@@ -41,7 +49,11 @@
         "x": "Longévité : la France pourrait compter 160 000 centenaires en 2070\n\nhttps://www.unbienfou.fr/?utm_source=reseaux-robot&utm_medium=x&utm_campaign=quotidien ☀️",
         "instagram": "☀️ Longévité : la France pourrait compter 160 000 centenaires en 2070\n\nLes projections démographiques indiquent que la France pourrait compter 160 000 centenaires d’ici 2070.\n\nToutes les bonnes nouvelles du jour sur unbienfou.fr (lien dans la bio)\n\n#BonnesNouvelles #MédiaPositif #France"
       },
-      "publie": false
+      "publie": true,
+      "publieReseaux": [
+        "linkedin",
+        "instagram"
+      ]
     }
   ]
 }
