@@ -1,62 +1,34 @@
 {
-  "date": "2027-01-02T06:36:09.073Z",
-  "edition": "7 h",
-  "fluxTotal": 113,
-  "fluxActifs": 109,
+  "date": "2027-01-02T13:52:15.508Z",
+  "edition": "17 h",
+  "fluxTotal": 124,
+  "fluxActifs": 121,
   "fluxMorts": [
-    "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
-    "https://www.dna.fr/rss",
+    "https://www.france24.com/fr/rss",
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 10,
-  "articlesTotal": 33,
-  "photosArticles": 33,
-  "illustrationsIA": 29,
-  "gatesNiveau1": [
-    {
-      "titre": "Normandie : Elias Digué, 7 ans, champion de Normandie de canicross",
-      "raisons": "titre sportif sans discipline nommee"
-    }
-  ],
+  "nouveauxArticles": 12,
+  "articlesTotal": 37,
+  "photosArticles": 36,
+  "illustrationsIA": 33,
+  "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
-    "[france] Relation intime : Comment réagir lorsque son partenaire insiste après un refus ?",
-    "[france] \"Les gens couraient et hurlaient\"&#xA0;: 36 bless&#xE9;s apr&#xE8;s l'explosion d'un feu d",
-    "[regions] Très serrée la course au maintien? \"C’est une très bonne nouvelle pour le Top 14\" - RMC Sp",
-    "[europe] J’ai donné une deuxième chance à la crème caramel (et une troisième, et une…)",
-    "[europe] Hacker pour protéger: Martha Root, la hackeuse allemande déguisée en Power Ranger",
-    "[sport] À Brest, le tournoi de badminton des Manchots de la Rade fait le plein, sauf dans le table",
-    "[innovation] Ce champignon « zombifie » les fourmis : leurs cadavres restent accrochés pendant plus de ",
-    "[innovation] Des fontaines de lave plus hautes que la tour Eiffel : deux ans et 59 épisodes d'éruptions",
-    "[ecologie] Forêts françaises : quel avenir face au changement climatique ? - Vie publique",
-    "[sante] Ces cinq bonnes résolutions (faciles à tenir) qui vous aideront à bien vieillir",
-    "[sante] Pr&#xE8;s de deux grandes enseignes de restauration et boulangerie sur trois ne respectent",
-    "[solidarite] La 42ᵉ campagne des Restos du Cœur lancée aux côtés de nos partenaires",
-    "[culture] Ce phénomène littéraire américain, écoulé à 3 millions d'exemplaires dans le monde, a déso",
-    "[culture] Box-office 2026 : un très bon cru tissé par un surpuissant “Spider-Man” et la belle résist",
-    "[insolite] Tempête Eric : \"Il neige mais que dans mon quartier\", à Brest un spectacle insolite pour c"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Nouvelle-Aquitaine : Sept bibliothèques du Pays de Mormal deviennent gratuites e",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Basketball : LeBron James brille à 42 ans avec un triple-double",
-        "commons": "(photo site)",
-        "page": "https://commons.wikimedia.org/wiki/File%3ALeBron_James_(1).jpg"
-      },
-      {
-        "article": "Handball : la FFHandball célèbre ses ambitions pour 2027",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[france] Quels sont les bienfaits des amandes ?",
+    "[france] Quels sont les bienfaits de la noix de muscade ?",
+    "[regions] Le Lavoir du Dan : une nouvelle laverie automatique très pratique entre Caen et la côte de",
+    "[europe] À la Une: vingt ans dans l’Union, la Roumanie et la Bulgarie, sentinelles de l’Europe?",
+    "[europe] Près de 30 800 migrants ont été interceptés au large de la Libye en 2026 - InfoMigrants",
+    "[sport] Pulnoy. La grande famille du badminton réunie dans un tournoi - L'Est Républicain",
+    "[innovation] Sur l’île iranienne de Farsi, les États-Unis disent avoir largué la « mère de toutes les b",
+    "[innovation] C'est à lire: « L’Invention de l’énergie solaire, la véritable histoire d'Augustin Mouchot",
+    "[ecologie] &quot;Avant il y avait des oiseaux partout&quot; : pourquoi les goélands et les cormorans ",
+    "[sante] &quot;Je suis libre&quot;: la thérapie en réalité virtuelle aide une patiente à faire tair",
+    "[sante] Cancer du pancréas : la Haute Autorité de santé a rendu un avis favorable très attendu sur",
+    "[solidarite] Le désarroi de cette propriétaire dont les appartements ont été ravagés par des fêtards au",
+    "[culture] &quot;De merveilleuses retrouvailles&quot; : les musiciens et le public de retour à l&#039",
+    "[culture] Quinté+ du samedi 2/1/2027 à Paris-Vincennes : Imperatur Am sur sa lancée - ParisTurf",
+    "[insolite] Visites insolites et bandeaux sur les yeux… Derniers jours pour explorer le château de Din"
+  ]
 }
