@@ -1,62 +1,34 @@
 {
-  "date": "2027-01-02T06:36:09.073Z",
-  "edition": "7 h",
-  "fluxTotal": 113,
-  "fluxActifs": 109,
+  "date": "2027-01-02T12:07:05.832Z",
+  "edition": "17 h",
+  "fluxTotal": 125,
+  "fluxActifs": 122,
   "fluxMorts": [
     "https://news.google.com/rss/search?q=bonne+nouvelle+OR+solidarit%C3%A9",
-    "https://www.dna.fr/rss",
     "https://www.fftri.com/actualite/feed/",
     "https://news.google.com/rss/search?q=festival+record+OR+restauration+p"
   ],
-  "nouveauxArticles": 10,
-  "articlesTotal": 33,
-  "photosArticles": 33,
-  "illustrationsIA": 29,
-  "gatesNiveau1": [
-    {
-      "titre": "Normandie : Elias Digué, 7 ans, champion de Normandie de canicross",
-      "raisons": "titre sportif sans discipline nommee"
-    }
-  ],
+  "nouveauxArticles": 9,
+  "articlesTotal": 36,
+  "photosArticles": 36,
+  "illustrationsIA": 30,
+  "gatesNiveau1": [],
   "rubriquesVides": [],
   "titresEcartes": [
     "[france] Relation intime : Comment réagir lorsque son partenaire insiste après un refus ?",
-    "[france] \"Les gens couraient et hurlaient\"&#xA0;: 36 bless&#xE9;s apr&#xE8;s l'explosion d'un feu d",
-    "[regions] Très serrée la course au maintien? \"C’est une très bonne nouvelle pour le Top 14\" - RMC Sp",
-    "[europe] J’ai donné une deuxième chance à la crème caramel (et une troisième, et une…)",
-    "[europe] Hacker pour protéger: Martha Root, la hackeuse allemande déguisée en Power Ranger",
-    "[sport] À Brest, le tournoi de badminton des Manchots de la Rade fait le plein, sauf dans le table",
-    "[innovation] Ce champignon « zombifie » les fourmis : leurs cadavres restent accrochés pendant plus de ",
-    "[innovation] Des fontaines de lave plus hautes que la tour Eiffel : deux ans et 59 épisodes d'éruptions",
-    "[ecologie] Forêts françaises : quel avenir face au changement climatique ? - Vie publique",
-    "[sante] Ces cinq bonnes résolutions (faciles à tenir) qui vous aideront à bien vieillir",
-    "[sante] Pr&#xE8;s de deux grandes enseignes de restauration et boulangerie sur trois ne respectent",
-    "[solidarite] La 42ᵉ campagne des Restos du Cœur lancée aux côtés de nos partenaires",
-    "[culture] Ce phénomène littéraire américain, écoulé à 3 millions d'exemplaires dans le monde, a déso",
-    "[culture] Box-office 2026 : un très bon cru tissé par un surpuissant “Spider-Man” et la belle résist",
-    "[insolite] Tempête Eric : \"Il neige mais que dans mon quartier\", à Brest un spectacle insolite pour c"
-  ],
-  "newsletter": {
-    "envoisOk": 34,
-    "envoisTentes": 34,
-    "erreurs": [],
-    "vignettes": [
-      {
-        "article": "Nouvelle-Aquitaine : Sept bibliothèques du Pays de Mormal deviennent gratuites e",
-        "commons": "(illustration maison)",
-        "page": ""
-      },
-      {
-        "article": "Basketball : LeBron James brille à 42 ans avec un triple-double",
-        "commons": "(photo site)",
-        "page": "https://commons.wikimedia.org/wiki/File%3ALeBron_James_(1).jpg"
-      },
-      {
-        "article": "Handball : la FFHandball célèbre ses ambitions pour 2027",
-        "commons": "(illustration maison)",
-        "page": ""
-      }
-    ]
-  }
+    "[france] Les ventes de voiture neuves en hausse en France en 2026, portées par l'électrique",
+    "[regions] OM : Grégory Lorenzi dément les rumeurs autour de Ludovic Ajorque, une bonne nouvelle pour",
+    "[europe] Après une pige à Grenade, Matthieu Gauzin se lance dans une opération maintien en Espagne ",
+    "[sport] EdF &#8211; U21M &#8211; A la recherche de maitrise et de stabilité",
+    "[sport] GR20 : trois mois après son record, Aurélien Dunand-Pallaz revient sur \"la plus grande per",
+    "[innovation] L'espace en 2026, &#xE7;a dit quoi ?",
+    "[ecologie] La temp&#xEA;te Eric cause d'importants d&#xE9;g&#xE2;ts en France",
+    "[ecologie] &quot;Trois terrains de football qu&#039;on mettrait l&#039;un à côté de l&#039;autre&quot",
+    "[sante] Azerbaïdjan interdit les réseaux sociaux aux moins de 16 ans, une tendance mondiale",
+    "[sante] Une consommation modérée d’alcool contribue-t-elle à vivre plus longtemps ?",
+    "[solidarite] EVA VISITE LONDRES",
+    "[culture] Sylvia de Rémacle explore le monde équestre dans son nouveau livre \"Calamité Jane\" - La Mo",
+    "[insolite] « La musique s’invite partout » : cette commune de Maine-et-Loire accueille un concert de ",
+    "[insolite] Insolite. Il recrée Cherbourg dans un jeu vidéo - lamanchelibre.fr"
+  ]
 }
